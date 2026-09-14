@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "obrien-vision",
+  "compatibility_date": "2026-09-14",
+  "assets": {
+    "directory": "./dist",
+    // Astro is configured with trailingSlash: 'never', so redirect
+    // /about/ -> /about rather than the default the other way round.
+    "html_handling": "drop-trailing-slash",
+    // Serve dist/404.html with a real 404 status for unmatched paths.
+    "not_found_handling": "404-page"
+  }
+}
