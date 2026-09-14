@@ -1,0 +1,23 @@
+---
+const pathname = Astro.url.pathname.replace(/\/$/, '') || '/';
+const links = [
+  { href: '/about', label: 'About' },
+  { href: '/advisory', label: 'Advisory' },
+  { href: '/publications', label: 'Publications' },
+  { href: '/writing', label: 'Writing' },
+  { href: '/charts', label: 'Charts' },
+  { href: '/contact', label: 'Contact' },
+];
+---
+<header class="site-header wrap">
+  <a class="brand" href="/" aria-label="obrien.vision home">
+    <span>obrien</span><span class="dot">.</span><span class="soft">vision</span>
+  </a>
+  <nav aria-label="Main navigation">
+    {links.map((link) => (
+      <a href={link.href} aria-current={pathname === link.href || pathname.startsWith(link.href + '/') ? 'page' : undefined}>
+        {link.label}
+      </a>
+    ))}
+  </nav>
+</header>

@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "uk-he-sustainability-projection-3",
+    "title": "Sector financial sustainability model, 2026-2035",
+    "group": "Sector finances",
+    "date": "2026-02-15",
+    "description": "Consolidated projections for sector income, costs and surplus under central forecasts.",
+    "url": "/charts/uk-he-sustainability-projection-3"
+  },
+  {
+    "slug": "uk-he-ug-cost-income-projection-4",
+    "title": "The demographic wave and its financial consequences",
+    "group": "Sector finances",
+    "date": "2026-02-15",
+    "description": "Domestic demand, international recruitment and cost growth modelled together to 2035.",
+    "url": "/charts/uk-he-ug-cost-income-projection-4"
+  },
+  {
+    "slug": "uk-university-transaction-timeline",
+    "title": "University cash flow across the year",
+    "group": "Sector finances",
+    "date": "2026-02-15",
+    "description": "How fee income, payroll and supplier payments fall across a university's financial year.",
+    "url": "/charts/uk-university-transaction-timeline"
+  },
+  {
+    "slug": "uk-he-costs-projections",
+    "title": "University expenditure projections, 2026-2035",
+    "group": "Sector finances",
+    "date": "2026-02-15",
+    "description": "Where sector costs are heading, broken down by category.",
+    "url": "/charts/uk-he-costs-projections"
+  },
+  {
+    "slug": "sankey-average-university-finance",
+    "title": "Where a university's money comes from and goes",
+    "group": "Sector finances",
+    "date": "2026-02-15",
+    "description": "An interactive Sankey diagram of income and expenditure for an average UK university.",
+    "url": "/charts/sankey-average-university-finance"
+  },
+  {
+    "slug": "market-versus-capped-fees",
+    "title": "Capped fees against a market rate",
+    "group": "Fees and funding",
+    "date": "2026-02-15",
+    "description": "What undergraduate fees would be if the cap tracked costs, and what the gap has cost.",
+    "url": "/charts/market-versus-capped-fees"
+  },
+  {
+    "slug": "uncapped-fees",
+    "title": "The future of UK university fees",
+    "group": "Fees and funding",
+    "date": "2026-02-15",
+    "description": "Scenarios for the fee cap and their consequences for institutional income.",
+    "url": "/charts/uncapped-fees"
+  },
+  {
+    "slug": "cost-benefit-analysis",
+    "title": "The value of a degree: costs against returns",
+    "group": "Fees and funding",
+    "date": "2026-02-15",
+    "description": "Graduate earnings premia set against the cost of study and the public subsidy.",
+    "url": "/charts/cost-benefit-analysis"
+  },
+  {
+    "slug": "uk-research-by-subject",
+    "title": "UKRI funding flows by subject",
+    "group": "Fees and funding",
+    "date": "2026-02-15",
+    "description": "An interactive explorer of research council allocations across disciplines.",
+    "url": "/charts/uk-research-by-subject"
+  },
+  {
+    "slug": "international-mobility-expanded",
+    "title": "Global international student flows",
+    "group": "International students",
+    "date": "2026-02-15",
+    "description": "Where internationally mobile students come from and where they go.",
+    "url": "/charts/international-mobility-expanded"
+  },
+  {
+    "slug": "study-difficulty-index-2026",
+    "title": "Global study difficulty index",
+    "group": "International students",
+    "date": "2026-02-15",
+    "description": "An expanded index combining visa, cost and work-rights barriers by destination.",
+    "url": "/charts/study-difficulty-index-2026"
+  },
+  {
+    "slug": "global-visa-difficulty-index-2026",
+    "title": "International student visa difficulty index",
+    "group": "International students",
+    "date": "2026-02-15",
+    "description": "Comparative difficulty of obtaining a student visa across competitor destinations.",
+    "url": "/charts/global-visa-difficulty-index-2026"
+  },
+  {
+    "slug": "the-compliance-reality",
+    "title": "The compliance reality",
+    "group": "International students",
+    "date": "2026-02-15",
+    "description": "What international student compliance data does and does not show.",
+    "url": "/charts/the-compliance-reality"
+  },
+  {
+    "slug": "guide-weightings",
+    "title": "How university league tables are built",
+    "group": "Measurement",
+    "date": "2026-02-15",
+    "description": "The weightings behind the major UK rankings, and what moves an institution up them.",
+    "url": "/charts/guide-weightings"
+  }
+]

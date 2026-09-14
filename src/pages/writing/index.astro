@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+
+const all = (await getCollection('writing', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+const essays = all.filter((entry) => entry.data.kind === 'essay');
+const notes = all.filter((entry) => entry.data.kind === 'note');
+const dateFormat = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+
+const groups = [
+  {
+    id: 'essays',
+    heading: 'Essays',
+    blurb: 'Longer pieces on higher education finance, governance, regulation and the ethics of artificial intelligence.',
+    entries: essays,
+  },
+  {
+    id: 'notes',
+    heading: 'Notes',
+    blurb: 'Shorter analysis, most of it published first on LinkedIn and archived here so it remains readable and citable.',
+    entries: notes,
+  },
+];
+---
+<PageLayout
+  title="Writing"
+  eyebrow="Essays and notes"
+  standfirst="Commentary and analysis on UK higher education finance and regulation, and on artificial intelligence in universities."
+  description="Essays and shorter notes by Justin O'Brien on UK higher education finance, regulation, governance and AI."
+>
+  {groups.map((group) => (
+    <section class="section" style="border-top:0;padding-top:0">
+      <div class="section-head" id={group.id}>
+        <h2>{group.heading}</h2>
+        <span class="more" style="color:var(--ink-soft)">{group.entries.length} pieces</span>
+      </div>
+      <p class="standfirst" style="font-size:1rem;margin-bottom:1rem">{group.blurb}</p>
+      <div class="entry-list">
+        {group.entries.map((entry) => (
+          <a class="entry" href={`/writing/${entry.id}`}>
+            <time datetime={entry.data.date.toISOString().slice(0, 10)}>{dateFormat.format(entry.data.date)}</time>
+            <div>
+              <h3>{entry.data.title}</h3>
+              <p>{entry.data.description}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <p style="margin-top:2rem;color:var(--ink-soft);font-size:0.88rem">
+    Also available as an <a href="/writing/rss.xml" style="color:var(--red-deep)">RSS feed</a>.
+  </p>
+</PageLayout>

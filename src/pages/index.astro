@@ -1,0 +1,126 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Publications from '../components/Publications.astro';
+import { site } from '../data/site';
+
+const recent = (await getCollection('writing', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, 5);
+
+const dateFormat = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+
+const practice = [
+  {
+    kicker: 'Assessment',
+    title: 'Assessment that still measures something',
+    text: 'Whether a task, a rubric or a whole portfolio still evidences what it claims to, now that a capable model can attempt it. Redesign that survives contact with an exam board.',
+  },
+  {
+    kicker: 'Academic integrity',
+    title: 'Integrity policy that holds up',
+    text: 'Detection claims tested against what the evidence actually supports, and misconduct processes that remain fair and defensible when the evidence is probabilistic.',
+  },
+  {
+    kicker: 'Governance',
+    title: 'Governance and procurement',
+    text: 'Reading an AI proposal against the institution’s regulations, its data, its budget and its regulator — and saying plainly which parts will not work.',
+  },
+];
+---
+<BaseLayout type="profile">
+  <section class="intro wrap">
+    <div>
+    <p class="role">{site.role}</p>
+    <h1>{site.name}</h1>
+    <p class="standfirst">{site.positioning}</p>
+    <p class="standfirst" style="margin-top:0.9rem">
+      I have spent more than three decades in academic research and teaching at London universities. I write about
+      the finances and regulation of UK higher education, and about the gap between technological promise and
+      institutional reality.
+    </p>
+    <div class="button-row" style="margin-top:2rem">
+      <a class="button" href="/advisory">How I work with institutions</a>
+      <a class="button button-secondary" href="/publications">Publications</a>
+    </div>
+    </div>
+
+    <div class="at-a-glance">
+      <h2>At a glance</h2>
+      <dl>
+      <div>
+        <dt>Books and reports</dt>
+        <dd>
+          <em>Regulated to Fail</em> (2026) and <em>The 2026 Reckoning</em>, an analysis of the finances of 150 UK
+          universities downloaded more than 8,000 times.
+        </dd>
+      </div>
+      <div>
+        <dt>Advisory</dt>
+        <dd>AI in assessment, academic integrity, institutional governance and evaluation.</dd>
+      </div>
+      <div>
+        <dt>Background</dt>
+        <dd>PhD in visual perception; three decades of research and teaching at London universities.</dd>
+      </div>
+      <div>
+        <dt>Contact</dt>
+        <dd><a href={`mailto:${site.email}`}>{site.email}</a> &middot; London</dd>
+      </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="publications-heading">
+    <div class="section-head">
+      <h2 id="publications-heading">Publications</h2>
+      <a class="more" href="/publications">All publications &rarr;</a>
+    </div>
+    <Publications />
+  </section>
+
+  <section class="section wrap" aria-labelledby="practice-heading">
+    <div class="section-head">
+      <h2 id="practice-heading">What I am asked to do</h2>
+      <a class="more" href="/advisory">More detail &rarr;</a>
+    </div>
+    <div class="grid grid-3">
+      {practice.map((item) => (
+        <article class="card">
+          <p class="kicker">{item.kicker}</p>
+          <h3>{item.title}</h3>
+          <p>{item.text}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="writing-heading">
+    <div class="section-head">
+      <h2 id="writing-heading">Recent writing</h2>
+      <a class="more" href="/writing">All writing &rarr;</a>
+    </div>
+    <div class="entry-list">
+      {recent.map((entry) => (
+        <a class="entry" href={`/writing/${entry.id}`}>
+          <time datetime={entry.data.date.toISOString().slice(0, 10)}>{dateFormat.format(entry.data.date)}</time>
+          <div>
+            <h3>{entry.data.title}</h3>
+            <p>{entry.data.description}</p>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="contact-heading">
+    <div class="note-panel">
+      <h2 id="contact-heading" style="font-size:1.3rem">Get in touch</h2>
+      <p>
+        For advisory work, speaking, teaching or media enquiries, email{' '}
+        <a href={`mailto:${site.email}`}>{site.email}</a>. I am based in London and normally reply within a few
+        working days.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

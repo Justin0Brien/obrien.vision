@@ -1,0 +1,18 @@
+# Jekyll -> Astro. Dated post permalinks collapse onto /writing/:slug.
+/blog                       /writing            301
+/blog/*                     /writing            301
+/2025/:month/:day/:slug     /writing/:slug      301
+/2026/:month/:day/:slug     /writing/:slug      301
+/visualizations             /charts             301
+/visualizations/:slug       /charts/:slug       301
+# Retired sections.
+/illusions                  /                   301
+/illusions/*                /                   301
+/illusions-demos/*          /                   301
+/gallery                    /                   301
+/gallery/*                  /                   301
+/images                     /                   301
+/rights                     /privacy            301
+/broadband                  /                   301
+/sankey                     /charts/sankey-average-university-finance  301
+/llm-workflow               /writing            301

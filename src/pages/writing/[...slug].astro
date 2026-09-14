@@ -1,0 +1,37 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+export const getStaticPaths = (async () => {
+  const entries = await getCollection('writing', ({ data }) => !data.draft);
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}) satisfies GetStaticPaths;
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const { title, date, description, kind, image, sourceUrl, tags } = entry.data;
+const dateFormat = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<BaseLayout title={title} description={description} image={image} type="article">
+  <article class="article">
+    <header class="article-header">
+      <p class="eyebrow">{kind === 'note' ? 'Note' : 'Essay'}</p>
+      <h1>{title}</h1>
+      {description && <p class="standfirst article-lead">{description}</p>}
+      <p class="article-meta">
+        <time datetime={date.toISOString().slice(0, 10)}>{dateFormat.format(date)}</time>
+        {tags.length > 0 && <> · {tags.slice(0, 4).join(' · ')}</>}
+      </p>
+    </header>
+
+    {image && <img src={image} alt="" style="margin:2rem 0 0;border:1px solid var(--line)" loading="lazy" />}
+
+    <div class="prose"><Content /></div>
+
+    <footer class="article-footer">
+      {sourceUrl && <p>Originally published on <a href={sourceUrl}>LinkedIn</a>.</p>}
+      <p><a href="/writing">&larr; All writing</a></p>
+    </footer>
+  </article>
+</BaseLayout>

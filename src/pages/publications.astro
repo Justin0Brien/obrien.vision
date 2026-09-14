@@ -1,0 +1,33 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import Publications from '../components/Publications.astro';
+import { report } from '../data/site';
+---
+<PageLayout
+  title="Publications"
+  eyebrow="Books and reports"
+  standfirst="Two connected pieces of work on the finances, regulation and prospects of UK higher education."
+  description="Regulated to Fail (2026) and The 2026 Reckoning — books and reports by Justin O'Brien on UK higher education finance and regulation."
+>
+  <Publications detailed={true} />
+
+  <div class="prose">
+    <h2>Reuse</h2>
+    <p>
+      <em>{report.title}</em> is published under a <a href={report.licenceUrl}>{report.licence}</a> licence: it may
+      be shared and adapted for any purpose provided the author is credited. It is archived and permanently
+      available via Zenodo at <a href={report.doiUrl}>{report.doi}</a>, so the version you cite will remain
+      retrievable.
+    </p>
+    <p>
+      Earlier academic publications in visual perception, face processing and social cognition are indexed on
+      Google Scholar and available open access through institutional repositories.
+    </p>
+
+    <h2>Supporting material</h2>
+    <p>
+      The interactive figures behind much of the higher education analysis are collected under{' '}
+      <a href="/charts">charts</a>. Shorter analysis and commentary is under <a href="/writing">writing</a>.
+    </p>
+  </div>
+</PageLayout>

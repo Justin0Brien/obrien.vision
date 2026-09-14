@@ -1,0 +1,43 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { site } from '../data/site';
+---
+<PageLayout
+  title="Contact"
+  eyebrow="Get in touch"
+  standfirst="Email is the reliable route. I am based in London and normally reply within a few working days."
+  description="Contact Justin O'Brien about advisory work, speaking, teaching or media enquiries."
+>
+  <div class="grid grid-2">
+    <article class="card">
+      <p class="kicker">Email</p>
+      <h3><a href={`mailto:${site.email}`} style="color:var(--red-deep)">{site.email}</a></h3>
+      <p>
+        For advisory work, please include a short description of the problem and the decision it attaches to.
+        For media, please include your deadline.
+      </p>
+    </article>
+    <article class="card">
+      <p class="kicker">Elsewhere</p>
+      <h3>Networks</h3>
+      <p>
+        <a href={site.linkedin} rel="me">LinkedIn</a> — where most of the shorter commentary appears first.<br />
+        <a href={site.github} rel="me">GitHub</a> — code, data and site sources.
+      </p>
+    </article>
+  </div>
+
+  <div class="prose" style="margin-top:2.5rem">
+    <h2>What I am usually asked about</h2>
+    <ul>
+      <li><strong>Advisory and review work</strong> on AI in assessment, academic integrity and governance — see <a href="/advisory">advisory</a>.</li>
+      <li><strong>Speaking and workshops</strong> for conferences, committees, executive teams and staff development programmes.</li>
+      <li><strong>Media enquiries</strong> on UK higher education finance, regulation and institutional risk, and on AI in universities.</li>
+      <li><strong>The book and the report</strong> — permissions, corrections and citation queries. Material relating specifically to <em>Regulated to Fail</em> is also handled at <a href="https://regulatedtofail.com">regulatedtofail.com</a>.</li>
+    </ul>
+    <p>
+      I am glad to offer brief signposting to students and early-career researchers where I can. For detailed
+      feedback on a manuscript or a piece of code, please include a concise summary and one specific question.
+    </p>
+  </div>
+</PageLayout>

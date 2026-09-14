@@ -1,0 +1,128 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { site } from '../data/site';
+
+const areas = [
+  {
+    title: 'Assessment design',
+    lead: 'Whether an assessment still evidences what it claims to.',
+    points: [
+      'Auditing assessment portfolios against what current models can actually do, rather than against what a vendor says they can do.',
+      'Redesigning tasks so that the thing being measured survives — and so the redesign survives an exam board, an external examiner and a professional body.',
+      'Distinguishing the assessments that are genuinely compromised from the much larger number that are merely assumed to be.',
+    ],
+  },
+  {
+    title: 'Academic integrity',
+    lead: 'Processes that stay fair when the evidence is probabilistic.',
+    points: [
+      'Testing detection and similarity claims against the evidence that actually supports them, including base rates and differential false-positive rates.',
+      'Writing misconduct policy and panel guidance that can withstand appeal, an Office of the Independent Adjudicator complaint, or a legal challenge.',
+      'Training for panels and academic staff on what an AI-generated-text finding does and does not entitle them to conclude.',
+    ],
+  },
+  {
+    title: 'Institutional governance',
+    lead: 'Reading an AI proposal against the institution that has to run it.',
+    points: [
+      'Assessing proposals and procurements against the institution’s own regulations, data protection position, budget and regulatory obligations.',
+      'Briefings for executive teams, academic boards and governing bodies in language that neither oversells nor dismisses.',
+      'Saying plainly which parts of a proposal will not work here, and why — before the contract, not after.',
+    ],
+  },
+  {
+    title: 'Evaluation and evidence',
+    lead: 'Establishing whether a deployed system is doing what was claimed.',
+    points: [
+      'Designing evaluations for AI tools already in use, with pre-specified measures rather than post-hoc satisfaction surveys.',
+      'Fairness and validity review of automated or AI-assisted scoring, screening and selection.',
+      'Reporting written to be read by people who will be asked to defend the decision later.',
+    ],
+  },
+];
+---
+<PageLayout
+  title="Advisory"
+  eyebrow="Working with institutions"
+  standfirst="What an AI consultant in higher education can usefully be — and what I am not."
+  description="Advisory work on the responsible use of AI in UK higher education: assessment, academic integrity, institutional governance and evaluation."
+>
+  <div class="prose">
+    <p>
+      “AI consultant” has acquired an unhelpful default meaning: someone who arrives with a deck, asserts that
+      generative AI will save an organisation a great deal of money, and proposes to demonstrate this by removing
+      staff. That is not this.
+    </p>
+    <p>
+      My work is narrower and, I think, more useful. {site.positioning} It rests on three things that are hard to
+      acquire separately: training as a measurement scientist, three decades inside universities, and having done
+      the sector’s finances myself.
+    </p>
+  </div>
+
+  <div class="grid grid-3" style="margin: 2rem 0 1rem">
+    <article class="card">
+      <p class="kicker">Measurement</p>
+      <h3>The question is validity</h3>
+      <p>
+        I am a psychologist by training. My question about a system is whether it measures what it claims to and
+        whether the inference drawn from it is warranted — not how many posts it can replace.
+      </p>
+    </article>
+    <article class="card">
+      <p class="kicker">Institutional</p>
+      <h3>I know what a Senate is</h3>
+      <p>
+        Three decades in London universities. I know how an exam board actually runs, what a condition of
+        registration requires, and how long a policy change genuinely takes to land.
+      </p>
+    </article>
+    <article class="card">
+      <p class="kicker">Financial</p>
+      <h3>I know the money is not there</h3>
+      <p>
+        Having read 150 universities’ accounts line by line, I do not propose things institutions cannot afford.
+        Advice that ignores the sector’s finances is advice for a sector that does not exist.
+      </p>
+    </article>
+  </div>
+
+  <div class="prose">
+    <h2>Areas of work</h2>
+  </div>
+  {areas.map((area) => (
+    <section class="practice">
+      <div>
+        <h3>{area.title}</h3>
+        <p style="color:var(--ink-soft);font-size:0.9rem;margin:0.3rem 0 0">{area.lead}</p>
+      </div>
+      <ul>{area.points.map((point) => <li>{point}</li>)}</ul>
+    </section>
+  ))}
+
+  <div class="prose">
+    <h2>Formats</h2>
+    <p>
+      Most of this arrives as one of four things: a written review of a specific proposal, policy or assessment
+      portfolio; a briefing or workshop for a committee, department or executive team; a longer piece of
+      evaluation work on a system already in use; or a conference or in-house talk. Teaching and media work sit
+      alongside it.
+    </p>
+
+    <h2>What I will tell you</h2>
+    <p>
+      Including when the answer is that the tool is fine and the policy is the problem, that the assessment was
+      never valid and generative AI has merely made that visible, or that the proposed system would work but the
+      institution cannot currently support it. Those answers are not always what a project sponsor wants, which
+      is rather the point of commissioning someone external.
+    </p>
+  </div>
+
+  <div class="note-panel" style="margin-top:2.5rem">
+    <p>
+      <strong>Enquiries.</strong> Email <a href={`mailto:${site.email}`}>{site.email}</a> with a short description
+      of the problem and the decision it attaches to. If it is not something I can help with, I will say so and,
+      where I can, suggest who might.
+    </p>
+  </div>
+</PageLayout>

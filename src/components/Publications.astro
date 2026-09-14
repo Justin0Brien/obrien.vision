@@ -1,0 +1,62 @@
+---
+import { book, report } from '../data/site';
+
+interface Props {
+  /** The publications page repeats the full citation; the home page does not. */
+  detailed?: boolean;
+}
+const { detailed = false } = Astro.props;
+---
+<article class="pub">
+  <div class="pub-spine" aria-hidden="true">
+    <span>Regulated to Fail</span>
+    <small>{book.year}</small>
+  </div>
+  <div>
+    <h3>{book.title}</h3>
+    <p class="pub-sub">{book.subtitle}</p>
+    <p>{book.blurb}</p>
+    <p>
+      A forensic account of how British higher education was regulated into its present position — and why the
+      obvious remedies keep failing. The book’s references, evidence and updates are published at{' '}
+      <a href={book.site}>regulatedtofail.com</a>.
+    </p>
+    <dl>
+      <div><dt>Published</dt><dd>{book.year}, {book.publisher}</dd></div>
+      <div><dt>Extent</dt><dd>{book.pages} pages</dd></div>
+      <div><dt>ISBN</dt><dd>{book.isbn}</dd></div>
+      <div><dt>Website</dt><dd><a href={book.site}>regulatedtofail.com</a></dd></div>
+    </dl>
+  </div>
+</article>
+
+<article class="pub">
+  <div class="pub-spine report" aria-hidden="true">
+    <span>The 2026 Reckoning</span>
+    <small>{report.year}</small>
+  </div>
+  <div>
+    <h3>{report.title}</h3>
+    <p class="pub-sub">{report.subtitle}</p>
+    <p>{report.blurb}</p>
+    <p>
+      Released free of charge in {report.released}, it has been downloaded more than {report.downloads} times and
+      prompted extensive discussion within the sector. <em>Regulated to Fail</em> develops its argument.
+    </p>
+    <dl>
+      <div><dt>Version</dt><dd>{report.version}, {report.released}</dd></div>
+      <div><dt>Extent</dt><dd>{report.pages} pages</dd></div>
+      <div><dt>ISBN</dt><dd>{report.isbn}</dd></div>
+      <div><dt>DOI</dt><dd><a href={report.doiUrl}>{report.doi}</a></dd></div>
+      <div><dt>Licence</dt><dd><a href={report.licenceUrl}>{report.licence}</a></dd></div>
+    </dl>
+    {detailed && (
+      <p class="citation">
+        <strong>Cite as</strong><br />
+        O’Brien, J.M.D. ({report.year}). <em>{report.title}: {report.subtitle}</em>.
+        <a href={report.doiUrl}>{report.doiUrl}</a>
+      </p>
+    )}
+    <p style="margin-top:1rem"><a class="button" href={report.doiUrl}>Download the report</a></p>
+  </div>
+</article>

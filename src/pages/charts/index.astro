@@ -1,0 +1,36 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import charts from '../../data/charts.json';
+
+const groups = [...new Set(charts.map((chart) => chart.group))];
+---
+<PageLayout
+  title="Charts"
+  eyebrow="Interactive figures"
+  standfirst="Figures built while researching UK higher education finance. Each opens as a standalone interactive page."
+  description="Interactive charts on UK higher education finance, fees, international students and league tables."
+>
+  <div class="prose" style="padding-bottom:1.5rem">
+    <p>
+      These were produced during the analysis behind <a href="/publications">The 2026 Reckoning</a> and{' '}
+      <a href="/publications">Regulated to Fail</a>. They are working figures rather than published exhibits:
+      useful for seeing the shape of a problem, and superseded in places by the fuller, fully sourced versions in
+      the report and on <a href="https://regulatedtofail.com">regulatedtofail.com</a>.
+    </p>
+  </div>
+
+  {groups.map((group) => (
+    <section class="section" style="border-top:0;padding:0 0 2.5rem">
+      <div class="section-head"><h2>{group}</h2></div>
+      <div class="grid grid-3">
+        {charts.filter((chart) => chart.group === group).map((chart) => (
+          <a class="card" href={chart.url}>
+            <h3>{chart.title}</h3>
+            <p>{chart.description}</p>
+            <span class="card-link">Open the chart &rarr;</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+</PageLayout>
