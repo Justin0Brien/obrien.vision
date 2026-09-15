@@ -2,6 +2,12 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "obrien-vision",
   "compatibility_date": "2026-09-14",
+  // Attaching the apex as a Custom Domain here means `wrangler deploy`
+  // creates the DNS record and certificate itself — no dashboard steps.
+  // www is left alone: an existing Cloudflare rule already 301s it here.
+  "routes": [
+    { "pattern": "obrien.vision", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     // Astro is configured with trailingSlash: 'never', so redirect
