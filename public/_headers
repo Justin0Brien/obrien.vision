@@ -1,0 +1,12 @@
+# Pixel is deliberately unlisted; existing site pages are unaffected.
+/pixel
+  X-Robots-Tag: noindex, nofollow
+
+/pixel/*
+  X-Robots-Tag: noindex, nofollow
+
+# The site canonicalises /pixel/ to /pixel. Allow the app worker to include
+# that exact URL rather than controlling only URLs beginning /pixel/.
+/pixel/sw.js
+  Service-Worker-Allowed: /pixel
+  Cache-Control: no-cache

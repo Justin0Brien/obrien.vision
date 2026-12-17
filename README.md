@@ -31,6 +31,26 @@ npm run preview  # serve the built output
 | `wrangler.jsonc` | Cloudflare deployment config: asset handling and the custom domain. |
 | `public/charts/` | Self-contained interactive figures, served as-is. |
 | `public/_redirects` | Redirect rules, including every old Jekyll URL. See [Deployment](#deployment). |
+| `apps/pixel/` | Pixel's complete React/Vite source, tests, colour research and local assets. |
+| `public/pixel/` | Generated Pixel production build; ignored by Git and rebuilt automatically. |
+| `public/_headers` | Headers scoped to Pixel, including its offline-worker scope and no-index policy. |
+
+### Pixel
+
+Pixel is a standalone image and coloured-pencil explorer at **https://obrien.vision/pixel**.
+It is deliberately absent from the site's navigation and sitemap, and requests no indexing.
+It uses its own interface rather than the site's header, footer or styles.
+
+The source lives in `apps/pixel/`. `npm run dev` and `npm run build` first install its
+locked dependencies and build it into `public/pixel/`; Astro then serves or copies that
+directory unchanged. Generated files are not committed. Use `npm run build:pixel` to
+rebuild only Pixel, and `npm test --prefix apps/pixel` to run its colour and sampling tests.
+
+All Pixel asset URLs begin `/pixel/`. Cloudflare's no-trailing-slash URL convention is
+preserved: `/pixel/` redirects to `/pixel`. The app's worker has scope `/pixel`, permitted
+by a header on `/pixel/sw.js`, and only handles `/pixel` and `/pixel/*`. It does not control
+the rest of the website or cache imported images. Keep this scope, the manifest and the
+asset base consistent if moving the app.
 
 ### Editing content
 

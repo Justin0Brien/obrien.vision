@@ -1,0 +1,2525 @@
+[
+  {
+    "series": "luminance",
+    "code": "001",
+    "name": "White",
+    "hex": "#f0eff4",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "581",
+    "name": "Pink white",
+    "hex": "#f0ded1",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "801",
+    "name": "Buff titanium",
+    "hex": "#feeec6",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "242",
+    "name": "Primerose",
+    "hex": "#ffeda7",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "821",
+    "name": "Naples ochre",
+    "hex": "#fcdaa7",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "240",
+    "name": "Lemon yellow",
+    "hex": "#fbea28",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "810",
+    "name": "Bismuth yellow",
+    "hex": "#fdd93a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "820",
+    "name": "Golden bismuth yellow",
+    "hex": "#f9bd40",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "030",
+    "name": "Orange",
+    "hex": "#f29502",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "850",
+    "name": "Cornelian",
+    "hex": "#eb7027",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "061",
+    "name": "Permanent red",
+    "hex": "#e44637",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "070",
+    "name": "Scarlet",
+    "hex": "#d9052b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "350",
+    "name": "Purplish red",
+    "hex": "#a40056",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "495",
+    "name": "Slate grey",
+    "hex": "#3c4345",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "507",
+    "name": "Payne\u2019s grey 60%",
+    "hex": "#515f6f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "508",
+    "name": "Payne\u2019s grey 70%",
+    "hex": "#314451",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "009",
+    "name": "Black",
+    "hex": "#0a0a0b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "832",
+    "name": "Brown ochre 10%",
+    "hex": "#f6cdaa",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "872",
+    "name": "Burnt ochre 10%",
+    "hex": "#e7b799",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "842",
+    "name": "Raw umber 10%",
+    "hex": "#cdb899",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "802",
+    "name": "French grey 10%",
+    "hex": "#b7a8a3",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "862",
+    "name": "Burnt sienna 10%",
+    "hex": "#d3a6a8",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "093",
+    "name": "Violet grey",
+    "hex": "#9b8b96",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "902",
+    "name": "Sepia 10%",
+    "hex": "#9a8b8a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "803",
+    "name": "French grey 30%",
+    "hex": "#90837c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "002",
+    "name": "Silver grey",
+    "hex": "#d3e0f0",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "004",
+    "name": "Steel grey",
+    "hex": "#8a9dac",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "504",
+    "name": "Payne\u2019s grey 30%",
+    "hex": "#8899ac",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "808",
+    "name": "French grey 70%",
+    "hex": "#6a675e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "046",
+    "name": "Cassel earth",
+    "hex": "#3f3d2c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "407",
+    "name": "Sepia",
+    "hex": "#36312d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "906",
+    "name": "Sepia 50%",
+    "hex": "#605056",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "866",
+    "name": "Burnt sienna 50%",
+    "hex": "#925253",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "095",
+    "name": "Light aubergine",
+    "hex": "#65415b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "129",
+    "name": "Violet brown",
+    "hex": "#4f3c69",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "630",
+    "name": "Ultramarine violet",
+    "hex": "#7c73ae",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "112",
+    "name": "Manganese violet",
+    "hex": "#b17bb0",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "083",
+    "name": "Ultramarin pink",
+    "hex": "#b97baf",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "571",
+    "name": "Anthraquinoid pink",
+    "hex": "#e96165",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "041",
+    "name": "Apricot",
+    "hex": "#ed7d40",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "732",
+    "name": "Brown olive 10%",
+    "hex": "#e0c997",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "736",
+    "name": "Brown olive 50%",
+    "hex": "#a48d60",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "846",
+    "name": "Raw umber 50%",
+    "hex": "#877151",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "039",
+    "name": "Olive brown",
+    "hex": "#7d6838",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "548",
+    "name": "Raw umber",
+    "hex": "#695234",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "037",
+    "name": "Brown ochre",
+    "hex": "#a45c27",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "036",
+    "name": "Raw sienna",
+    "hex": "#d58932",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "034",
+    "name": "Yellow ochre",
+    "hex": "#eca602",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "836",
+    "name": "Brown ochre 50%",
+    "hex": "#cf8e53",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "876",
+    "name": "Burnt ochre 50%",
+    "hex": "#c87959",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "077",
+    "name": "Burnt ochre",
+    "hex": "#ac4f2c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "065",
+    "name": "Russet",
+    "hex": "#b03028",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "069",
+    "name": "Burnt sienna",
+    "hex": "#80372c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "182",
+    "name": "Cobalt green",
+    "hex": "#52ad76",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "214",
+    "name": "Beryl green",
+    "hex": "#00917d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "180",
+    "name": "Malachite green",
+    "hex": "#015a6d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "185",
+    "name": "Ice blue",
+    "hex": "#00668c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "159",
+    "name": "Prussian blue",
+    "hex": "#112650",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "739",
+    "name": "Dark sap green",
+    "hex": "#07413f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "729",
+    "name": "Dark english green",
+    "hex": "#02493f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "220",
+    "name": "Grass green",
+    "hex": "#4f8c2c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "225",
+    "name": "Moss green",
+    "hex": "#446338",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "470",
+    "name": "Spring green",
+    "hex": "#87b82e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "015",
+    "name": "Olive yellow",
+    "hex": "#b0ac33",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "025",
+    "name": "Green ochre",
+    "hex": "#a8873c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "589",
+    "name": "Crimson alizarin (hue)",
+    "hex": "#951f3f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "585",
+    "name": "Perylene brown",
+    "hex": "#993743",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "599",
+    "name": "Crimson aubergine",
+    "hex": "#622629",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "120",
+    "name": "Violet",
+    "hex": "#553c8a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "660",
+    "name": "Cobalt blue",
+    "hex": "#0058a3",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "162",
+    "name": "Phthalocyanine blue",
+    "hex": "#006ab3",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "755",
+    "name": "Grey blue",
+    "hex": "#257ead",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "662",
+    "name": "Cobalt blue 10%",
+    "hex": "#3180be",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "161",
+    "name": "Light blue",
+    "hex": "#0197c1",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "171",
+    "name": "Turquoise blue",
+    "hex": "#33b5c7",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "661",
+    "name": "Cobalt blue 5%",
+    "hex": "#90ccec",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "181",
+    "name": "Light malachite green",
+    "hex": "#50b5a7",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "520",
+    "name": "Medium cadmium yellow (imit.)",
+    "hex": "#fde02b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "523",
+    "name": "Indian yellow",
+    "hex": "#dcad40",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "533",
+    "name": "Dark cadmium orange (imit.)",
+    "hex": "#e75131",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "745",
+    "name": "Warm earth 40%",
+    "hex": "#936555",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "094",
+    "name": "Hibiscus pink",
+    "hex": "#bc7674",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "583",
+    "name": "Violet pink",
+    "hex": "#af767d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "068",
+    "name": "Herculanum red",
+    "hex": "#e39883",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "542",
+    "name": "Butternut",
+    "hex": "#f2c585",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "140",
+    "name": "Ultramarine",
+    "hex": "#024e98",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "713",
+    "name": "Middle verdigris",
+    "hex": "#90bb8d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "212",
+    "name": "Chromium oxyde green",
+    "hex": "#3d6a3e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "741",
+    "name": "Warm earth 5%",
+    "hex": "#c18263",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "575",
+    "name": "Carmine lake",
+    "hex": "#432525",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "748",
+    "name": "Dark flesh",
+    "hex": "#4e312b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "066",
+    "name": "Natural russet",
+    "hex": "#953c2a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "115",
+    "name": "Quinacridone purple",
+    "hex": "#612260",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "639",
+    "name": "Dark indigo",
+    "hex": "#1e1e23",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "044",
+    "name": "Terracotta",
+    "hex": "#b4573a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "135",
+    "name": "Bleu de N\u00eemes",
+    "hex": "#142c5b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "649",
+    "name": "Indanthrone blue",
+    "hex": "#18233c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "671",
+    "name": "Chrysocolla blue",
+    "hex": "#52b9b8",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "580",
+    "name": "Anthraquinone carmine",
+    "hex": "#b41426",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "luminance",
+    "code": "719",
+    "name": "Dark phthalocyanine green",
+    "hex": "#1c382a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "001",
+    "name": "White",
+    "hex": "#fbefe3",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "350",
+    "name": "Purplish red",
+    "hex": "#a71e64",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "402",
+    "name": "Light beige",
+    "hex": "#c9bcab",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "401",
+    "name": "Ash grey",
+    "hex": "#e2d7c0",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "043",
+    "name": "Brownish orange",
+    "hex": "#a76151",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "067",
+    "name": "Mahogany",
+    "hex": "#893a30",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "181",
+    "name": "Light malachite green",
+    "hex": "#64c5ba",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "491",
+    "name": "Cream",
+    "hex": "#fdeccf",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "371",
+    "name": "Bluish pale",
+    "hex": "#b3d7df",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "493",
+    "name": "Granite rose",
+    "hex": "#fcd4c3",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "032",
+    "name": "Light ochre",
+    "hex": "#efaf61",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "037",
+    "name": "Brown ochre",
+    "hex": "#a76c42",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "495",
+    "name": "Slate grey",
+    "hex": "#3e4243",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "496",
+    "name": "Ivory black",
+    "hex": "#363431",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "047",
+    "name": "Bistre",
+    "hex": "#5e443e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "405",
+    "name": "Cocoa",
+    "hex": "#766156",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "404",
+    "name": "Brownish beige",
+    "hex": "#846d60",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "053",
+    "name": "Hazel",
+    "hex": "#d37745",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "062",
+    "name": "Venetian red",
+    "hex": "#e7794d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "195",
+    "name": "Opaline green",
+    "hex": "#029996",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "170",
+    "name": "Azurite blue",
+    "hex": "#018a9e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "215",
+    "name": "Greyish green",
+    "hex": "#01aa80",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "201",
+    "name": "Veronese green",
+    "hex": "#17b58a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "460",
+    "name": "Peacock green",
+    "hex": "#08b07a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "290",
+    "name": "Empire green",
+    "hex": "#029974",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "091",
+    "name": "Light purple",
+    "hex": "#e57ea3",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "082",
+    "name": "Old pink",
+    "hex": "#ea7378",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "145",
+    "name": "Bluish grey",
+    "hex": "#40679d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "075",
+    "name": "Indian red",
+    "hex": "#b8363f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "085",
+    "name": "Bordeaux red",
+    "hex": "#9f303c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "370",
+    "name": "Gentian blue",
+    "hex": "#1483bf",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "089",
+    "name": "Dark carmine",
+    "hex": "#852439",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "151",
+    "name": "Pastel blue",
+    "hex": "#63a6ce",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "155",
+    "name": "Blue jeans",
+    "hex": "#5b90ae",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "169",
+    "name": "Marine blue",
+    "hex": "#0a5c89",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "120",
+    "name": "Violet",
+    "hex": "#594b88",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "141",
+    "name": "Sky blue",
+    "hex": "#6798c4",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "009",
+    "name": "Black",
+    "hex": "#404040",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "011",
+    "name": "Pale yellow",
+    "hex": "#f7ef8d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "031",
+    "name": "Orangish yellow",
+    "hex": "#fdc05d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "099",
+    "name": "Aubergine",
+    "hex": "#5a4057",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "409",
+    "name": "Charcoal grey",
+    "hex": "#423e3b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "240",
+    "name": "Lemon yellow",
+    "hex": "#e9e85b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "041",
+    "name": "Apricot",
+    "hex": "#fdbf68",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "171",
+    "name": "Turquoise blue",
+    "hex": "#67cae0",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "180",
+    "name": "Malachite green",
+    "hex": "#038796",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "065",
+    "name": "Russet",
+    "hex": "#ca582f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "250",
+    "name": "Canary yellow",
+    "hex": "#f6e33b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "191",
+    "name": "Turquoise",
+    "hex": "#59c2b7",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "010",
+    "name": "Yellow",
+    "hex": "#ffe011",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "071",
+    "name": "Salmon pink",
+    "hex": "#f69c9b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "229",
+    "name": "Dark green",
+    "hex": "#02654d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "057",
+    "name": "Chestnut",
+    "hex": "#824433",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "055",
+    "name": "Cinnamon",
+    "hex": "#9d4f2a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "063",
+    "name": "English red",
+    "hex": "#d85f42",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "008",
+    "name": "Greyish black",
+    "hex": "#485058",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "007",
+    "name": "Dark grey",
+    "hex": "#5a6569",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "020",
+    "name": "Golden yellow",
+    "hex": "#fec908",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "081",
+    "name": "Pink",
+    "hex": "#f283ac",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "130",
+    "name": "Royal blue",
+    "hex": "#5b5692",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "211",
+    "name": "Jade green",
+    "hex": "#88cba5",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "069",
+    "name": "Burnt Siena",
+    "hex": "#8e493d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "030",
+    "name": "Orange",
+    "hex": "#f68c43",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "270",
+    "name": "Raspberry red",
+    "hex": "#ee6172",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "280",
+    "name": "Ruby red",
+    "hex": "#d73d4b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "139",
+    "name": "Indigo blue",
+    "hex": "#3d3c5b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "149",
+    "name": "Night blue",
+    "hex": "#2d4e80",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "159",
+    "name": "Prussian blue",
+    "hex": "#2a496f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "140",
+    "name": "Ultramarine",
+    "hex": "#33449a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "403",
+    "name": "Beige",
+    "hex": "#a18f7f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "300",
+    "name": "Fast orange",
+    "hex": "#faa73b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "080",
+    "name": "Carmine Lake",
+    "hex": "#b22a44",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "150",
+    "name": "Sapphire blue",
+    "hex": "#1a5fa6",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "050",
+    "name": "Flame red",
+    "hex": "#f37b22",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "090",
+    "name": "Purple",
+    "hex": "#af578b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "260",
+    "name": "Blue",
+    "hex": "#324a8c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "470",
+    "name": "Spring green",
+    "hex": "#b3d56d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "239",
+    "name": "Spruce green",
+    "hex": "#07874e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "015",
+    "name": "Olive yellow",
+    "hex": "#d0c83a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "016",
+    "name": "Khaki green",
+    "hex": "#b4ae38",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "018",
+    "name": "Olive grey",
+    "hex": "#7d7a26",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "225",
+    "name": "Moss green",
+    "hex": "#6d8c40",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "245",
+    "name": "Light olive 40%",
+    "hex": "#c4c543",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "019",
+    "name": "Olive black",
+    "hex": "#5b582e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "025",
+    "name": "Green ochre",
+    "hex": "#d4a325",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "249",
+    "name": "Olive",
+    "hex": "#6e6e34",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "039",
+    "name": "Olive brown",
+    "hex": "#7d5a21",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "059",
+    "name": "Brown",
+    "hex": "#893526",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "004",
+    "name": "Steel grey",
+    "hex": "#b5c0be",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "006",
+    "name": "Mouse grey",
+    "hex": "#697577",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "005",
+    "name": "Grey",
+    "hex": "#778b93",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "003",
+    "name": "Light grey",
+    "hex": "#d5d8d4",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "002",
+    "name": "Silver grey",
+    "hex": "#e0ded9",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "060",
+    "name": "Vermilion",
+    "hex": "#ed5533",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "100",
+    "name": "Purple violet",
+    "hex": "#964479",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "160",
+    "name": "Cobalt blue (hue)",
+    "hex": "#0277a6",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "035",
+    "name": "Ochre",
+    "hex": "#d89146",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "045",
+    "name": "Vandycke brown",
+    "hex": "#62453c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "111",
+    "name": "Mauve",
+    "hex": "#ab65a5",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "161",
+    "name": "Light blue",
+    "hex": "#30acdd",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "033",
+    "name": "Golden ochre",
+    "hex": "#eca945",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "049",
+    "name": "Umber",
+    "hex": "#493b2f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "070",
+    "name": "Scarlet",
+    "hex": "#d84033",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "110",
+    "name": "Lilac",
+    "hex": "#703b71",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "131",
+    "name": "Periwinkle blue",
+    "hex": "#8c68a5",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "407",
+    "name": "Sepia",
+    "hex": "#5d4d46",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "498",
+    "name": "Silver",
+    "hex": "#8e8f8c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "499",
+    "name": "Gold",
+    "hex": "#9c8d67",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "497",
+    "name": "Bronze",
+    "hex": "#a57767",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "241",
+    "name": "Light lemon yellow",
+    "hex": "#f2edb6",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "021",
+    "name": "Naples yellow",
+    "hex": "#fee761",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "040",
+    "name": "Reddish yellow",
+    "hex": "#f47f2f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "051",
+    "name": "Salmon",
+    "hex": "#f69268",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "200",
+    "name": "Bluish green",
+    "hex": "#028166",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "221",
+    "name": "Light green",
+    "hex": "#bfdb8e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "210",
+    "name": "Emerald green",
+    "hex": "#019b75",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "190",
+    "name": "Greenish blue",
+    "hex": "#027d7c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "231",
+    "name": "Lime green",
+    "hex": "#e4e999",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "230",
+    "name": "Yellow green",
+    "hex": "#80c463",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "pablo",
+    "code": "220",
+    "name": "Grass green",
+    "hex": "#0daf65",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "101",
+    "name": "White",
+    "hex": "#ffffff",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "103",
+    "name": "Ivory",
+    "hex": "#fff2d6",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "102",
+    "name": "Cream",
+    "hex": "#fff0b6",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "104",
+    "name": "Light yellow glaze",
+    "hex": "#f4ee6f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "202",
+    "name": "Arylide yellow",
+    "hex": "#e8d23c",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "205",
+    "name": "Cadmium yellow lemon",
+    "hex": "#ebe963",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "204",
+    "name": "Lazardite green",
+    "hex": "#9fbb4a",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "105",
+    "name": "Light cadmium yellow",
+    "hex": "#ffe53f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "106",
+    "name": "Light chrome yellow",
+    "hex": "#ffde46",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "107",
+    "name": "Cadmium yellow",
+    "hex": "#ffd430",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "108",
+    "name": "Dark cadmium yellow",
+    "hex": "#fec221",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "109",
+    "name": "Dark chrome yellow",
+    "hex": "#faa631",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "111",
+    "name": "Cadmium orange",
+    "hex": "#f68e26",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "210",
+    "name": "Perinone orange",
+    "hex": "#e0662a",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "113",
+    "name": "Orange glaze",
+    "hex": "#f48034",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "115",
+    "name": "Dark cadmium orange",
+    "hex": "#f47932",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "286",
+    "name": "Red jasper",
+    "hex": "#c0392b",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "117",
+    "name": "Light cadmium red",
+    "hex": "#f05543",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "118",
+    "name": "Scarlet red",
+    "hex": "#e74d46",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "121",
+    "name": "Pale geranium lake",
+    "hex": "#ef454f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "219",
+    "name": "Deep scarlet red",
+    "hex": "#e8485d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "223",
+    "name": "Deep red",
+    "hex": "#e33043",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "217",
+    "name": "Middle cadmium red",
+    "hex": "#bb454e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "211",
+    "name": "Pyrrole red",
+    "hex": "#c81e2e",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "126",
+    "name": "Permanent carmine",
+    "hex": "#d8304a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "225",
+    "name": "Dark red",
+    "hex": "#a53154",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "133",
+    "name": "Magenta",
+    "hex": "#924e67",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "142",
+    "name": "Madder",
+    "hex": "#cb3e5c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "226",
+    "name": "Alizarin crimson",
+    "hex": "#dd315c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "127",
+    "name": "Pink carmine",
+    "hex": "#e75274",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "124",
+    "name": "Rose carmine",
+    "hex": "#e75c70",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "123",
+    "name": "Fuchsia",
+    "hex": "#ee4c86",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "125",
+    "name": "Middle purple pink",
+    "hex": "#c23f89",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "128",
+    "name": "Light purple pink",
+    "hex": "#f06d97",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "129",
+    "name": "Pink madder lake",
+    "hex": "#f288b1",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "119",
+    "name": "Light magenta",
+    "hex": "#d786b8",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "325",
+    "name": "Quinacridone magenta",
+    "hex": "#c13584",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "135",
+    "name": "Light red violet",
+    "hex": "#ab679f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "194",
+    "name": "Red violet",
+    "hex": "#87486c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "134",
+    "name": "Crimson",
+    "hex": "#a14d9d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "160",
+    "name": "Manganese violet",
+    "hex": "#9968ac",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "138",
+    "name": "Violet",
+    "hex": "#896bae",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "339",
+    "name": "Tyrian purple",
+    "hex": "#6b3fa0",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "136",
+    "name": "Purple violet",
+    "hex": "#72589f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "350",
+    "name": "Dark ultramarine violet",
+    "hex": "#3b3f8c",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "137",
+    "name": "Blue violet",
+    "hex": "#59519d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "249",
+    "name": "Mauve",
+    "hex": "#60569f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "141",
+    "name": "Delft blue",
+    "hex": "#484e9e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "157",
+    "name": "Dark indigo",
+    "hex": "#3d4a5b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "247",
+    "name": "Indanthrene blue",
+    "hex": "#445d97",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "151",
+    "name": "Helioblue reddish",
+    "hex": "#1a70b8",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "143",
+    "name": "Cobalt blue",
+    "hex": "#0069b4",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "120",
+    "name": "Ultramarine",
+    "hex": "#506cb3",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "150",
+    "name": "Fra angelico blue",
+    "hex": "#2e5fa3",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "140",
+    "name": "Light ultramarine",
+    "hex": "#659ad1",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "146",
+    "name": "Sky blue",
+    "hex": "#85b1de",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "348",
+    "name": "Aquamarine blue",
+    "hex": "#6fbfb0",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "144",
+    "name": "Cobalt blue greenish",
+    "hex": "#196cb5",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "110",
+    "name": "Phthalo blue",
+    "hex": "#0e7cc1",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "152",
+    "name": "Middle phthalo blue",
+    "hex": "#349bd6",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "145",
+    "name": "Light phthalo blue",
+    "hex": "#43abe0",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "149",
+    "name": "Bluish turquoise",
+    "hex": "#0076a1",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "246",
+    "name": "Prussian blue",
+    "hex": "#0f6394",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "155",
+    "name": "Helio turquoise",
+    "hex": "#027d90",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "153",
+    "name": "Cobalt turquoise",
+    "hex": "#0081a1",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "154",
+    "name": "Light cobalt turquoise",
+    "hex": "#67cada",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "156",
+    "name": "Cobalt green",
+    "hex": "#00b9bd",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "158",
+    "name": "Deep cobalt green",
+    "hex": "#116a60",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "159",
+    "name": "Hooker\u2019s green",
+    "hex": "#037764",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "264",
+    "name": "Dark phthalo green",
+    "hex": "#009177",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "276",
+    "name": "Chrome oxide green fiery",
+    "hex": "#00977e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "161",
+    "name": "Phthalo green",
+    "hex": "#00af90",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "163",
+    "name": "Emerald green",
+    "hex": "#00af74",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "162",
+    "name": "Light phthalo green",
+    "hex": "#3cba8e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "171",
+    "name": "Light green",
+    "hex": "#9fd085",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "166",
+    "name": "Grass green",
+    "hex": "#76c15e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "112",
+    "name": "Leaf green",
+    "hex": "#4bb85b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "266",
+    "name": "Permanent green",
+    "hex": "#238945",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "167",
+    "name": "Permanent green olive",
+    "hex": "#4c794e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "267",
+    "name": "Pine green",
+    "hex": "#305c48",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "278",
+    "name": "Chrome oxide green",
+    "hex": "#4a604b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "165",
+    "name": "Juniper green",
+    "hex": "#43684c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "372",
+    "name": "Bohemian green earth",
+    "hex": "#7c8a5e",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "173",
+    "name": "Olive green yellowish",
+    "hex": "#5a5c43",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "170",
+    "name": "May green",
+    "hex": "#9eb955",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "168",
+    "name": "Earth green yellowish",
+    "hex": "#82a254",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "174",
+    "name": "Chromium green opaque",
+    "hex": "#64714f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "261",
+    "name": "Green jasper",
+    "hex": "#8ca06a",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "172",
+    "name": "Earth green",
+    "hex": "#728c6f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "169",
+    "name": "Caput mortuum",
+    "hex": "#9a5d58",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "192",
+    "name": "India red",
+    "hex": "#91474a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "263",
+    "name": "Caput mortuum violet",
+    "hex": "#814d50",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "193",
+    "name": "Burnt carmine",
+    "hex": "#a95163",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "130",
+    "name": "Salmon",
+    "hex": "#f59791",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "131",
+    "name": "Coral",
+    "hex": "#f69b99",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "214",
+    "name": "Thulite brownish",
+    "hex": "#c4a182",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "132",
+    "name": "Beige red",
+    "hex": "#fbc19f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "216",
+    "name": "Light zircon red",
+    "hex": "#e8927a",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "189",
+    "name": "Cinnamon",
+    "hex": "#e3a792",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "213",
+    "name": "Thulite reddish",
+    "hex": "#d99b8e",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "191",
+    "name": "Pompeian red",
+    "hex": "#e57c83",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "215",
+    "name": "Thulite yellowish",
+    "hex": "#e8c9a3",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "190",
+    "name": "Venetian red",
+    "hex": "#dc7d75",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "188",
+    "name": "Sanguine",
+    "hex": "#d47154",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "187",
+    "name": "Burnt ochre",
+    "hex": "#d79663",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "186",
+    "name": "Terracotta",
+    "hex": "#ea8d58",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "285",
+    "name": "Golden ochre",
+    "hex": "#d99a3e",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "183",
+    "name": "Light yellow ochre",
+    "hex": "#f0bb5e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "185",
+    "name": "Naples yellow",
+    "hex": "#f8d15a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "184",
+    "name": "Dark Naples ochre",
+    "hex": "#f4c25b",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "268",
+    "name": "Green gold",
+    "hex": "#c99439",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "182",
+    "name": "Brown ochre",
+    "hex": "#c2915d",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "180",
+    "name": "Raw umber",
+    "hex": "#9a734a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "179",
+    "name": "Bistre",
+    "hex": "#7c5f4c",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "176",
+    "name": "Van-Dyck-brown",
+    "hex": "#6b5853",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "178",
+    "name": "Nougat",
+    "hex": "#927b6a",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "280",
+    "name": "Burnt umber",
+    "hex": "#675445",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "283",
+    "name": "Burnt siena",
+    "hex": "#895a47",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "177",
+    "name": "Walnut brown",
+    "hex": "#5c4f47",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "175",
+    "name": "Dark sepia",
+    "hex": "#464847",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "275",
+    "name": "Warm grey VI",
+    "hex": "#575456",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "274",
+    "name": "Warm grey V",
+    "hex": "#625f60",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "273",
+    "name": "Warm grey IV",
+    "hex": "#7a7d7f",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "238",
+    "name": "Slate green",
+    "hex": "#a9b79a",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "272",
+    "name": "Warm grey III",
+    "hex": "#a6a39e",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "271",
+    "name": "Warm grey II",
+    "hex": "#c5bfbc",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "270",
+    "name": "Warm grey I",
+    "hex": "#d8d0cd",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "237",
+    "name": "Serpentine grey",
+    "hex": "#a9bdb0",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "230",
+    "name": "Cold grey I",
+    "hex": "#c9d1d7",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "337",
+    "name": "Amethyst grey",
+    "hex": "#b3aec4",
+    "source": "digital-reference"
+  },
+  {
+    "series": "polychromos",
+    "code": "231",
+    "name": "Cold grey II",
+    "hex": "#bcc3ca",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "232",
+    "name": "Cold grey III",
+    "hex": "#abafb6",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "233",
+    "name": "Cold grey IV",
+    "hex": "#8d9397",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "234",
+    "name": "Cold grey V",
+    "hex": "#6d7176",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "235",
+    "name": "Cold grey VI",
+    "hex": "#565657",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "181",
+    "name": "Payne\u2019s grey",
+    "hex": "#484e55",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "199",
+    "name": "Black",
+    "hex": "#040506",
+    "source": "manufacturer-chart"
+  },
+  {
+    "series": "polychromos",
+    "code": "251",
+    "name": "Silver",
+    "hex": "#ccced0",
+    "source": "manufacturer-chart",
+    "metallic": true
+  },
+  {
+    "series": "polychromos",
+    "code": "250",
+    "name": "Gold",
+    "hex": "#cbbe8b",
+    "source": "manufacturer-chart",
+    "metallic": true
+  },
+  {
+    "series": "polychromos",
+    "code": "252",
+    "name": "Copper",
+    "hex": "#b09092",
+    "source": "manufacturer-chart",
+    "metallic": true
+  }
+]

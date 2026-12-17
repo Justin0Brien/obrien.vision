@@ -4,8 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "predev": "npm run build:pixel",
     "dev": "astro dev",
-    "start": "astro dev",
+    "start": "npm run dev",
+    "build:pixel": "npm ci --prefix apps/pixel --no-audit --no-fund && npm run build --prefix apps/pixel",
+    "prebuild": "npm run build:pixel",
     "build": "astro check && astro build",
     "preview": "astro preview",
     "check": "astro check"

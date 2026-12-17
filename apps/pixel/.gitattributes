@@ -1,0 +1,6 @@
+# Preserve the downloaded research references and third-party notices verbatim.
+research/*.pdf binary
+research/ntc.js -whitespace
+research/poly-page.html -whitespace
+public/fonts/*.txt -whitespace
+public/licenses/*.txt -whitespace

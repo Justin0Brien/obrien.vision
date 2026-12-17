@@ -13,3 +13,6 @@ node_modules/
 *.swp
 .vscode/*
 !.vscode/extensions.json
+
+# Generated from apps/pixel by npm run build:pixel
+/public/pixel/
