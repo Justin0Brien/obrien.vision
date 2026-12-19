@@ -1,9 +1,17 @@
 import names from '../data/colour-names.json'
+import xkcdNames from '../data/xkcd-colour-names.json'
+import cssNames from '../data/css-colour-names.json'
 import catalogue from '../data/pencils.json'
 
 export type RGB = readonly [number, number, number]
 export type Lab = readonly [number, number, number]
 export type Series = 'luminance' | 'polychromos' | 'pablo'
+export type NamingLibrary = 'ntc' | 'xkcd' | 'css'
+export const NAMING_LIBRARIES: Record<NamingLibrary, { name: string; count: number }> = {
+  ntc: { name: 'Name that Color', count: names.length },
+  xkcd: { name: 'xkcd survey', count: xkcdNames.length },
+  css: { name: 'CSS web colours', count: cssNames.length },
+}
 export type Pencil = {
   series: Series
   code: string
@@ -85,17 +93,39 @@ export function deltaE(a: Lab, b: Lab): number {
   return Math.sqrt((dl / sl) ** 2 + (dc / sc) ** 2 + (dH / sh) ** 2 + rt * (dc / sc) * (dH / sh))
 }
 
-const namedColours = names.map(n => ({ ...n, lab: rgbToLab(hexToRgb(n.hex)) }))
+const namedColours = Object.fromEntries(Object.entries({ ntc: names, xkcd: xkcdNames, css: cssNames })
+  .map(([id, entries]) => [id, entries.map(n => ({ ...n, lab: rgbToLab(hexToRgb(n.hex)) }))])) as Record<NamingLibrary, { name: string; hex: string; lab: Lab }[]>
 export const pencils = (catalogue as Pencil[]).map(p => ({ ...p, lab: rgbToLab(hexToRgb(p.hex)) }))
 
-export function colourName(rgb: RGB): string {
+export function colourName(rgb: RGB, library: NamingLibrary = 'ntc'): string {
   const lab = rgbToLab(rgb)
-  let closest = namedColours[0], distance = Infinity
-  for (const colour of namedColours) {
+  const references = namedColours[library]
+  let closest = references[0], distance = Infinity
+  for (const colour of references) {
     const d = deltaE(lab, colour.lab)
     if (d < distance) { closest = colour; distance = d }
   }
   return closest.name
+}
+
+// Broad, deliberately approximate families based on the sampled colour itself,
+// independent of the naming library. Neutral guards avoid assigning a hue to grey.
+export function colourFamily(rgb: RGB): string {
+  const [h, s, l] = rgbToHsl(rgb)
+  const [lightness, a, b] = rgbToLab(rgb)
+  const chroma = Math.hypot(a, b)
+  if (lightness < 12 && chroma < 12) return 'Black'
+  if (lightness > 95 && chroma < 7) return 'White'
+  if (chroma < 8) return 'Grey'
+  if (h >= 345 || h < 15) return l >= 65 ? 'Pink' : 'Red'
+  if (h < 65 && lightness < 65 && (h < 45 || s < 65)) return 'Brown'
+  if (h < 45) return 'Orange'
+  if (h < 70) return 'Yellow'
+  if (h < 165) return 'Green'
+  if (h < 195) return 'Teal'
+  if (h < 260) return 'Blue'
+  if (h < 290 || (h < 335 && l < 55)) return 'Purple'
+  return 'Pink'
 }
 
 export function matchPencils(rgb: RGB, series: Series | 'all' = 'all'): Match[] {

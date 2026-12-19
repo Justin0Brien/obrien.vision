@@ -1,6 +1,6 @@
 # pixel.
 
-A private, mobile-first colour companion for artists. Open a photograph, move it beneath the centre crosshair, and find its closest named colour and professional coloured pencils. This is the canonical website source for the unlisted app at **https://obrien.vision/pixel**.
+A private, mobile-first colour companion for artists. Open a photograph, pick a point with the crosshair, and find its closest named colour and professional coloured pencils. This is the canonical website source for the unlisted app at **https://obrien.vision/pixel**.
 
 ## Run
 
@@ -24,10 +24,11 @@ The website's normal push-to-main Cloudflare deployment publishes Pixel. Its bui
 ## Using Pixel
 
 - **Open:** the file picker offers Photos, camera, and files when the device supports them. Drag and drop or paste image data from the clipboard. The arrow beside Open image accepts direct image URLs when the host allows cross-origin access.
-- **Explore:** drag with one finger; pinch with two. On desktop, drag and scroll, or use the zoom buttons. Double-tap to zoom in or return to fit. The image initially fills the viewer; the fit button shows the whole image.
+- **Explore:** tap or click anywhere to place the crosshair; drag the crosshair to adjust it. Drag elsewhere to pan the image, as before. Pinch with two fingers, scroll, or use the zoom buttons. Double-tap to zoom in or return to fit. Images open fully fitted; Fit and window resizing preserve the selected source pixel. Tapping the background does not pick a colour.
 - **Sample:** choose one pixel or a circular average of 5, 11, 21, or 41 source pixels in diameter. The outlined circle shows the sampled area at the current zoom. At image edges only valid pixels contribute. The mean is arithmetic sRGB, over white for transparent areas.
 - **Match:** filter Luminance, Polychromos, or Pablo. Lower CIEDE2000 ΔE means closer digital colour. Metallic pencils are catalogued but excluded from matching. On a phone, the closest pencil is visible immediately; expand the bottom panel to compare others.
-- **Keep:** tap the bookmark to save up to 40 colours locally. Export CSV with RGB, hex, names, and the three nearest pencils. Tap a saved swatch to view or remove it.
+- **Name:** choose Name that Color (the original default), xkcd survey, or CSS web colours beside the colour-family label. The nearest name changes; the sampled RGB, family and pencil matches stay the same. Pixel remembers the library on this device. Broad colour families such as Red, Green and Brown make evocative names easier to understand.
+- **Keep:** tap the bookmark to save up to 40 colours locally. Saved names retain their original naming library when you switch libraries. Export CSV with RGB, hex, names, colour families, naming sources and the three nearest pencils. Existing saved colours remain compatible. Tap a saved swatch to view or remove it.
 - **Focus:** expand the image to the whole app viewport and keep a compact colour readout.
 - **Keyboard:** focus the viewer, then use arrows to sample adjacent image pixels; Shift moves 10 pixels. `+`/`−` zoom, `0` fits, `S` saves, `F` toggles focus, Escape exits focus, and Cmd/Ctrl+O opens an image.
 
@@ -47,6 +48,6 @@ See [research/README.md](research/README.md) for sources, reproducible extractio
 
 ## Project
 
-React, TypeScript and Vite. Image processing is entirely on the device. No analytics, remote fonts, or upload endpoints. Only saved colour metadata is stored in localStorage. The example photo is bundled; opening an external image URL contacts that image's host directly.
+React, TypeScript and Vite. Image processing is entirely on the device. No analytics, remote fonts, or upload endpoints. Only the naming preference and saved colour metadata are stored in localStorage. The example photo is bundled; opening an external image URL contacts that image's host directly.
 
 Source files are under `src/`, factual reference data under `src/data/`, and offline static assets under `public/`. Browser verification artifacts are ignored under `output/playwright/`.

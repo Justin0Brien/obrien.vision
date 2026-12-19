@@ -33,6 +33,17 @@ Every pencil in `src/data/pencils.json` has a series, number, name, approximate 
 
 The NTC source credits Resene Paints' RGB Values List (2001), Wikipedia, Crayola and colour-name dictionaries. See its original source notice and the linked project's credits.
 
+## Additional naming libraries and colour families
+
+Added 19 December 2026. Both libraries are bundled locally and use the same CIEDE2000 nearest-reference matching as Name that Color. Switching libraries does not change the sampled RGB or pencil rankings.
+
+- **xkcd survey:** 949 entries from [Randall Munroe’s colour survey](https://xkcd.com/color/rgb/). The canonical [rgb.txt](https://xkcd.com/color/rgb.txt) declares [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The retained source is `xkcd-rgb.txt`; only the first letter is capitalised for display. Informal and playful survey wording is retained. The web page describes 954 entries; its notes explain that survey artifacts were removed from the downloadable file, which contains 949.
+- **CSS web colours:** 148 opaque keyword/RGB pairs from the [CSS Color 4 named-colour table](https://www.w3.org/TR/css-color-4/#named-colors), retained as `css-named-colours.csv`. Aliases such as gray/grey remain separate references, so these represent 139 distinct RGB values. Transparent and context-dependent colours are excluded. Keywords are spaced and capitalised for readability (for example `darkslategray` → “Dark Slate Gray”); the factual RGB values are unchanged.
+
+Rebuild these two JSON tables with `python3 scripts/build-colour-names.py`. It reads the retained snapshots and makes no network requests.
+
+Families are Pixel’s own approximate descriptive categories, not claims of membership in a commercial palette. Hue, HSL lightness and CIELAB lightness/chroma distinguish Red, Orange, Yellow, Green, Teal, Blue, Purple, Pink, Brown and the neutrals Black, Grey and White. Neutral guards run before hue classification; darker warm colours are generally Brown, and lighter reds are Pink. Boundaries are heuristic and do not depend on the selected naming library. The NTC reference “Lotus” (#863C3C) is in the Red family. Saved colours preserve their chosen name and source; older saved colours default to the original NTC source. CSV exports include the family and source library.
+
 ## Matching method
 
 sRGB is linearised using the IEC transfer function, converted to CIE XYZ, then CIELAB with D65 reference white and 2° observer. CIEDE2000 uses kL = kC = kH = 1. [Sharma, Wu & Dalal's implementation notes and test data](https://hajim.rochester.edu/ece/sites/gsharma/ciede2000/) supply the independent reference pairs tested in `src/lib/colour.test.ts`.

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { colourName, deltaE, hexToRgb, matchPencils, pencils, rgbToHex, rgbToHsl, rgbToLab } from './colour'
+import { colourFamily, colourName, deltaE, hexToRgb, matchPencils, NAMING_LIBRARIES, pencils, rgbToHex, rgbToHsl, rgbToLab } from './colour'
 import type { Lab } from './colour'
 
 describe('CIEDE2000', () => {
@@ -60,5 +60,26 @@ describe('colour references', () => {
     expect(matchPencils([160, 150, 130]).every(p => !p.metallic)).toBe(true)
     expect(colourName([0, 0, 0])).toBe('Black')
     expect(colourName([255, 255, 255])).toBe('White')
+  })
+  it('uses distinct, attributed naming libraries for the same sampled colour', () => {
+    expect(Object.values(NAMING_LIBRARIES).map(library => library.count)).toEqual([1566, 949, 148])
+    expect(colourName(hexToRgb('#863c3c'))).toBe('Lotus')
+    expect(colourName(hexToRgb('#863c3c'), 'xkcd')).not.toBe('Lotus')
+    expect(colourName(hexToRgb('#863c3c'), 'css')).not.toBe('Lotus')
+    expect(colourName(hexToRgb('#acc2d9'), 'xkcd')).toBe('Cloudy blue')
+    expect(colourName(hexToRgb('#663399'), 'css')).toBe('Rebecca Purple')
+    for (const library of ['ntc', 'xkcd', 'css'] as const) {
+      expect(colourName([0, 0, 0], library)).toBe('Black')
+      expect(colourName([255, 255, 255], library)).toBe('White')
+    }
+  })
+  it.each([
+    ['#863c3c', 'Red'], ['#ff0000', 'Red'], ['#ffc0cb', 'Pink'],
+    ['#8b4513', 'Brown'], ['#ffa500', 'Orange'], ['#ffff00', 'Yellow'],
+    ['#008000', 'Green'], ['#008080', 'Teal'], ['#0000ff', 'Blue'],
+    ['#800080', 'Purple'], ['#808080', 'Grey'], ['#000000', 'Black'], ['#ffffff', 'White'],
+    ['#090a0b', 'Black'], ['#fdfdfc', 'White'], ['#82807f', 'Grey'],
+  ])('describes %s as the %s family independently of the specific name', (hex, family) => {
+    expect(colourFamily(hexToRgb(hex))).toBe(family)
   })
 })
