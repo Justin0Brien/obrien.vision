@@ -1,0 +1,238 @@
+{
+  "id": "grumbacher-max",
+  "brand": "Grumbacher",
+  "name": "Max Water Mixable Oil",
+  "medium": "oil",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "1",
+      "name": "Alizarin Crimson",
+      "hex": "#4E0317"
+    },
+    {
+      "code": "23",
+      "name": "Burnt Sienna",
+      "hex": "#672F21"
+    },
+    {
+      "code": "24",
+      "name": "Burnt Umber",
+      "hex": "#2C2118"
+    },
+    {
+      "code": "25",
+      "name": "Cadmium-Barium Orange",
+      "hex": "#FB6100"
+    },
+    {
+      "code": "26",
+      "name": "Cadmium-Barium Red Deep",
+      "hex": "#902A35"
+    },
+    {
+      "code": "27",
+      "name": "Cadmium-Barium Red Light",
+      "hex": "#D72D2C"
+    },
+    {
+      "code": "29",
+      "name": "Cadmium-Barium Red Med",
+      "hex": "#A7000C"
+    },
+    {
+      "code": "30",
+      "name": "Cadmiium-Barium Red Vermillion",
+      "hex": "#C4323A"
+    },
+    {
+      "code": "31",
+      "name": "Cadmium-Barium Yellow Deep",
+      "hex": "#FF9C00"
+    },
+    {
+      "code": "33",
+      "name": "Cadmium-Barium Yellow Light",
+      "hex": "#FEBC00"
+    },
+    {
+      "code": "34",
+      "name": "Cadmium-Barium Yellow Med",
+      "hex": "#FF9E00"
+    },
+    {
+      "code": "36",
+      "name": "Cadmium-Barium Yellow Pale",
+      "hex": "#FEDD00"
+    },
+    {
+      "code": "40",
+      "name": "Cerulean Blue",
+      "hex": "#005984"
+    },
+    {
+      "code": "48",
+      "name": "Chromium Oxide Green",
+      "hex": "#436542"
+    },
+    {
+      "code": "49",
+      "name": "Cobalt Blue",
+      "hex": "#002E55"
+    },
+    {
+      "code": "60",
+      "name": "Diarylide Yellow",
+      "hex": "#FF8800"
+    },
+    {
+      "code": "61",
+      "name": "Dioxazine Purple",
+      "hex": "#1F1A17"
+    },
+    {
+      "code": "76",
+      "name": "French Ultramarine Blue",
+      "hex": "#0D0D20"
+    },
+    {
+      "code": "95",
+      "name": "Grumbacher Red",
+      "hex": "#C40F00"
+    },
+    {
+      "code": "109",
+      "name": "Indanthrone Blue",
+      "hex": "#1F1A26"
+    },
+    {
+      "code": "115",
+      "name": "Ivory Black",
+      "hex": "#2F2E2E"
+    },
+    {
+      "code": "116",
+      "name": "Lamp Black",
+      "hex": "#2B2D2F"
+    },
+    {
+      "code": "134",
+      "name": "Mars Black",
+      "hex": "#222121"
+    },
+    {
+      "code": "146",
+      "name": "Naples Yellow",
+      "hex": "#EBB059"
+    },
+    {
+      "code": "160",
+      "name": "Permanent Blue",
+      "hex": "#141622"
+    },
+    {
+      "code": "163",
+      "name": "Perylene Maroon",
+      "hex": "#621C28"
+    },
+    {
+      "code": "166",
+      "name": "Prussian Green",
+      "hex": "#12241E"
+    },
+    {
+      "code": "168",
+      "name": "Prussian Blue",
+      "hex": "#17120C"
+    },
+    {
+      "code": "169",
+      "name": "Quinacridone Orange",
+      "hex": "#43150B"
+    },
+    {
+      "code": "170",
+      "name": "Quinacridone Red",
+      "hex": "#A2001C"
+    },
+    {
+      "code": "171",
+      "name": "Raw Sienna",
+      "hex": "#975C2A"
+    },
+    {
+      "code": "172",
+      "name": "Raw Umber",
+      "hex": "#342C22"
+    },
+    {
+      "code": "187",
+      "name": "Sap Green",
+      "hex": "#132114"
+    },
+    {
+      "code": "203",
+      "name": "Thalo Blue",
+      "hex": "#190C32"
+    },
+    {
+      "code": "205",
+      "name": "Thalo Green BS",
+      "hex": "#002522"
+    },
+    {
+      "code": "208",
+      "name": "Thalo Red Rose",
+      "hex": "#880016"
+    },
+    {
+      "code": "210",
+      "name": "Thalo Yellow Green",
+      "hex": "#3FA30C"
+    },
+    {
+      "code": "211",
+      "name": "Thio Violet",
+      "hex": "#5E0A1C"
+    },
+    {
+      "code": "223",
+      "name": "Venetian Red",
+      "hex": "#752B1D"
+    },
+    {
+      "code": "244",
+      "name": "Yellow Ochre",
+      "hex": "#B97E1E"
+    },
+    {
+      "code": "248",
+      "name": "Zinc White",
+      "hex": "#FBF5E0"
+    },
+    {
+      "code": "306",
+      "name": "Thalo Green YS",
+      "hex": "#003125"
+    },
+    {
+      "code": "307",
+      "name": "Ultramarine Blue Deep",
+      "hex": "#0F1324"
+    },
+    {
+      "code": "309",
+      "name": "Cobalt Turqouise",
+      "hex": "#00A3A7"
+    },
+    {
+      "code": "21211",
+      "name": "Titanium White",
+      "hex": "#FDFDF7"
+    }
+  ]
+}

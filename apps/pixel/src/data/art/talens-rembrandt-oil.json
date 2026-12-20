@@ -1,0 +1,208 @@
+{
+  "id": "talens-rembrandt-oil",
+  "brand": "Royal Talens",
+  "name": "Rembrandt Oil",
+  "medium": "oil",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "105",
+      "name": "Titanium White",
+      "hex": "#FDFEF9"
+    },
+    {
+      "code": "207",
+      "name": "Cadm. Yellow Lemon",
+      "hex": "#F8DE02"
+    },
+    {
+      "code": "211",
+      "name": "Cadmium Orange",
+      "hex": "#FF6E0E"
+    },
+    {
+      "code": "227",
+      "name": "Yellow Ochre",
+      "hex": "#AC7726"
+    },
+    {
+      "code": "232",
+      "name": "Orange Ochre",
+      "hex": "#934C2C"
+    },
+    {
+      "code": "234",
+      "name": "Raw Sienna",
+      "hex": "#8B5F2F"
+    },
+    {
+      "code": "271",
+      "name": "Cadmium Yellow M",
+      "hex": "#FFC000"
+    },
+    {
+      "code": "303",
+      "name": "Cadmium Red L",
+      "hex": "#E73808"
+    },
+    {
+      "code": "306",
+      "name": "Cadmium Red D",
+      "hex": "#B61523"
+    },
+    {
+      "code": "311",
+      "name": "Vermilion",
+      "hex": "#F54500"
+    },
+    {
+      "code": "314",
+      "name": "Cadmium Red M",
+      "hex": "#CD261E"
+    },
+    {
+      "code": "318",
+      "name": "Carmine",
+      "hex": "#70111C"
+    },
+    {
+      "code": "334",
+      "name": "Scarlet",
+      "hex": "#8F1023"
+    },
+    {
+      "code": "342",
+      "name": "Perm.Madder D",
+      "hex": "#631E2B"
+    },
+    {
+      "code": "349",
+      "name": "Venetian Red",
+      "hex": "#783026"
+    },
+    {
+      "code": "366",
+      "name": "Quinacridone Rose",
+      "hex": "#7F1A2A"
+    },
+    {
+      "code": "408",
+      "name": "Raw Umber",
+      "hex": "#322B26"
+    },
+    {
+      "code": "409",
+      "name": "Burnt Umber",
+      "hex": "#3C2823"
+    },
+    {
+      "code": "411",
+      "name": "Burnt Sienna",
+      "hex": "#65382F"
+    },
+    {
+      "code": "506",
+      "name": "Ultramarine D",
+      "hex": "#1E1DA0"
+    },
+    {
+      "code": "507",
+      "name": "Ultramarine Violet",
+      "hex": "#4E4395"
+    },
+    {
+      "code": "508",
+      "name": "Prussian Blue",
+      "hex": "#181C2B"
+    },
+    {
+      "code": "515",
+      "name": "Cobalt Blue D",
+      "hex": "#182864"
+    },
+    {
+      "code": "534",
+      "name": "Cerulean Blue",
+      "hex": "#0079C2"
+    },
+    {
+      "code": "537",
+      "name": "Perm.Violet M",
+      "hex": "#630036"
+    },
+    {
+      "code": "539",
+      "name": "Cobalt Violet",
+      "hex": "#843D6F"
+    },
+    {
+      "code": "568",
+      "name": "Perm. Blue Violet",
+      "hex": "#571872"
+    },
+    {
+      "code": "576",
+      "name": "Phthalo BlueGreen",
+      "hex": "#1D1638"
+    },
+    {
+      "code": "583",
+      "name": "Phthalo Blue Red",
+      "hex": "#072B73"
+    },
+    {
+      "code": "585",
+      "name": "Indanthrene Blue",
+      "hex": "#1E202F"
+    },
+    {
+      "code": "586",
+      "name": "Cobalt Turq.Blue",
+      "hex": "#00607E"
+    },
+    {
+      "code": "610",
+      "name": "Cobalt Green",
+      "hex": "#00685A"
+    },
+    {
+      "code": "616",
+      "name": "Viridian",
+      "hex": "#005955"
+    },
+    {
+      "code": "623",
+      "name": "Sap Green",
+      "hex": "#49633D"
+    },
+    {
+      "code": "668",
+      "name": "Chromium Ox.Green",
+      "hex": "#456A42"
+    },
+    {
+      "code": "680",
+      "name": "Phthalo GreenBlue",
+      "hex": "#004334"
+    },
+    {
+      "code": "681",
+      "name": "Phthalo Green Yellow",
+      "hex": "#005228"
+    },
+    {
+      "code": "682",
+      "name": "Cobalt Turq.Green",
+      "hex": "#237D56"
+    },
+    {
+      "code": "701",
+      "name": "Ivory Black",
+      "hex": "#313336"
+    }
+  ]
+}

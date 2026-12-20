@@ -1,0 +1,375 @@
+{
+  "id": "derwent-studio",
+  "brand": "Derwent",
+  "name": "Studio",
+  "medium": "pencil",
+  "provenance": {
+    "url": "https://media.accobrandspartner.com/a/431951",
+    "method": "Manufacturer chart; median sRGB of printed swatches (digital approximation)",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "1",
+      "name": "Zinc Yellow",
+      "hex": "#F8EF8A"
+    },
+    {
+      "code": "2",
+      "name": "Lemon Cadmium",
+      "hex": "#F8EE82"
+    },
+    {
+      "code": "3",
+      "name": "Gold",
+      "hex": "#FEE625",
+      "specialEffect": true
+    },
+    {
+      "code": "4",
+      "name": "Primrose Yellow",
+      "hex": "#F8F08F"
+    },
+    {
+      "code": "5",
+      "name": "Straw Yellow",
+      "hex": "#FBF088"
+    },
+    {
+      "code": "6",
+      "name": "Deep Cadmium",
+      "hex": "#FFEA1E"
+    },
+    {
+      "code": "7",
+      "name": "Naples Yellow",
+      "hex": "#FDE535"
+    },
+    {
+      "code": "8",
+      "name": "Middle Chrome",
+      "hex": "#F9B821"
+    },
+    {
+      "code": "9",
+      "name": "Deep Chrome",
+      "hex": "#F49E37"
+    },
+    {
+      "code": "10",
+      "name": "Orange Chrome",
+      "hex": "#F49041"
+    },
+    {
+      "code": "11",
+      "name": "Spectrum Orange",
+      "hex": "#F2844A"
+    },
+    {
+      "code": "12",
+      "name": "Scarlet Lake",
+      "hex": "#F07A51"
+    },
+    {
+      "code": "13",
+      "name": "Pale Vermilion",
+      "hex": "#F07D4F"
+    },
+    {
+      "code": "14",
+      "name": "Deep Vermilion",
+      "hex": "#ED7350"
+    },
+    {
+      "code": "15",
+      "name": "Geranium Lake",
+      "hex": "#EA5B48"
+    },
+    {
+      "code": "16",
+      "name": "Pale Peach",
+      "hex": "#FEF2CF"
+    },
+    {
+      "code": "17",
+      "name": "Pink Madder Lake",
+      "hex": "#F6B5A0"
+    },
+    {
+      "code": "18",
+      "name": "Rose Pink",
+      "hex": "#F9CCDA"
+    },
+    {
+      "code": "19",
+      "name": "Madder Carmine",
+      "hex": "#E44138"
+    },
+    {
+      "code": "20",
+      "name": "Crimson Lake",
+      "hex": "#E23B39"
+    },
+    {
+      "code": "21",
+      "name": "Rose Madder Lake",
+      "hex": "#E5475B"
+    },
+    {
+      "code": "22",
+      "name": "Magenta",
+      "hex": "#B35B9E"
+    },
+    {
+      "code": "23",
+      "name": "Imperial Purple",
+      "hex": "#5F3B73"
+    },
+    {
+      "code": "24",
+      "name": "Red Violet Lake",
+      "hex": "#7C467C"
+    },
+    {
+      "code": "25",
+      "name": "Dark Violet",
+      "hex": "#635297"
+    },
+    {
+      "code": "26",
+      "name": "Light Violet",
+      "hex": "#B7A0CD"
+    },
+    {
+      "code": "27",
+      "name": "Blue Violet Lake",
+      "hex": "#6E7FBE"
+    },
+    {
+      "code": "28",
+      "name": "Delft Blue",
+      "hex": "#414C91"
+    },
+    {
+      "code": "29",
+      "name": "Ultramarine",
+      "hex": "#364893"
+    },
+    {
+      "code": "30",
+      "name": "Smalt Blue",
+      "hex": "#3887C5"
+    },
+    {
+      "code": "31",
+      "name": "Cobalt Blue",
+      "hex": "#1153A0"
+    },
+    {
+      "code": "32",
+      "name": "Spectrum Blue",
+      "hex": "#3663A9"
+    },
+    {
+      "code": "33",
+      "name": "Light Blue",
+      "hex": "#209ED8"
+    },
+    {
+      "code": "34",
+      "name": "Sky Blue",
+      "hex": "#A7DBEC"
+    },
+    {
+      "code": "35",
+      "name": "Prussian Blue",
+      "hex": "#2B599F"
+    },
+    {
+      "code": "36",
+      "name": "Indigo",
+      "hex": "#395777"
+    },
+    {
+      "code": "37",
+      "name": "Oriental Blue",
+      "hex": "#317BBF"
+    },
+    {
+      "code": "38",
+      "name": "Kingfisher",
+      "hex": "#008BCC"
+    },
+    {
+      "code": "39",
+      "name": "Turquoise Blue",
+      "hex": "#77C8D7"
+    },
+    {
+      "code": "40",
+      "name": "Turquoise Green",
+      "hex": "#AAD8D9"
+    },
+    {
+      "code": "41",
+      "name": "Jade Green",
+      "hex": "#14AEAB"
+    },
+    {
+      "code": "42",
+      "name": "Juniper Green",
+      "hex": "#046E46"
+    },
+    {
+      "code": "43",
+      "name": "Bottle Green",
+      "hex": "#0B6A44"
+    },
+    {
+      "code": "44",
+      "name": "Water Green",
+      "hex": "#B5D8AF"
+    },
+    {
+      "code": "45",
+      "name": "Mineral Green",
+      "hex": "#0E7340"
+    },
+    {
+      "code": "46",
+      "name": "Emerald Green",
+      "hex": "#3CAE51"
+    },
+    {
+      "code": "47",
+      "name": "Grass Green",
+      "hex": "#7EBC48"
+    },
+    {
+      "code": "48",
+      "name": "May Green",
+      "hex": "#A8CB39"
+    },
+    {
+      "code": "49",
+      "name": "Sap Green",
+      "hex": "#1D8644"
+    },
+    {
+      "code": "50",
+      "name": "Cedar Green",
+      "hex": "#5C7F46"
+    },
+    {
+      "code": "51",
+      "name": "Olive Green",
+      "hex": "#7B812F"
+    },
+    {
+      "code": "52",
+      "name": "Bronze",
+      "hex": "#9C783A",
+      "specialEffect": true
+    },
+    {
+      "code": "53",
+      "name": "Sepia",
+      "hex": "#89724B"
+    },
+    {
+      "code": "54",
+      "name": "Burnt Umber",
+      "hex": "#594C3A"
+    },
+    {
+      "code": "55",
+      "name": "Vandyke Brown",
+      "hex": "#82512D"
+    },
+    {
+      "code": "56",
+      "name": "Raw Umber",
+      "hex": "#C88A35"
+    },
+    {
+      "code": "57",
+      "name": "Brown Ochre",
+      "hex": "#E6AA37"
+    },
+    {
+      "code": "58",
+      "name": "Raw Sienna",
+      "hex": "#FAC124"
+    },
+    {
+      "code": "59",
+      "name": "Golden Brown",
+      "hex": "#EB9C25"
+    },
+    {
+      "code": "60",
+      "name": "Burnt Yellow Ochre",
+      "hex": "#E88926"
+    },
+    {
+      "code": "61",
+      "name": "Copper Beech",
+      "hex": "#80412B"
+    },
+    {
+      "code": "62",
+      "name": "Burnt Sienna",
+      "hex": "#EF7C27"
+    },
+    {
+      "code": "63",
+      "name": "Venetian Red",
+      "hex": "#B65732"
+    },
+    {
+      "code": "64",
+      "name": "Terracotta",
+      "hex": "#EA682F"
+    },
+    {
+      "code": "65",
+      "name": "Burnt Carmine",
+      "hex": "#4E3031"
+    },
+    {
+      "code": "66",
+      "name": "Chocolate",
+      "hex": "#43312B"
+    },
+    {
+      "code": "67",
+      "name": "Ivory Black",
+      "hex": "#3D3E39"
+    },
+    {
+      "code": "68",
+      "name": "Blue Grey",
+      "hex": "#24556B"
+    },
+    {
+      "code": "69",
+      "name": "Gunmetal",
+      "hex": "#62666D"
+    },
+    {
+      "code": "70",
+      "name": "French Grey",
+      "hex": "#C4B8A5"
+    },
+    {
+      "code": "71",
+      "name": "Silver Grey",
+      "hex": "#D7DFD9"
+    },
+    {
+      "code": "72",
+      "name": "Chinese White",
+      "hex": "#F9F9F3"
+    }
+  ]
+}

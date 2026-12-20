@@ -5,3 +5,10 @@ research/xkcd-rgb.txt -whitespace
 research/poly-page.html -whitespace
 public/fonts/*.txt -whitespace
 public/licenses/*.txt -whitespace
+
+research/media/*.pdf binary
+research/media/*.html -whitespace
+research/media/*.txt -whitespace
+research/media/*.rs -whitespace
+research/media/** -whitespace
+public/licenses/*.gpl -whitespace

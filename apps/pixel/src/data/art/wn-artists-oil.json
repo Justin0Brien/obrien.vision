@@ -1,0 +1,561 @@
+{
+  "id": "wn-artists-oil",
+  "brand": "Winsor & Newton",
+  "name": "Artists’ Oil Colour",
+  "medium": "oil",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "4",
+      "name": "Alizarin Crimson",
+      "hex": "#440206",
+      "pigments": [
+        "PR83"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence B"
+    },
+    {
+      "code": "25",
+      "name": "Bismuth Yellow",
+      "hex": "#FFE800",
+      "pigments": [
+        "PY184"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "42",
+      "name": "Bright Red",
+      "hex": "#C5000F",
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "74",
+      "name": "Burnt Sienna",
+      "hex": "#522A1F",
+      "pigments": [
+        "PR101"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "86",
+      "name": "Cadmium Lemon",
+      "hex": "#FFDE00",
+      "pigments": [
+        "PY35"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "94",
+      "name": "Cadmium Red",
+      "hex": "#CC0C16",
+      "pigments": [
+        "PR108"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "108",
+      "name": "Cadmium Yellow",
+      "hex": "#FFA400",
+      "pigments": [
+        "PY35"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "111",
+      "name": "Cadmium Yellow Deep",
+      "hex": "#FF7F0F",
+      "pigments": [
+        "PO20",
+        "PY35"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "137",
+      "name": "Cerulean Blue",
+      "hex": "#0064A0",
+      "pigments": [
+        "PB35"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "178",
+      "name": "Cobalt Blue",
+      "hex": "#002975",
+      "pigments": [
+        "PB28"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "183",
+      "name": "Cobalt Chromite Green",
+      "hex": "#2E5A4C",
+      "pigments": [
+        "PG26"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "184",
+      "name": "Cobalt Green",
+      "hex": "#007B6E",
+      "pigments": [
+        "PG26",
+        "PG50"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "190",
+      "name": "Cobalt Turquoise",
+      "hex": "#00637F",
+      "pigments": [
+        "PB36"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "191",
+      "name": "Cobalt Turquoise Light",
+      "hex": "#009DA0",
+      "pigments": [
+        "PG50"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "192",
+      "name": "Cobalt Violet",
+      "hex": "#4E1750",
+      "pigments": [
+        "PV14"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "263",
+      "name": "French Ultramarine",
+      "hex": "#323DA4",
+      "pigments": [
+        "PB29"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "285",
+      "name": "Gold Ochre",
+      "hex": "#A87125",
+      "pigments": [
+        "PY42"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "294",
+      "name": "Green Gold",
+      "hex": "#474A0E",
+      "pigments": [
+        "PY129"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "319",
+      "name": "Indian Yellow",
+      "hex": "#905700",
+      "pigments": [
+        "PY139",
+        "PR101"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "320",
+      "name": "Indian Yellow Deep",
+      "hex": "#77551A",
+      "pigments": [
+        "PY150"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "321",
+      "name": "Indanthrene Blue",
+      "hex": "#211739",
+      "pigments": [
+        "PB60"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "331",
+      "name": "Ivory Black",
+      "hex": "#100F11",
+      "pigments": [
+        "PBk9"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "337",
+      "name": "Lamp Black",
+      "hex": "#1A1B1B",
+      "pigments": [
+        "PBk6"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "347",
+      "name": "Lemon Yellow Hue",
+      "hex": "#EBD754",
+      "pigments": [
+        "PY53"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "386",
+      "name": "Mars Black",
+      "hex": "#272627",
+      "pigments": [
+        "PBk11"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "425",
+      "name": "Naples Yellow Deep",
+      "hex": "#DE9C48",
+      "pigments": [
+        "PBr24"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "426",
+      "name": "Naples Yellow Light",
+      "hex": "#FFE397",
+      "pigments": [
+        "PW6",
+        "PY138",
+        "PO62"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "447",
+      "name": "Olive Green",
+      "hex": "#2F2B20",
+      "pigments": [
+        "PY110",
+        "PBk6"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "459",
+      "name": "Oxide of Chromium",
+      "hex": "#395F3A",
+      "pigments": [
+        "PG17"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "468",
+      "name": "Permanent Alizarin Crimson",
+      "hex": "#540211",
+      "pigments": [
+        "PR177"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "489",
+      "name": "Permanent Magenta",
+      "hex": "#47101A",
+      "pigments": [
+        "PV19"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "491",
+      "name": "Permanent Mauve",
+      "hex": "#443249",
+      "pigments": [
+        "PV16"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "505",
+      "name": "Perylene Black",
+      "hex": "#221818",
+      "pigments": [
+        "PBk31"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "538",
+      "name": "Prussian Blue",
+      "hex": "#121C29",
+      "pigments": [
+        "PB27"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "545",
+      "name": "Quinacridone Magenta",
+      "hex": "#6C0824",
+      "pigments": [
+        "PR122"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "548",
+      "name": "Quinacridone Red",
+      "hex": "#902028",
+      "pigments": [
+        "PR209"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "552",
+      "name": "Raw Sienna",
+      "hex": "#825327",
+      "pigments": [
+        "PY43",
+        "PY42"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "554",
+      "name": "Raw Umber",
+      "hex": "#403123",
+      "pigments": [
+        "PBr7"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "587",
+      "name": "Rose Madder Genuine",
+      "hex": "#453535",
+      "pigments": [
+        "NR9"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "603",
+      "name": "Scarlet Lake",
+      "hex": "#D52116",
+      "pigments": [
+        "PR255"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "635",
+      "name": "Terra Rosa",
+      "hex": "#924B3F",
+      "pigments": [
+        "PR101"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "637",
+      "name": "Terre Verte",
+      "hex": "#263B2F",
+      "pigments": [
+        "PG23",
+        "PG18"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "644",
+      "name": "Titanium White",
+      "hex": "#FBFAF1",
+      "pigments": [
+        "PW6",
+        "PW4"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "647",
+      "name": "Transparent Red Ochre",
+      "hex": "#954228",
+      "pigments": [
+        "PR102"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "653",
+      "name": "Transparent Yellow",
+      "hex": "#E9A200",
+      "pigments": [
+        "PY128"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "657",
+      "name": "Transparent Maroon",
+      "hex": "#461511",
+      "pigments": [
+        "PBr25"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "672",
+      "name": "Ultramarine Violet",
+      "hex": "#3E267E",
+      "pigments": [
+        "PV15"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "676",
+      "name": "Vandyke Brown",
+      "hex": "#271B13",
+      "pigments": [
+        "NBr8",
+        "PBr7"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "678",
+      "name": "Venetian Red",
+      "hex": "#7F311D",
+      "pigments": [
+        "PR101"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "692",
+      "name": "Viridian",
+      "hex": "#003E35",
+      "pigments": [
+        "PG18"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "708",
+      "name": "Winsor Emerald",
+      "hex": "#008654",
+      "pigments": [
+        "PG36",
+        "PW5"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "720",
+      "name": "Winsor Green (Phthalo)",
+      "hex": "#003228",
+      "pigments": [
+        "PG7"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "721",
+      "name": "Winsor Green (Yellow shade)",
+      "hex": "#003C21",
+      "pigments": [
+        "PG36"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "748",
+      "name": "Zinc White",
+      "hex": "#F9F8EB",
+      "pigments": [
+        "PW4"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    }
+  ]
+}

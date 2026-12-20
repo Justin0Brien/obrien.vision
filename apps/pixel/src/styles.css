@@ -58,3 +58,104 @@
 .saved-colour-context{display:block;font-size:10px;color:#64715d;margin-top:5px;line-height:1.5}
 @media(max-width:760px){.colour-context{margin:-5px 0 6px;min-height:32px}.colour-context select{font-size:11px;min-height:36px}.colour-family{font-size:11px}.focus-readout>div>span{white-space:normal;line-height:1.5}}
 @media(max-width:760px) and (max-height:680px) and (orientation:portrait){.image-workspace{min-height:0}.inspector{max-height:75%}.inspector-scroll{overflow-y:auto;min-height:0}}
+
+/* Art materials and the studio mixing guide. */
+.material-selectors{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:8px;margin:18px 0 12px}
+.material-selectors>label,.mixing-controls>label{display:grid;gap:5px;font-size:10px;color:#64715d;min-width:0}
+.material-selectors .select-wrap{border:1px solid #dce1d3;border-radius:6px;background:#fbfcf8;min-width:0}
+.material-selectors select{width:100%;height:38px;padding:0 30px 0 10px;color:#344c39;font-size:11px;text-overflow:ellipsis}
+.material-selectors .select-wrap>svg{right:10px}
+.kit-toolbar{display:flex;justify-content:space-between;align-items:center;gap:9px;font-size:11px;color:#53664c}
+.kit-toolbar label,.kit-summary label{display:flex;align-items:center;gap:6px;cursor:pointer}
+input[type=checkbox]{accent-color:#45654c;width:15px;height:15px;flex-shrink:0;margin:0}
+.kit-toolbar button{display:flex;align-items:center;gap:5px;min-height:36px;text-decoration:underline;text-underline-offset:3px}
+.active-colours{font-size:10px;color:#64715d;line-height:1.6;margin:5px 0 16px}
+.material-card .pencil-card-heading{gap:9px;align-items:flex-start;line-height:1.65}
+.material-card .pencil-card-heading>span:first-child{white-space:normal;min-width:0;flex:1}
+.material-card .match-status{font-size:9px;flex-shrink:0;white-space:nowrap}
+.material-card .pencil-name{min-width:0}
+.material-card .pencil-name h3{overflow-wrap:anywhere;line-height:1.45}
+.material-card .pencil-card-main{margin-bottom:5px}
+.material-properties{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 3px}
+.material-properties>span{font-size:9px;line-height:1.7;background:#edf0e7;border-radius:4px;padding:3px 7px;color:#4c6246}
+.material-properties small{display:block;font-size:8px;opacity:.9}
+.material-card .best-match-caption{margin-top:10px}
+.matches-empty .text-button{margin-top:12px;font-size:11px}
+.mixing-guide{border:1px solid #d6dfcd;border-radius:8px;margin:18px 0;background:#f0f3ea;overflow:hidden}
+.mixing-toggle{display:flex;align-items:center;text-align:left;gap:10px;padding:14px 12px;width:100%;color:#3e5746}
+.mixing-toggle>span{flex:1;min-width:0}
+.mixing-toggle strong{font-size:12px;font-weight:600;line-height:1.55;display:block}
+.mixing-toggle small{display:block;font-size:10px;line-height:1.7;color:#5e7154;margin-top:1px}
+.mixing-toggle>svg:last-child{transition:transform .2s}
+.mixing-guide.is-open .mixing-toggle>svg:last-child{transform:rotate(180deg)}
+.mixing-content{padding:0 11px 12px}
+.mixing-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding-top:12px;border-top:1px solid #d6dfcd}
+.mixing-controls>label:first-child:nth-last-child(3){grid-column:1/-1}
+.mixing-controls .select-wrap{min-width:0;background:#fbfcf8;border:1px solid #d6dfcd;border-radius:5px}
+.mixing-controls select{width:100%;min-height:35px;padding:0 22px 0 8px;font-size:10px;max-width:100%;text-overflow:ellipsis}
+.mixing-controls .select-wrap>svg{right:6px}
+.mixing-hint,.model-note,.single-note{font-size:10px;line-height:1.85;color:#57694d;margin:12px 1px}
+.model-note{font-size:9px;margin-bottom:0}
+.mixing-state{font-size:11px;line-height:1.8;padding:18px 0;color:#53664c}
+.gamut-note,.medium-note{display:flex;align-items:flex-start;gap:7px;font-size:10px;line-height:1.8;color:#71613e;padding:10px;background:#f7f1de;border-radius:5px;margin:12px 0}
+.gamut-note>svg,.medium-note>svg{flex-shrink:0;margin-top:2px}
+.medium-note{background:#edf0e7;color:#52664b;margin-top:18px}
+.recipe-list{display:grid;gap:12px}
+.recipe-card{background:#fbfcf8;border:1px solid #dce2d3;border-radius:6px;padding:12px}
+.recipe-heading{display:flex;justify-content:space-between;gap:5px;align-items:flex-start;line-height:1.6}
+.recipe-heading strong{font-size:11px;color:#3e5746}
+.recipe-heading>span{font-size:9px;color:#5f6f55;text-align:right}
+.recipe-comparison{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:12px 0}
+.recipe-comparison>div>span{display:block;height:47px;border-radius:4px;border:1px solid #0000000a}
+.recipe-comparison small{display:block;font-size:9px;color:#64715d;margin-top:5px;font-variant-numeric:tabular-nums}
+.recipe-ratio{display:flex;height:6px;gap:2px;border-radius:3px;overflow:hidden;margin-bottom:11px}
+.recipe-ratio>span{min-width:3px}
+.recipe-ingredients{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.recipe-ingredients>li{display:flex;align-items:center;gap:8px;min-width:0}
+.ingredient-dot{height:17px;width:17px;flex-shrink:0;border-radius:50%;border:1px solid #00000014}
+.recipe-ingredients>li>strong{font-size:13px;font-weight:600;min-width:24px;text-align:center;color:#3b543e}
+.recipe-ingredients small{display:block;font-size:8px;color:#64715d;font-weight:400;line-height:1.6}
+.recipe-ingredients>li>span:last-child{font-size:11px;line-height:1.6;overflow-wrap:anywhere;min-width:0}
+.recipe-paper{display:flex;gap:5px;align-items:center;font-size:9px;line-height:1.7;color:#64715d;margin-top:12px;flex-wrap:wrap}
+.recipe-paper>i{height:12px;width:12px;border-radius:50%;border:1px solid #0002;flex-shrink:0}
+.recipe-actions{display:flex;justify-content:space-between;gap:6px;border-top:1px solid #e1e5d9;margin-top:12px;padding-top:6px}
+.recipe-actions button{display:flex;align-items:center;gap:5px;font-size:9px;color:#536e43;min-height:32px}
+.source-method{display:block;font-size:10px;line-height:1.7;margin:3px 0 8px;color:#64715d}
+.saved-recipe{white-space:normal;overflow-wrap:anywhere;background:#edf0e7;border-radius:5px;padding:9px;margin-top:8px!important;line-height:1.8!important}
+.kit-modal{width:620px}
+.kit-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:11px;color:#53664c;background:#edf1e6;padding:12px;border-radius:6px;margin:15px 0}
+.kit-summary strong{font-weight:600}
+.kit-tabs{display:flex;gap:5px;border-bottom:1px solid #dce1d3;margin:16px 0}
+.kit-tabs button{padding:10px 13px;font-size:12px;color:#64715d;border-bottom:2px solid transparent;min-height:40px}
+.kit-tabs button.active{color:#3e5746;border-bottom-color:#64805b;font-weight:600}
+.kit-search{display:flex;align-items:center;gap:9px;border:1px solid #d7dfcc;border-radius:6px;padding:0 11px;color:#64715d;background:#fbfcf8}
+.kit-search input{width:100%;min-width:0;border:0;background:transparent;padding:12px 0;font-size:12px;color:var(--ink)}
+.kit-set{display:grid;gap:7px;margin:0 0 15px;font-size:11px;color:#64715d}.kit-set .select-wrap{background:#fbfcf8;border:1px solid #d7dfcc;border-radius:5px}.kit-set select{width:100%;min-height:42px;padding:0 30px 0 10px;font-size:12px}.kit-set .select-wrap>svg{right:10px}
+.kit-bulk{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0;font-size:11px;color:#536e43}
+.kit-bulk button{min-height:36px;display:flex;align-items:center;gap:4px}
+.kit-colour-list{max-height:340px;overflow:auto;border-top:1px solid #e0e5d7;border-bottom:1px solid #e0e5d7}
+.kit-colour-list>label,.kit-range>label{display:flex;align-items:center;gap:10px;cursor:pointer;min-height:53px;padding:8px 4px;border-bottom:1px solid #e9ecdf}
+.kit-colour-list>label:last-child{border-bottom:0}
+.kit-colour-list>label>i{height:26px;width:26px;border-radius:5px;border:1px solid #0001;flex-shrink:0}
+.kit-colour-list strong,.kit-range strong{display:block;font-size:12px;font-weight:500;line-height:1.7}
+.kit-colour-list small,.kit-range small{display:block;font-size:10px;color:#64715d;line-height:1.6}
+.kit-range{display:flex;align-items:center;gap:8px}
+.kit-range>label{flex:1;min-width:0}
+.kit-ranges .text-button{font-size:12px;margin-bottom:9px}
+.kit-caption{font-size:10px;line-height:1.8;color:#64715d;margin:10px 0;overflow-wrap:anywhere}
+.kit-done{margin-top:20px;width:100%}
+.kit-import p{font-size:12px;line-height:1.9;color:#64715d}
+.kit-import .kit-caption{font-size:10px}
+.import-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}
+.import-fields label{display:grid;gap:6px;font-size:11px;color:#64715d;min-width:0}
+.import-fields input{width:100%;min-width:0;border:1px solid #d7dfcc;border-radius:5px;background:#fbfcf8;padding:10px;color:var(--ink)}
+.kit-import-actions{display:flex;gap:15px;align-items:center;flex-wrap:wrap;margin:20px 0 10px}
+.kit-import-actions .text-button{font-size:11px}
+.kit-import .kit-error{color:#8f3e29;background:#fae9df;border-radius:5px;padding:10px;margin-top:12px}
+@media(max-width:760px){
+ .material-selectors select{height:44px;font-size:12px}.material-selectors>label{font-size:11px}.kit-toolbar{font-size:12px}.kit-toolbar button{min-height:44px}.active-colours{font-size:11px}
+ .mixing-toggle{min-height:62px;padding:15px 12px}.mixing-toggle strong{font-size:13px}.mixing-toggle small{font-size:11px}.mixing-controls select{min-height:42px;font-size:11px}.mixing-controls>label{font-size:11px}
+ .mixing-hint,.single-note,.gamut-note,.medium-note{font-size:11px}.recipe-heading strong{font-size:12px}.recipe-heading>span{font-size:10px}.recipe-comparison small,.recipe-ingredients small,.recipe-paper{font-size:10px}.recipe-ingredients>li>span:last-child{font-size:12px}.recipe-actions button{min-height:42px;font-size:10px}.model-note{font-size:10px}
+ .kit-summary{flex-wrap:wrap;line-height:1.7}.kit-tabs button{padding:10px 9px;font-size:11px;flex:1}.kit-colour-list{max-height:38dvh}.kit-colour-list>label{min-height:60px}.kit-colour-list strong,.kit-range strong{font-size:12px}.kit-colour-list small,.kit-range small{font-size:10px}.kit-bulk button{min-height:44px}.import-fields{grid-template-columns:1fr}.kit-caption{font-size:11px}
+ .mobile-pencil-peek small{white-space:normal}.mobile-pencil-peek small>span{max-width:43%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}

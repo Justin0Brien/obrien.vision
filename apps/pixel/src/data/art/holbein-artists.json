@@ -1,0 +1,767 @@
+{
+  "id": "holbein-artists",
+  "brand": "Holbein",
+  "name": "Artists’ Coloured Pencils",
+  "medium": "pencil",
+  "provenance": {
+    "url": "https://javierorigin.com/paletas-lapices-colores/carta/holbein-artists-colored-pencils/",
+    "method": "Javier Origin community digital references; approximate, not measured pigment",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "OP011",
+      "name": "Cherry Blossom",
+      "hex": "#E5BCCF"
+    },
+    {
+      "code": "OP019",
+      "name": "Shell Pink",
+      "hex": "#E6C9C4"
+    },
+    {
+      "code": "OP022",
+      "name": "Pink",
+      "hex": "#EF8C98"
+    },
+    {
+      "code": "OP024",
+      "name": "Coral",
+      "hex": "#F18784"
+    },
+    {
+      "code": "OP028",
+      "name": "Salmon Pink",
+      "hex": "#F48F6B"
+    },
+    {
+      "code": "OP031",
+      "name": "Carnation",
+      "hex": "#E85865"
+    },
+    {
+      "code": "OP040",
+      "name": "Rose",
+      "hex": "#D43667"
+    },
+    {
+      "code": "OP042",
+      "name": "Carmine",
+      "hex": "#DD3245"
+    },
+    {
+      "code": "OP043",
+      "name": "Signal Red",
+      "hex": "#E2333D"
+    },
+    {
+      "code": "OP044",
+      "name": "Scarlet",
+      "hex": "#EB4437"
+    },
+    {
+      "code": "OP046",
+      "name": "Vermilion",
+      "hex": "#EF542D"
+    },
+    {
+      "code": "OP047",
+      "name": "Tiger Lily",
+      "hex": "#F05C27"
+    },
+    {
+      "code": "OP048",
+      "name": "Orange",
+      "hex": "#F06829"
+    },
+    {
+      "code": "OP051",
+      "name": "Strawberry",
+      "hex": "#BE2B55"
+    },
+    {
+      "code": "OP052",
+      "name": "Madder Red",
+      "hex": "#D43741"
+    },
+    {
+      "code": "OP054",
+      "name": "Light Red",
+      "hex": "#CD443A"
+    },
+    {
+      "code": "OP057",
+      "name": "Burnt Sienna",
+      "hex": "#C54C34"
+    },
+    {
+      "code": "OP059",
+      "name": "Autumn Leaf",
+      "hex": "#D36136"
+    },
+    {
+      "code": "OP060",
+      "name": "Wine Red",
+      "hex": "#95233F"
+    },
+    {
+      "code": "OP062",
+      "name": "Crimson",
+      "hex": "#A32935"
+    },
+    {
+      "code": "OP076",
+      "name": "Ash Rose",
+      "hex": "#C69297"
+    },
+    {
+      "code": "OP080",
+      "name": "Burgundy",
+      "hex": "#642533"
+    },
+    {
+      "code": "OP086",
+      "name": "Chocolate",
+      "hex": "#473234"
+    },
+    {
+      "code": "OP093",
+      "name": "Mahogany",
+      "hex": "#9A2F31"
+    },
+    {
+      "code": "OP096",
+      "name": "Cinnamon",
+      "hex": "#BD574C"
+    },
+    {
+      "code": "OP097",
+      "name": "Brick",
+      "hex": "#B4402D"
+    },
+    {
+      "code": "OP098",
+      "name": "Cocoa",
+      "hex": "#B4402D"
+    },
+    {
+      "code": "OP099",
+      "name": "Brown",
+      "hex": "#974226"
+    },
+    {
+      "code": "OP116",
+      "name": "Ivory",
+      "hex": "#EBE2C7"
+    },
+    {
+      "code": "OP120",
+      "name": "Peach",
+      "hex": "#F2B8A1"
+    },
+    {
+      "code": "OP122",
+      "name": "Jaune Brilliant",
+      "hex": "#EFC299"
+    },
+    {
+      "code": "OP123",
+      "name": "Light Sand",
+      "hex": "#EDCE93"
+    },
+    {
+      "code": "OP127",
+      "name": "Cream",
+      "hex": "#F4E274"
+    },
+    {
+      "code": "OP131",
+      "name": "Apricot",
+      "hex": "#F7A65A"
+    },
+    {
+      "code": "OP134",
+      "name": "Naples Yellow",
+      "hex": "#F6D06E"
+    },
+    {
+      "code": "OP140",
+      "name": "Tangerine",
+      "hex": "#F58F2B"
+    },
+    {
+      "code": "OP142",
+      "name": "Marigold",
+      "hex": "#F7AA27"
+    },
+    {
+      "code": "OP143",
+      "name": "Sunflower",
+      "hex": "#F6C82E"
+    },
+    {
+      "code": "OP145",
+      "name": "Dandelion",
+      "hex": "#F5D12F"
+    },
+    {
+      "code": "OP147",
+      "name": "Canary Yellow",
+      "hex": "#F7D932"
+    },
+    {
+      "code": "OP149",
+      "name": "Lemon",
+      "hex": "#F0E068"
+    },
+    {
+      "code": "OP153",
+      "name": "Yellow Ochre",
+      "hex": "#DE9A38"
+    },
+    {
+      "code": "OP165",
+      "name": "Mustard",
+      "hex": "#DAB62E"
+    },
+    {
+      "code": "OP171",
+      "name": "Cork",
+      "hex": "#CFA491"
+    },
+    {
+      "code": "OP173",
+      "name": "Beige",
+      "hex": "#CDB090"
+    },
+    {
+      "code": "OP175",
+      "name": "Sand",
+      "hex": "#CEBB8E"
+    },
+    {
+      "code": "OP180",
+      "name": "Khaki",
+      "hex": "#422D2B"
+    },
+    {
+      "code": "OP182",
+      "name": "Sepia",
+      "hex": "#3D3533"
+    },
+    {
+      "code": "OP184",
+      "name": "Olive Yellow",
+      "hex": "#7A5D3C"
+    },
+    {
+      "code": "OP187",
+      "name": "Olive Drab",
+      "hex": "#4F4937"
+    },
+    {
+      "code": "OP189",
+      "name": "Olive Green",
+      "hex": "#4C5826"
+    },
+    {
+      "code": "OP192",
+      "name": "Tan",
+      "hex": "#A9672F"
+    },
+    {
+      "code": "OP194",
+      "name": "Khaki",
+      "hex": "#B1863E"
+    },
+    {
+      "code": "OP195",
+      "name": "Olive Brown",
+      "hex": "#957833"
+    },
+    {
+      "code": "OP198",
+      "name": "Olive Yellow",
+      "hex": "#A39E3B"
+    },
+    {
+      "code": "OP222",
+      "name": "Ice Green",
+      "hex": "#B6D984"
+    },
+    {
+      "code": "OP225",
+      "name": "Emerald Green",
+      "hex": "#8ACDA6"
+    },
+    {
+      "code": "OP227",
+      "name": "Jade Green",
+      "hex": "#63C3AC"
+    },
+    {
+      "code": "OP228",
+      "name": "Chartreuse Green",
+      "hex": "#90D3D0"
+    },
+    {
+      "code": "OP235",
+      "name": "Emerald Green",
+      "hex": "#53BD85"
+    },
+    {
+      "code": "OP240",
+      "name": "Viridian",
+      "hex": "#E4E36E"
+    },
+    {
+      "code": "OP242",
+      "name": "Peacock Green",
+      "hex": "#C4DB6B"
+    },
+    {
+      "code": "OP243",
+      "name": "Fresh Green",
+      "hex": "#A0CF69"
+    },
+    {
+      "code": "OP245",
+      "name": "Summer Green",
+      "hex": "#36B074"
+    },
+    {
+      "code": "OP247",
+      "name": "Viridian",
+      "hex": "#0E897E"
+    },
+    {
+      "code": "OP248",
+      "name": "Peacock Green",
+      "hex": "#02688D"
+    },
+    {
+      "code": "OP251",
+      "name": "Apple Green",
+      "hex": "#ACCD3D"
+    },
+    {
+      "code": "OP254",
+      "name": "Evergreen",
+      "hex": "#659E42"
+    },
+    {
+      "code": "OP255",
+      "name": "Malachite Green",
+      "hex": "#237849"
+    },
+    {
+      "code": "OP262",
+      "name": "Malachite Green",
+      "hex": "#5E873A"
+    },
+    {
+      "code": "OP264",
+      "name": "Sap Green",
+      "hex": "#2F7338"
+    },
+    {
+      "code": "OP267",
+      "name": "Forest Green",
+      "hex": "#164A3E"
+    },
+    {
+      "code": "OP269",
+      "name": "Triton Green",
+      "hex": "#095059"
+    },
+    {
+      "code": "OP270",
+      "name": "Willow Green",
+      "hex": "#B5B286"
+    },
+    {
+      "code": "OP271",
+      "name": "Opal Green",
+      "hex": "#B7CF8E"
+    },
+    {
+      "code": "OP272",
+      "name": "Misty Green",
+      "hex": "#A1C094"
+    },
+    {
+      "code": "OP274",
+      "name": "Mint Green",
+      "hex": "#86BC8D"
+    },
+    {
+      "code": "OP275",
+      "name": "Surf Green",
+      "hex": "#9DBC90"
+    },
+    {
+      "code": "OP277",
+      "name": "Celadon",
+      "hex": "#67B399"
+    },
+    {
+      "code": "OP288",
+      "name": "Fir Green",
+      "hex": "#1D3A39"
+    },
+    {
+      "code": "OP290",
+      "name": "Dark Green",
+      "hex": "#7D8E40"
+    },
+    {
+      "code": "OP291",
+      "name": "Leaf Green",
+      "hex": "#82A73E"
+    },
+    {
+      "code": "OP292",
+      "name": "Cactus Green",
+      "hex": "#547C3E"
+    },
+    {
+      "code": "OP294",
+      "name": "Jasper Green",
+      "hex": "#366B3C"
+    },
+    {
+      "code": "OP296",
+      "name": "Bottle Green",
+      "hex": "#1D5F48"
+    },
+    {
+      "code": "OP312",
+      "name": "Horizon Blue",
+      "hex": "#A6D8E0"
+    },
+    {
+      "code": "OP321",
+      "name": "Porcelain Blue",
+      "hex": "#42C4E1"
+    },
+    {
+      "code": "OP323",
+      "name": "Aqua",
+      "hex": "#3EB8E8"
+    },
+    {
+      "code": "OP324",
+      "name": "Sky Blue",
+      "hex": "#59B1E3"
+    },
+    {
+      "code": "OP326",
+      "name": "Forget-Me-Not Blue",
+      "hex": "#73AEDE"
+    },
+    {
+      "code": "OP328",
+      "name": "Lavender Blue",
+      "hex": "#5A83C2"
+    },
+    {
+      "code": "OP335",
+      "name": "Cerulean Blue",
+      "hex": "#0275AD"
+    },
+    {
+      "code": "OP339",
+      "name": "Smalt Blue",
+      "hex": "#026FB7"
+    },
+    {
+      "code": "OP340",
+      "name": "Peacock Blue",
+      "hex": "#0667B2"
+    },
+    {
+      "code": "OP343",
+      "name": "Turquoise Blue",
+      "hex": "#065DAB"
+    },
+    {
+      "code": "OP345",
+      "name": "Spectrum Blue",
+      "hex": "#0667B2"
+    },
+    {
+      "code": "OP347",
+      "name": "Cobalt Blue",
+      "hex": "#065DAB"
+    },
+    {
+      "code": "OP348",
+      "name": "Royal Blue",
+      "hex": "#0858A7"
+    },
+    {
+      "code": "OP349",
+      "name": "Ultra Blue",
+      "hex": "#0F5CAB"
+    },
+    {
+      "code": "OP365",
+      "name": "Navy Blue",
+      "hex": "#0E4276"
+    },
+    {
+      "code": "OP368",
+      "name": "Prussian Blue",
+      "hex": "#14427D"
+    },
+    {
+      "code": "OP371",
+      "name": "Sky Mist",
+      "hex": "#65A6AB"
+    },
+    {
+      "code": "OP379",
+      "name": "Smoke Blue",
+      "hex": "#7D97BA"
+    },
+    {
+      "code": "OP395",
+      "name": "Saxe Blue",
+      "hex": "#52A1CE"
+    },
+    {
+      "code": "OP422",
+      "name": "Lilac",
+      "hex": "#A4A0D0"
+    },
+    {
+      "code": "OP429",
+      "name": "Rose Pink",
+      "hex": "#AC89BD"
+    },
+    {
+      "code": "OP430",
+      "name": "Wisteria",
+      "hex": "#A4A0D0"
+    },
+    {
+      "code": "OP434",
+      "name": "Mauve",
+      "hex": "#AC89BD"
+    },
+    {
+      "code": "OP436",
+      "name": "Fuchsia",
+      "hex": "#BB8FC2"
+    },
+    {
+      "code": "OP437",
+      "name": "Cosmo",
+      "hex": "#D177B0"
+    },
+    {
+      "code": "OP440",
+      "name": "Pansy",
+      "hex": "#1A4A9E"
+    },
+    {
+      "code": "OP441",
+      "name": "Violet",
+      "hex": "#32459B"
+    },
+    {
+      "code": "OP443",
+      "name": "Iris",
+      "hex": "#57388F"
+    },
+    {
+      "code": "OP446",
+      "name": "Amethyst",
+      "hex": "#903B92"
+    },
+    {
+      "code": "OP448",
+      "name": "Azalea",
+      "hex": "#B94399"
+    },
+    {
+      "code": "OP449",
+      "name": "Magenta",
+      "hex": "#BF317B"
+    },
+    {
+      "code": "OP460",
+      "name": "Indigo",
+      "hex": "#222B55"
+    },
+    {
+      "code": "OP469",
+      "name": "Bordeaux Red",
+      "hex": "#9D295D"
+    },
+    {
+      "code": "OP476",
+      "name": "Sea Fog",
+      "hex": "#A78AB1"
+    },
+    {
+      "code": "OP481",
+      "name": "Grape",
+      "hex": "#222B55"
+    },
+    {
+      "code": "OP486",
+      "name": "Raisin",
+      "hex": "#392648"
+    },
+    {
+      "code": "OP495",
+      "name": "Rose Grey",
+      "hex": "#9C69AB"
+    },
+    {
+      "code": "OP500",
+      "name": "White",
+      "hex": "#EAEDF2"
+    },
+    {
+      "code": "OP501",
+      "name": "Soft White",
+      "hex": "#EAECF1"
+    },
+    {
+      "code": "OP510",
+      "name": "Black",
+      "hex": "#0E1215"
+    },
+    {
+      "code": "OP511",
+      "name": "Lamp Black",
+      "hex": "#101318"
+    },
+    {
+      "code": "OP521",
+      "name": "Warm Grey 1",
+      "hex": "#D6D6D6"
+    },
+    {
+      "code": "OP522",
+      "name": "Warm Grey 2",
+      "hex": "#BAB6B3"
+    },
+    {
+      "code": "OP523",
+      "name": "Warm Grey #3",
+      "hex": "#9E9994"
+    },
+    {
+      "code": "OP524",
+      "name": "Warm Grey #4",
+      "hex": "#75706C"
+    },
+    {
+      "code": "OP525",
+      "name": "Warm Grey #5",
+      "hex": "#595754"
+    },
+    {
+      "code": "OP526",
+      "name": "Warm Grey #6",
+      "hex": "#393939"
+    },
+    {
+      "code": "OP531",
+      "name": "Cool Grey 1",
+      "hex": "#D5D8DE"
+    },
+    {
+      "code": "OP532",
+      "name": "Cool Grey 2",
+      "hex": "#AFB7C4"
+    },
+    {
+      "code": "OP533",
+      "name": "Cool Grey 3",
+      "hex": "#8894A4"
+    },
+    {
+      "code": "OP534",
+      "name": "Cool Grey 4",
+      "hex": "#6C7888"
+    },
+    {
+      "code": "OP535",
+      "name": "Cool Grey 5",
+      "hex": "#485665"
+    },
+    {
+      "code": "OP536",
+      "name": "Cool Grey #6",
+      "hex": "#2E3A49"
+    },
+    {
+      "code": "OP600",
+      "name": "Gold",
+      "hex": "#765D47",
+      "specialEffect": true
+    },
+    {
+      "code": "OP610",
+      "name": "Pale Gold",
+      "hex": "#6F6447"
+    },
+    {
+      "code": "OP620",
+      "name": "Bronze",
+      "hex": "#5F605B",
+      "specialEffect": true
+    },
+    {
+      "code": "OP630",
+      "name": "Copper",
+      "hex": "#835D53",
+      "specialEffect": true
+    },
+    {
+      "code": "OP640",
+      "name": "Silver",
+      "hex": "#708290",
+      "specialEffect": true
+    },
+    {
+      "code": "OP650",
+      "name": "Antique Silver",
+      "hex": "#68737F"
+    },
+    {
+      "code": "OP700",
+      "name": "Luminous Red",
+      "hex": "#EF5D7D"
+    },
+    {
+      "code": "OP710",
+      "name": "Luminous Rose",
+      "hex": "#B363A7"
+    },
+    {
+      "code": "OP720",
+      "name": "Luminous Opera",
+      "hex": "#C568AA"
+    },
+    {
+      "code": "OP730",
+      "name": "Luminous Orange",
+      "hex": "#F58E4F"
+    },
+    {
+      "code": "OP740",
+      "name": "Luminous Lemon",
+      "hex": "#F5F17D"
+    },
+    {
+      "code": "OP750",
+      "name": "Luminous Green",
+      "hex": "#ABD582"
+    }
+  ]
+}

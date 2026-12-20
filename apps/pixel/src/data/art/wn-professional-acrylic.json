@@ -1,0 +1,313 @@
+{
+  "id": "wn-professional-acrylic",
+  "brand": "Winsor & Newton",
+  "name": "Professional Acrylic",
+  "medium": "acrylic",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "19",
+      "name": "Azo Yellow Medium",
+      "hex": "#FFCE00"
+    },
+    {
+      "code": "25",
+      "name": "Bismuth Yellow",
+      "hex": "#FFEB00"
+    },
+    {
+      "code": "39",
+      "name": "Azo Yellow Deep",
+      "hex": "#FF9B00"
+    },
+    {
+      "code": "60",
+      "name": "Buff Titanium",
+      "hex": "#DEBA7B"
+    },
+    {
+      "code": "74",
+      "name": "Burnt Sienna",
+      "hex": "#512418"
+    },
+    {
+      "code": "76",
+      "name": "Burnt Umber",
+      "hex": "#54321D"
+    },
+    {
+      "code": "86",
+      "name": "Cadmium Lemon",
+      "hex": "#FFEE12"
+    },
+    {
+      "code": "89",
+      "name": "Cadmium Orange",
+      "hex": "#FF7A00"
+    },
+    {
+      "code": "97",
+      "name": "Cadmium Red Deep",
+      "hex": "#AA1428"
+    },
+    {
+      "code": "99",
+      "name": "CadRedMed",
+      "hex": "#6A2527"
+    },
+    {
+      "code": "100",
+      "name": "Cadmium Red Light",
+      "hex": "#E63714"
+    },
+    {
+      "code": "111",
+      "name": "Cadmium Yellow Deep",
+      "hex": "#FFB500"
+    },
+    {
+      "code": "116",
+      "name": "Cadmium Yellow Medium",
+      "hex": "#FFC900"
+    },
+    {
+      "code": "130",
+      "name": "Cerulean Blue Chromium",
+      "hex": "#005A97"
+    },
+    {
+      "code": "137",
+      "name": "Cerulean Blue",
+      "hex": "#006CA3"
+    },
+    {
+      "code": "162",
+      "name": "Chromium Oxide Green",
+      "hex": "#4C7347"
+    },
+    {
+      "code": "178",
+      "name": "Cobalt Blue",
+      "hex": "#164799"
+    },
+    {
+      "code": "180",
+      "name": "Cobalt Blue Deep",
+      "hex": "#39327D"
+    },
+    {
+      "code": "184",
+      "name": "Cobalt Green",
+      "hex": "#00836B"
+    },
+    {
+      "code": "185",
+      "name": "Cobalt Green Deep",
+      "hex": "#085243"
+    },
+    {
+      "code": "191",
+      "name": "Cobalt Turquoise Light",
+      "hex": "#00A3A6"
+    },
+    {
+      "code": "217",
+      "name": "Davy's Gray",
+      "hex": "#6C654D"
+    },
+    {
+      "code": "229",
+      "name": "Dioxazine Purple",
+      "hex": "#231D1F"
+    },
+    {
+      "code": "294",
+      "name": "Green Gold",
+      "hex": "#43482C"
+    },
+    {
+      "code": "311",
+      "name": "Hooker's Green",
+      "hex": "#344026"
+    },
+    {
+      "code": "321",
+      "name": "Indanthrene Blue",
+      "hex": "#221524"
+    },
+    {
+      "code": "331",
+      "name": "Ivory Black",
+      "hex": "#292929"
+    },
+    {
+      "code": "346",
+      "name": "Lemon Yellow",
+      "hex": "#F3E000"
+    },
+    {
+      "code": "362",
+      "name": "Light Red",
+      "hex": "#9E4B35"
+    },
+    {
+      "code": "386",
+      "name": "Mars Black",
+      "hex": "#2E2D2C"
+    },
+    {
+      "code": "421",
+      "name": "Naphthol Red Light",
+      "hex": "#BC0E03"
+    },
+    {
+      "code": "423",
+      "name": "Naphthol Red Medium",
+      "hex": "#AF0007"
+    },
+    {
+      "code": "425",
+      "name": "Naples Yellow Deep",
+      "hex": "#EBA53F"
+    },
+    {
+      "code": "439",
+      "name": "Nickel Azo Yellow",
+      "hex": "#835C02"
+    },
+    {
+      "code": "447",
+      "name": "Olive Green",
+      "hex": "#293222"
+    },
+    {
+      "code": "460",
+      "name": "Perylene Green",
+      "hex": "#272020"
+    },
+    {
+      "code": "464",
+      "name": "Perylene Red",
+      "hex": "#8B0014"
+    },
+    {
+      "code": "466",
+      "name": "Permanent Alizarin Crimson",
+      "hex": "#591A22"
+    },
+    {
+      "code": "470",
+      "name": "Perylene Violet",
+      "hex": "#3A1617"
+    },
+    {
+      "code": "503",
+      "name": "Permanent Sap Green",
+      "hex": "#182615"
+    },
+    {
+      "code": "507",
+      "name": "Perylene Maroon",
+      "hex": "#4C1416"
+    },
+    {
+      "code": "514",
+      "name": "Phthalo Blue (Red Shade)",
+      "hex": "#190E3A"
+    },
+    {
+      "code": "515",
+      "name": "Phthalo Blue (Green Shade)",
+      "hex": "#102435"
+    },
+    {
+      "code": "519",
+      "name": "Pyrrole Orange",
+      "hex": "#F44200"
+    },
+    {
+      "code": "521",
+      "name": "Phthalo Green (Yellow Shade)",
+      "hex": "#002F2A"
+    },
+    {
+      "code": "522",
+      "name": "Phthalo Green (Blue Shade)",
+      "hex": "#022127"
+    },
+    {
+      "code": "526",
+      "name": "Phthalo Turquoise",
+      "hex": "#00373C"
+    },
+    {
+      "code": "534",
+      "name": "Pyrrole Red",
+      "hex": "#C1001C"
+    },
+    {
+      "code": "536",
+      "name": "Pyrrole Red Light",
+      "hex": "#D72222"
+    },
+    {
+      "code": "537",
+      "name": "Potter's Pink",
+      "hex": "#81434E"
+    },
+    {
+      "code": "545",
+      "name": "Quinacridone Magenta",
+      "hex": "#4E111F"
+    },
+    {
+      "code": "548",
+      "name": "Quinacridone Red",
+      "hex": "#9A1524"
+    },
+    {
+      "code": "549",
+      "name": "Quinacridone Burnt Orange",
+      "hex": "#4A2423"
+    },
+    {
+      "code": "550",
+      "name": "Quinacridone Violet",
+      "hex": "#60162F"
+    },
+    {
+      "code": "552",
+      "name": "Raw Sienna",
+      "hex": "#6F451C"
+    },
+    {
+      "code": "554",
+      "name": "Raw Umber",
+      "hex": "#3E362E"
+    },
+    {
+      "code": "644",
+      "name": "Titanium White",
+      "hex": "#FDFEF9"
+    },
+    {
+      "code": "664",
+      "name": "Ultramarine Blue",
+      "hex": "#353053"
+    },
+    {
+      "code": "672",
+      "name": "Ultramarine Violet",
+      "hex": "#363444"
+    },
+    {
+      "code": "744",
+      "name": "Yellow Ochre",
+      "hex": "#A26D33"
+    }
+  ]
+}

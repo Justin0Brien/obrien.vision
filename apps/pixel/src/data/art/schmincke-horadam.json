@@ -1,0 +1,565 @@
+{
+  "id": "schmincke-horadam",
+  "brand": "Schmincke",
+  "name": "Horadam Aquarell · historical chart",
+  "medium": "watercolour",
+  "provenance": {
+    "url": "https://freiefarbe.de/thema-farbe/software/",
+    "method": "freieFarbe e.V. OCSC 2.0 (2016), CC BY-ND 4.0; original German chart labels and sRGB values",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "101",
+      "name": "Titan-Deckweiss",
+      "hex": "#F3F1E9"
+    },
+    {
+      "code": "102",
+      "name": "Permanent chinesisch Weiss",
+      "hex": "#F5F2E9"
+    },
+    {
+      "code": "782",
+      "name": "Neutaltinte",
+      "hex": "#615657"
+    },
+    {
+      "code": "783",
+      "name": "Schmincke Paynesgrau",
+      "hex": "#525050"
+    },
+    {
+      "code": "787",
+      "name": "Paynesgrau blaeulich",
+      "hex": "#4A575E"
+    },
+    {
+      "code": "785",
+      "name": "Neutralgrau",
+      "hex": "#434346"
+    },
+    {
+      "code": "786",
+      "name": "Holzkohlengrau",
+      "hex": "#5B5752"
+    },
+    {
+      "code": "781",
+      "name": "Lampenschwarz",
+      "hex": "#0D0C0B"
+    },
+    {
+      "code": "780",
+      "name": "Elfenbeinschwarz",
+      "hex": "#55524E"
+    },
+    {
+      "code": "894",
+      "name": "Silber",
+      "hex": "#F4F1E5",
+      "specialEffect": true
+    },
+    {
+      "code": "893",
+      "name": "Gold",
+      "hex": "#E8BF71",
+      "specialEffect": true
+    },
+    {
+      "code": "930",
+      "name": "Brillant Purpur",
+      "hex": "#CA4289"
+    },
+    {
+      "code": "940",
+      "name": "Brillant Rotviolett",
+      "hex": "#9449A3"
+    },
+    {
+      "code": "910",
+      "name": "Brillant Blauviolett",
+      "hex": "#6448A0"
+    },
+    {
+      "code": "206",
+      "name": "Titangelb",
+      "hex": "#F2E66F"
+    },
+    {
+      "code": "215",
+      "name": "Zitronengelb",
+      "hex": "#F7E300"
+    },
+    {
+      "code": "211",
+      "name": "Chromgelb zitron",
+      "hex": "#F7DD00"
+    },
+    {
+      "code": "223",
+      "name": "Kadmiumgelb zitron",
+      "hex": "#F1E624"
+    },
+    {
+      "code": "207",
+      "name": "Vanadiumgelb",
+      "hex": "#F2DB2B"
+    },
+    {
+      "code": "224",
+      "name": "Kadmiumgelb hell",
+      "hex": "#F7E94C"
+    },
+    {
+      "code": "208",
+      "name": "Aureolin modern",
+      "hex": "#FBD800"
+    },
+    {
+      "code": "216",
+      "name": "Reingelb",
+      "hex": "#FFD602"
+    },
+    {
+      "code": "209",
+      "name": "Lasurgelb",
+      "hex": "#EEC10D"
+    },
+    {
+      "code": "210",
+      "name": "Gummigutt modern",
+      "hex": "#F3C11D"
+    },
+    {
+      "code": "212",
+      "name": "Chromgelb hell",
+      "hex": "#FFC100"
+    },
+    {
+      "code": "225",
+      "name": "Kadmiumgelb mittel",
+      "hex": "#FFDA37"
+    },
+    {
+      "code": "220",
+      "name": "Indischgelb",
+      "hex": "#FFB003"
+    },
+    {
+      "code": "226",
+      "name": "Kadmiumgelb dunkel",
+      "hex": "#FFBC01"
+    },
+    {
+      "code": "213",
+      "name": "Chromgelb dunkel",
+      "hex": "#FFB02A"
+    },
+    {
+      "code": "227",
+      "name": "Kadmiumorange hell",
+      "hex": "#FFA02A"
+    },
+    {
+      "code": "214",
+      "name": "Chromorange",
+      "hex": "#FF8F36"
+    },
+    {
+      "code": "228",
+      "name": "Kadmiumorange dunkel",
+      "hex": "#FF7D25"
+    },
+    {
+      "code": "218",
+      "name": "Lasurorange",
+      "hex": "#F36F35"
+    },
+    {
+      "code": "361",
+      "name": "Permanentrot",
+      "hex": "#D74D42"
+    },
+    {
+      "code": "348",
+      "name": "Kadmiumrot orange",
+      "hex": "#F35B33"
+    },
+    {
+      "code": "365",
+      "name": "Zinnoberrot",
+      "hex": "#CE3731"
+    },
+    {
+      "code": "360",
+      "name": "Permanentrot orange",
+      "hex": "#DE4C37"
+    },
+    {
+      "code": "349",
+      "name": "Kadmiumrot hell",
+      "hex": "#D7453D"
+    },
+    {
+      "code": "347",
+      "name": "Kadmiumrot mittel",
+      "hex": "#C24345"
+    },
+    {
+      "code": "363",
+      "name": "Scharlachrot",
+      "hex": "#CE4142"
+    },
+    {
+      "code": "366",
+      "name": "Dunkelrot",
+      "hex": "#9E3C45"
+    },
+    {
+      "code": "350",
+      "name": "Kadmiumrot dunkel",
+      "hex": "#A24549"
+    },
+    {
+      "code": "345",
+      "name": "Tiefrot",
+      "hex": "#BD3949"
+    },
+    {
+      "code": "357",
+      "name": "Alizarin-Karmesin",
+      "hex": "#B6374C"
+    },
+    {
+      "code": "358",
+      "name": "Krapplack dunkel",
+      "hex": "#BF3E53"
+    },
+    {
+      "code": "354",
+      "name": "Krapprot tief",
+      "hex": "#AC3044"
+    },
+    {
+      "code": "356",
+      "name": "Krapplack rosa",
+      "hex": "#CC405D"
+    },
+    {
+      "code": "351",
+      "name": "Rubinrot",
+      "hex": "#C64258"
+    },
+    {
+      "code": "353",
+      "name": "Permanent Karmin",
+      "hex": "#C03E52"
+    },
+    {
+      "code": "352",
+      "name": "Magenta",
+      "hex": "#AD4162"
+    },
+    {
+      "code": "367",
+      "name": "Purpur-Magenta",
+      "hex": "#B13C6E"
+    },
+    {
+      "code": "368",
+      "name": "Chinacridonviolett",
+      "hex": "#983F6A"
+    },
+    {
+      "code": "474",
+      "name": "Manganviolett",
+      "hex": "#834A7F"
+    },
+    {
+      "code": "476",
+      "name": "Mauve",
+      "hex": "#58457C"
+    },
+    {
+      "code": "495",
+      "name": "Ultramarinviolett",
+      "hex": "#4949A9"
+    },
+    {
+      "code": "482",
+      "name": "Delftblau",
+      "hex": "#45456D"
+    },
+    {
+      "code": "498",
+      "name": "Tiefblau Indigo",
+      "hex": "#445889"
+    },
+    {
+      "code": "485",
+      "name": "Indigo",
+      "hex": "#41434D"
+    },
+    {
+      "code": "488",
+      "name": "Kobaltblau dunkel",
+      "hex": "#437AD7"
+    },
+    {
+      "code": "494",
+      "name": "Ultramarin feinst",
+      "hex": "#3061C4"
+    },
+    {
+      "code": "486",
+      "name": "Kobaltblauton",
+      "hex": "#3359C2"
+    },
+    {
+      "code": "487",
+      "name": "Kobaltblau hell",
+      "hex": "#1378D7"
+    },
+    {
+      "code": "496",
+      "name": "Ultramarinblau",
+      "hex": "#2260BC"
+    },
+    {
+      "code": "480",
+      "name": "Bergblau",
+      "hex": "#0072A9"
+    },
+    {
+      "code": "478",
+      "name": "Helioblau roetlich",
+      "hex": "#2E4479"
+    },
+    {
+      "code": "492",
+      "name": "Preussischblau",
+      "hex": "#2E5080"
+    },
+    {
+      "code": "491",
+      "name": "Pariserblau",
+      "hex": "#32567D"
+    },
+    {
+      "code": "484",
+      "name": "Phthaloblau",
+      "hex": "#006694"
+    },
+    {
+      "code": "479",
+      "name": "Heliocoelin",
+      "hex": "#145C8F"
+    },
+    {
+      "code": "481",
+      "name": "Coelinblauton",
+      "hex": "#00689B"
+    },
+    {
+      "code": "499",
+      "name": "Kobaltcoelin",
+      "hex": "#066A8A"
+    },
+    {
+      "code": "475",
+      "name": "Heliotuerkis",
+      "hex": "#00707F"
+    },
+    {
+      "code": "509",
+      "name": "Kobalttuerkis",
+      "hex": "#00B7BC"
+    },
+    {
+      "code": "510",
+      "name": "Kobaltgruen tuerkis",
+      "hex": "#047676"
+    },
+    {
+      "code": "528",
+      "name": "Preussischgruen",
+      "hex": "#166163"
+    },
+    {
+      "code": "519",
+      "name": "Phthalogruen",
+      "hex": "#009E75"
+    },
+    {
+      "code": "511",
+      "name": "Chromoxidgruen feurig",
+      "hex": "#00986F"
+    },
+    {
+      "code": "514",
+      "name": "Heliogruen",
+      "hex": "#00804A"
+    },
+    {
+      "code": "530",
+      "name": "Saftgruen",
+      "hex": "#558C2C"
+    },
+    {
+      "code": "526",
+      "name": "Permanentgruen",
+      "hex": "#5DAC2A"
+    },
+    {
+      "code": "524",
+      "name": "Maigruen",
+      "hex": "#B2D459"
+    },
+    {
+      "code": "521",
+      "name": "Hookersgruen",
+      "hex": "#336A55"
+    },
+    {
+      "code": "533",
+      "name": "Kobaltgruen tief",
+      "hex": "#2D6B53"
+    },
+    {
+      "code": "534",
+      "name": "Permanentgruen oliv",
+      "hex": "#39583C"
+    },
+    {
+      "code": "515",
+      "name": "Gruenoliv",
+      "hex": "#2F5736"
+    },
+    {
+      "code": "535",
+      "name": "Kobaltgruen rein",
+      "hex": "#448353"
+    },
+    {
+      "code": "512",
+      "name": "Chromoxidgruen stumpf",
+      "hex": "#647D59"
+    },
+    {
+      "code": "516",
+      "name": "Gruene Erde",
+      "hex": "#9AA269"
+    },
+    {
+      "code": "525",
+      "name": "Olivgruen gelblich",
+      "hex": "#717443"
+    },
+    {
+      "code": "536",
+      "name": "Gelbgruen",
+      "hex": "#CDAB2B"
+    },
+    {
+      "code": "221",
+      "name": "Jaune brillant tief",
+      "hex": "#F8CC81"
+    },
+    {
+      "code": "229",
+      "name": "Neapelgelb",
+      "hex": "#F9D27A"
+    },
+    {
+      "code": "656",
+      "name": "Lichter Ocker natur",
+      "hex": "#D4873C"
+    },
+    {
+      "code": "667",
+      "name": "Umbra natur",
+      "hex": "#875934"
+    },
+    {
+      "code": "655",
+      "name": "Lichter Ocker",
+      "hex": "#B77D3B"
+    },
+    {
+      "code": "659",
+      "name": "Titangoldocker",
+      "hex": "#E7A051"
+    },
+    {
+      "code": "660",
+      "name": "Siena natur",
+      "hex": "#DB9C50"
+    },
+    {
+      "code": "230",
+      "name": "Neapelgelb roetlich",
+      "hex": "#F6B785"
+    },
+    {
+      "code": "654",
+      "name": "Goldbraun",
+      "hex": "#BD6238"
+    },
+    {
+      "code": "661",
+      "name": "Siena gebrannt",
+      "hex": "#B96B48"
+    },
+    {
+      "code": "648",
+      "name": "Lasurbraun",
+      "hex": "#8D5042"
+    },
+    {
+      "code": "670",
+      "name": "Krappbraun",
+      "hex": "#C15B4F"
+    },
+    {
+      "code": "649",
+      "name": "Englisch-Venzianisches Rot",
+      "hex": "#AA5E50"
+    },
+    {
+      "code": "666",
+      "name": "Terra Pozzuoli",
+      "hex": "#8A544C"
+    },
+    {
+      "code": "645",
+      "name": "Caput mortuum",
+      "hex": "#744B47"
+    },
+    {
+      "code": "669",
+      "name": "Vandyckbraun",
+      "hex": "#52483E"
+    },
+    {
+      "code": "668",
+      "name": "Umbra gebrannt",
+      "hex": "#7F5947"
+    },
+    {
+      "code": "663",
+      "name": "Sepiabraun",
+      "hex": "#5F5348"
+    },
+    {
+      "code": "662",
+      "name": "Sepiabraun coloriert",
+      "hex": "#4D4038"
+    },
+    {
+      "code": "652",
+      "name": "Walnussbraun",
+      "hex": "#71574E"
+    }
+  ]
+}

@@ -93,9 +93,9 @@ export function deltaE(a: Lab, b: Lab): number {
   return Math.sqrt((dl / sl) ** 2 + (dc / sc) ** 2 + (dH / sh) ** 2 + rt * (dc / sc) * (dH / sh))
 }
 
-const namedColours = Object.fromEntries(Object.entries({ ntc: names, xkcd: xkcdNames, css: cssNames })
+const namedColours = /* @__PURE__ */ Object.fromEntries(Object.entries({ ntc: names, xkcd: xkcdNames, css: cssNames })
   .map(([id, entries]) => [id, entries.map(n => ({ ...n, lab: rgbToLab(hexToRgb(n.hex)) }))])) as Record<NamingLibrary, { name: string; hex: string; lab: Lab }[]>
-export const pencils = (catalogue as Pencil[]).map(p => ({ ...p, lab: rgbToLab(hexToRgb(p.hex)) }))
+export const pencils = /* @__PURE__ */ (catalogue as Pencil[]).map(p => ({ ...p, lab: rgbToLab(hexToRgb(p.hex)) }))
 
 export function colourName(rgb: RGB, library: NamingLibrary = 'ntc'): string {
   const lab = rgbToLab(rgb)

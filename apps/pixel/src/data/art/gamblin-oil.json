@@ -1,0 +1,283 @@
+{
+  "id": "gamblin-oil",
+  "brand": "Gamblin",
+  "name": "Artist Oil",
+  "medium": "oil",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "ultramarine-blue",
+      "name": "Ultramarine Blue",
+      "hex": "#2C2C3B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadmium-lemon",
+      "name": "Cadmium Lemon",
+      "hex": "#FDDD00",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadmium-red-medium",
+      "name": "Cadmium Red Medium",
+      "hex": "#C6353A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ivory-black",
+      "name": "Ivory Black",
+      "hex": "#2E2E2E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "mars-black",
+      "name": "Mars Black",
+      "hex": "#201E1E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "burnt-umber",
+      "name": "Burnt Umber",
+      "hex": "#35241E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raw-umber",
+      "name": "Raw Umber",
+      "hex": "#423A33",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "burnt-sienna",
+      "name": "Burnt Sienna",
+      "hex": "#663E36",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raw-sienna",
+      "name": "Raw Sienna",
+      "hex": "#955B2A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "yellow-ochre",
+      "name": "Yellow Ochre",
+      "hex": "#B47C30",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "indian-red",
+      "name": "Indian Red",
+      "hex": "#6E2D28",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "emerald-green",
+      "name": "Emerald Green",
+      "hex": "#008848",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "viridian",
+      "name": "Viridian",
+      "hex": "#18483E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cobalt-green",
+      "name": "Cobalt Green",
+      "hex": "#0B4B3C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "phthalo-turquoise",
+      "name": "Phthalo Turquoise",
+      "hex": "#061A25",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cobalt-teal",
+      "name": "Cobalt Teal",
+      "hex": "#04B7B4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "manganese-blue-hue",
+      "name": "Manganese Blue Hue",
+      "hex": "#1A4A62",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cerulean-blue",
+      "name": "Cerulean Blue",
+      "hex": "#00618C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cobalt-blue",
+      "name": "Cobalt Blue",
+      "hex": "#002D6D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "phthalo-blue",
+      "name": "Phthalo Blue",
+      "hex": "#110D24",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "indanthrone-blue",
+      "name": "Indanthrone Blue",
+      "hex": "#322E34",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "prussian-blue",
+      "name": "Prussian Blue",
+      "hex": "#0D0B0C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "manganese-violet",
+      "name": "Manganese Violet",
+      "hex": "#3C0F38",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dioxazine-purple",
+      "name": "Dioxazine Purple",
+      "hex": "#262021",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cobalt-violet",
+      "name": "Cobalt Violet",
+      "hex": "#461B48",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "quinacridone-violet",
+      "name": "Quinacridone Violet",
+      "hex": "#551422",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "quinacridone-magenta",
+      "name": "Quinacridone Magenta",
+      "hex": "#611229",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "phthalo-emerald",
+      "name": "Phthalo Emerald",
+      "hex": "#00241D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "chromium-oxide-green",
+      "name": "Chromium Oxide Green",
+      "hex": "#4C6D49",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadmium-yellow-deep",
+      "name": "Cadmium Yellow Deep",
+      "hex": "#FFA500",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "permanent-green-light",
+      "name": "Permanent Green Light",
+      "hex": "#239600",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadmium-yellow-medium",
+      "name": "Cadmium Yellow Medium",
+      "hex": "#FFB800",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadmium-yellow-light",
+      "name": "Cadmium Yellow Light",
+      "hex": "#FED900",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "hansa-yellow-light",
+      "name": "Hansa Yellow Light",
+      "hex": "#F1CB00",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadmium-orange",
+      "name": "Cadmium Orange",
+      "hex": "#FF7E00",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadmium-orange-deep",
+      "name": "Cadmium Orange Deep",
+      "hex": "#F35B17",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadmium-red-light",
+      "name": "Cadmium Red Light",
+      "hex": "#DC3228",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "napthol-scarlet",
+      "name": "Napthol Scarlet",
+      "hex": "#BF281A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "perylene-red",
+      "name": "Perylene Red",
+      "hex": "#630007",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadmium-red-deep",
+      "name": "Cadmium Red Deep",
+      "hex": "#A52D38",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "quinacridone-red",
+      "name": "Quinacridone Red",
+      "hex": "#8A192A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "alizarin-crimson",
+      "name": "Alizarin Crimson",
+      "hex": "#481C1F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "naphtol-red",
+      "name": "Naphtol Red",
+      "hex": "#BF0300",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "titanium-white",
+      "name": "Titanium White",
+      "hex": "#F8F5ED",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "titanium-buff",
+      "name": "Titanium Buff",
+      "hex": "#CBB58B",
+      "codeType": "catalogue"
+    }
+  ]
+}

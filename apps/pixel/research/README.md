@@ -48,7 +48,55 @@ Families are Pixel’s own approximate descriptive categories, not claims of mem
 
 sRGB is linearised using the IEC transfer function, converted to CIE XYZ, then CIELAB with D65 reference white and 2° observer. CIEDE2000 uses kL = kC = kH = 1. [Sharma, Wu & Dalal's implementation notes and test data](https://hajim.rochester.edu/ece/sites/gsharma/ciede2000/) supply the independent reference pairs tested in `src/lib/colour.test.ts`.
 
-UI descriptions are heuristics, not validated pigment tolerances: ΔE < 3 “Very close”, < 8 “Close match”, < 15 “Similar shade”, otherwise “Nearest available”. Exact measurements would require physical pencil swatches under controlled paper, pressure, illumination and observer conditions. Pencil blending is not predicted.
+UI descriptions are heuristics, not validated pigment tolerances: ΔE < 3 “Very close”, < 8 “Close match”, < 15 “Similar shade”, otherwise “Nearest available”. Exact measurements would require physical pencil swatches under controlled paper, pressure, illumination and observer conditions. The web mixing guide below adds approximate predictions.
+
+## Web art catalogue expansion — 20 December 2026
+
+The web app has 7,863 references in 43 ranges, of which 1,367 are dry pencils in 13 ranges. Counts include special-finish entries retained for attribution but excluded from automatic suggestions. Counts describe the bundled references, not a promise of current full retail coverage. All additions live in `src/data/art/`, separate from `pencils.json` and the iPhone resources. `scripts/build-art-catalogues.py` rebuilds the JSON offline from retained snapshots under `research/media/`; it needs PyMuPDF. `src/data/art-catalogue.schema.json` documents the shared schema; runtime import validation and catalogue tests enforce names, codes, colours, medium and unique identifiers.
+
+### Pencils, crayons and pastel pencils
+
+Derwent charts were downloaded from the manufacturer's [colour-chart directory](https://www.derwentart.com/en-gb/c/about/innovation/colour-charts). Retained PDFs are named `derwent-{range}.pdf`. Manufacturer product numbers and shorter shade numbers are both preserved where printed; Lightfast uses the printed product number because its chart does not provide a separate shade code.
+
+| Range | References | Manufacturer asset |
+| --- | ---: | --- |
+| Artists | 72 | [562007](https://media.accobrandspartner.com/a/562007) |
+| Chromaflow | 150 | [562062](https://media.accobrandspartner.com/a/562062) |
+| Coloursoft | 72 | [561991](https://media.accobrandspartner.com/a/561991) |
+| Drawing | 66 | [569795](https://media.accobrandspartner.com/a/569795) |
+| Lightfast | 100 | [561989](https://media.accobrandspartner.com/a/561989) |
+| Procolour | 72 | [561999](https://media.accobrandspartner.com/a/561999) |
+| Studio | 72 | [431951](https://media.accobrandspartner.com/a/431951) |
+| Graphitint | 24 | [561993](https://media.accobrandspartner.com/a/561993) |
+| Inktense Pencils | 100 | [561988](https://media.accobrandspartner.com/a/561988) |
+| Inktense Blocks | 72 | [561984](https://media.accobrandspartner.com/a/561984) |
+| Watercolour Pencils | 72 | [561981](https://media.accobrandspartner.com/a/561981) |
+| Pastel Pencils | 72 | [561998](https://media.accobrandspartner.com/a/561998) |
+
+Swatches are the median sRGB channels of a 3× raster crop inside each printed colour strip. This reduces paper flecks but does not remove simulated texture or turn a printed chart into a measured pigment. Manufacturer Blue Wool and ASTM D6901 lightfastness ratings retain their scale names. No cross-manufacturer rating conversion is inferred. Set-size membership is extracted from the printed coloured dots. A preset is exposed only when it accounts for exactly that many colours and same-size tin/box columns agree; different portrait/standard tins are not conflated. There is no “first N colours” assumption. Original chart words/spellings are retained, with PDF ligatures normalised for readability.
+
+[Prismacolor Premier](https://javierorigin.com/paletas-lapices-colores/carta/prismacolor-premier/) (150), [Holbein Artists' Coloured Pencils](https://javierorigin.com/paletas-lapices-colores/carta/holbein-artists-colored-pencils/) (150) and [Castle Arts Gold](https://javierorigin.com/paletas-lapices-colores/carta/castle-arts-gold/) (120) use Javier Origin's public digital code/name/hex references, explicitly labelled as community approximations. Source HTML snapshots are retained. These are not manufacturer RGB specifications or spectrophotometer readings.
+
+### Paints, markers, textiles and reference systems
+
+- **Paints:** [SensualLogic artist colour data](https://sensuallogic.com/artistcolordata), retained as `sensuallogic.html`, supplies historical published mass-tone RGB values. Included ranges are Winsor & Newton Artisan (32), Artists' Oil (54), Designers Gouache (48), Galeria (30), Professional Acrylic (60); Ferrario 1919 Oil (30); Gamblin Artist Oil (45); Golden Heavy Body (35); Grumbacher Max (45) and Pre-Tested (44); Liquitex Heavy Body (22); Maimeri Polycolor (31); Schmincke Primacryl (32); Royal Talens Rembrandt Oil (39); Daler-Rowney System 3 (28); Vallejo Studio (27). Pigment codes, opacity and source permanence are included only when provided. Empty/malformed RGB rows are skipped. Seven visibly misaligned W&N oil rows (180, 722, 724, 725, 730, 731, 733) are excluded; the source maps several yellow/red names to unrelated hues. Gamblin repeats the ID “1” for every colour, so these entries use clearly labelled catalogue identifiers derived from the name, not invented manufacturer numbers. The Sennelier table is omitted because its medium is unspecified. These historical formulations should be checked against current tubes before treating pigment metadata as current.
+- **Watercolour:** Schmincke Horadam Aquarell (110) from [freieFarbe e.V., Open Colour Systems Collection 2.0](https://freiefarbe.de/thema-farbe/software/), 2016. The German labels and RGB values are preserved through technical format conversion. The original `Schmincke Horadamaquar.gpl` is retained and distributed unchanged in `public/licenses/`, with the [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) attribution notice. It is a historical chart; gold and silver are flagged as special finishes.
+- **Alcohol markers:** 358 Copic Sketch references from [sile/copic_colors](https://github.com/sile/copic_colors), MIT © Takeru Ohta. Retained Rust source and MIT notice. The colourless blender and fluorescent inks are excluded from matching. “Iridescent Mauve” is an ordinary marker colour name, not a special finish. These RGB references are community approximations, not measured ink.
+- **Embroidery:** 454 DMC Cotton Floss entries from [adrianj/CrossStitchCreator's public CSV](https://github.com/adrianj/CrossStitchCreator/blob/master/CrossStitchCreator/Resources/DMC%20Cotton%20Floss%20converted%20to%20RGB%20Values.csv). Hex values are reconstructed from the explicit RGB channels because some source hex cells were corrupted into spreadsheet scientific notation. The source CSV is retained. These are factual approximate thread references, not an official DMC specification.
+- **Miniature acrylics:** [Artur Skowronski / minipainter](https://github.com/ArturSkowronski/minipainter), MIT. Retained catalogues for Vallejo (222), Citadel (411), The Army Painter (419) and AK Interactive (613), plus licence. Ambiguous duplicate identifiers are omitted instead of choosing conflicting values or inventing codes. Most older entries lack manufacturer codes and are visibly labelled “Community reference”. Metadata/name heuristics exclude metallics, fluorescent products, shade/contrast/ink/speedpaint/technical products and non-paint media from ordinary pigment suggestions. The registry is imperfect; these are approximate community references, and the exclusion is deliberately conservative.
+- **Reference systems:** 216 RAL Classic and 2,734 Munsell renotation references from [simiancraft/chromonym](https://github.com/simiancraft/chromonym), MIT. Retained TypeScript tables and licence. Munsell derives from public-domain RIT renotation data, adapted from illuminant C to D65 and rendered into sRGB; clipped colours cannot reproduce every physical chip. These systems are match-only. No Pantone library is bundled.
+
+Colours from unbundled brands and media can be imported as personal JSON/CSV palettes. Acrylic gouache, hard/oil pastels and water-based/acrylic markers are supported by the shared schema and medium-specific mixing behaviour; the app clearly labels them “import a palette” until real swatches are available. It does not populate arbitrary brand labels with a generic paint table.
+
+### Mixing model and inverse search
+
+[Spectral.js 3.0.0](https://github.com/rvanwijnen/spectral.js), MIT © Ronald van Wijnen, is bundled locally with its licence. Physical oil/acrylic/gouache/miniature recipes use its spectral single-constant Kubelka–Munk model, including its luminance/tinting weighting and gamut mapping. No Mixbox code is included. Digital RGB cannot identify a unique real reflectance spectrum or real tinting strength; pigment codes are descriptive metadata, not inputs for measured-pigment simulation.
+
+Pencil/pastel layering uses a weighted geometric mean of reconstructed spectral reflectance, with approximate surface coverage interpolated over the selected paper. Watercolour/water-soluble/transparent-marker washes multiply the paper reflectance by the estimated pigment transmission at different strengths. Transparent washes therefore cannot brighten black paper. These are illustrative optical approximations, not a measured finite-layer Kubelka–Munk implementation, and do not predict layer order, burnishing, solvent flow or pigment granulation. Coverage and strength are explicitly not paint-to-water measurements. Opaque paint never substitutes paper for a missing white pigment.
+
+The inverse search operates only on the active medium/ranges and optional owned kit. Up to 28 candidates include the 12 closest single shades, light/dark modifiers and a spread across Lab, avoiding a shortlist containing only near-identical singles. All pairs are tested at 1:1, 2:1, 3:1, 4:1 and 8:1 in both orientations. The best 12 pair candidates can receive a small third modifier. Single-colour pressure/wash options are also evaluated. Candidate predictions are ranked by CIEDE2000, deduplicated by ingredients and retained across ingredient counts so “fewest colours” has actual alternatives. The search is heuristic rather than globally exhaustive. “No close recipe found” at ΔE ≥ 8 is an uncertainty flag, not proof of a physical gamut boundary.
+
+The guide calculates on demand in a worker after a short debounce. Target/kit/paper changes terminate superseded work and hide old recipes immediately. Save/copy/export includes material identifiers, practical parts, predicted hex, ΔE and any paper/strength choice. Saved palettes from the earlier pencil-only app stay readable.
 
 ## Assets and third-party software
 

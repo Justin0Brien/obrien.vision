@@ -1,0 +1,148 @@
+{
+  "id": "vallejo-studio",
+  "brand": "Vallejo",
+  "name": "Studio",
+  "medium": "acrylic",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "1",
+      "name": "Cadmium Lemon Yellow",
+      "hex": "#F6E200"
+    },
+    {
+      "code": "2",
+      "name": "Cadmium Red",
+      "hex": "#AC171C"
+    },
+    {
+      "code": "3",
+      "name": "Naphtol Crimson",
+      "hex": "#8F1B25"
+    },
+    {
+      "code": "4",
+      "name": "Ultramarine Blue",
+      "hex": "#2A294D"
+    },
+    {
+      "code": "5",
+      "name": "Phthalo Blue",
+      "hex": "#27214E"
+    },
+    {
+      "code": "6",
+      "name": "Phthalo Green",
+      "hex": "#162F35"
+    },
+    {
+      "code": "8",
+      "name": "Mars Yellow",
+      "hex": "#C28621"
+    },
+    {
+      "code": "10",
+      "name": "Mars Red",
+      "hex": "#86372D"
+    },
+    {
+      "code": "12",
+      "name": "Mars Black",
+      "hex": "#302F2F"
+    },
+    {
+      "code": "13",
+      "name": "Azo Yellow Orange",
+      "hex": "#DF8400"
+    },
+    {
+      "code": "14",
+      "name": "Permanent Violet",
+      "hex": "#2B2627"
+    },
+    {
+      "code": "15",
+      "name": "Orange",
+      "hex": "#DC3A22"
+    },
+    {
+      "code": "16",
+      "name": "Sap Green",
+      "hex": "#253428"
+    },
+    {
+      "code": "17",
+      "name": "Raw Umber",
+      "hex": "#60513E"
+    },
+    {
+      "code": "18",
+      "name": "Burnt Umber",
+      "hex": "#523B33"
+    },
+    {
+      "code": "19",
+      "name": "Raw Sienna",
+      "hex": "#A36D28"
+    },
+    {
+      "code": "20",
+      "name": "Burnt Sienna",
+      "hex": "#833F2D"
+    },
+    {
+      "code": "21",
+      "name": "Naples Yellow",
+      "hex": "#EEBD68"
+    },
+    {
+      "code": "22",
+      "name": "Cadmium Yellow Deep",
+      "hex": "#FFBB00"
+    },
+    {
+      "code": "23",
+      "name": "Magenta",
+      "hex": "#7D103D"
+    },
+    {
+      "code": "24",
+      "name": "Primary Blue",
+      "hex": "#008DCE"
+    },
+    {
+      "code": "25",
+      "name": "Cobalt Blue",
+      "hex": "#3261C0"
+    },
+    {
+      "code": "26",
+      "name": "Rose Madder",
+      "hex": "#721D1E"
+    },
+    {
+      "code": "41",
+      "name": "Titanium White",
+      "hex": "#F3F3F6"
+    },
+    {
+      "code": "43",
+      "name": "Cadmium Yellow Pale",
+      "hex": "#FBCD00"
+    },
+    {
+      "code": "45",
+      "name": "Dark Cad Red",
+      "hex": "#942B20"
+    },
+    {
+      "code": "46",
+      "name": "Prussian Blue Phtalo",
+      "hex": "#282733"
+    }
+  ]
+}

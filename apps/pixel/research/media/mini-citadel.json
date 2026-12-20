@@ -1,0 +1,8155 @@
+{
+  "provider": {
+    "id": "citadel",
+    "name": "Citadel"
+  },
+  "paints": [
+    {
+      "id": "citadel/abaddon-black",
+      "provider": "citadel",
+      "name": "Abaddon Black",
+      "normalized_name": "abaddon black",
+      "aliases": [
+        "black"
+      ],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 20,
+        "g": 20,
+        "b": 20
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/administratum-grey",
+      "provider": "citadel",
+      "name": "Administratum Grey",
+      "normalized_name": "administratum grey",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 168,
+        "b": 166
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/aethermatic-blue",
+      "provider": "citadel",
+      "name": "Aethermatic Blue",
+      "normalized_name": "aethermatic blue",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 106,
+        "b": 184
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/aggaros-dunes",
+      "provider": "citadel",
+      "name": "Aggaros Dunes",
+      "normalized_name": "aggaros dunes",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 106,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/agrax-earthshade",
+      "provider": "citadel",
+      "name": "Agrax Earthshade",
+      "normalized_name": "agrax earthshade",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 42,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/agrellan-badland",
+      "provider": "citadel",
+      "name": "Agrellan Badland",
+      "normalized_name": "agrellan badland",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 120,
+        "b": 56
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/agrellan-earth",
+      "provider": "citadel",
+      "name": "Agrellan Earth",
+      "normalized_name": "agrellan earth",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 152,
+        "b": 120
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ahriman-blue",
+      "provider": "citadel",
+      "name": "Ahriman Blue",
+      "normalized_name": "ahriman blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 42,
+        "g": 124,
+        "b": 184
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/air-caste-thinner",
+      "provider": "citadel",
+      "name": "Air Caste Thinner",
+      "normalized_name": "air caste thinner",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "white"
+      ],
+      "rgb": {
+        "r": 218,
+        "g": 218,
+        "b": 218
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/akhelian-green",
+      "provider": "citadel",
+      "name": "Akhelian Green",
+      "normalized_name": "akhelian green",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 122,
+        "b": 106
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/alaitoc-blue",
+      "provider": "citadel",
+      "name": "Alaitoc Blue",
+      "normalized_name": "alaitoc blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 41,
+        "g": 87,
+        "b": 136
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/altdorf-guard-blue",
+      "provider": "citadel",
+      "name": "Altdorf Guard Blue",
+      "normalized_name": "altdorf guard blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 42,
+        "g": 78,
+        "b": 158
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/angron-red-clear",
+      "provider": "citadel",
+      "name": "Angron Red Clear",
+      "normalized_name": "angron red clear",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 226,
+        "g": 24,
+        "b": 35
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/apothecary-white",
+      "provider": "citadel",
+      "name": "Apothecary White",
+      "normalized_name": "apothecary white",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 216,
+        "b": 208
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ardcoat",
+      "provider": "citadel",
+      "name": "Ardcoat",
+      "normalized_name": "ardcoat",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "white"
+      ],
+      "rgb": {
+        "r": 218,
+        "g": 218,
+        "b": 218
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/armageddon-dust",
+      "provider": "citadel",
+      "name": "Armageddon Dust",
+      "normalized_name": "armageddon dust",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 146,
+        "b": 106
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/astorath-red",
+      "provider": "citadel",
+      "name": "Astorath Red",
+      "normalized_name": "astorath red",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 72,
+        "b": 56
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/astrogranite",
+      "provider": "citadel",
+      "name": "Astrogranite",
+      "normalized_name": "astrogranite",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 90,
+        "b": 90
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/athonian-camoshade",
+      "provider": "citadel",
+      "name": "Athonian Camoshade",
+      "normalized_name": "athonian camoshade",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 90,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/auric-armour-gold",
+      "provider": "citadel",
+      "name": "Auric Armour Gold",
+      "normalized_name": "auric armour gold",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "metallic",
+        "red"
+      ],
+      "rgb": {
+        "r": 232,
+        "g": 188,
+        "b": 109
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/averland-sunset",
+      "provider": "citadel",
+      "name": "Averland Sunset",
+      "normalized_name": "averland sunset",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 217,
+        "g": 160,
+        "b": 34
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/baharroth-blue",
+      "provider": "citadel",
+      "name": "Baharroth Blue",
+      "normalized_name": "baharroth blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 126,
+        "g": 200,
+        "b": 216
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/balor-brown",
+      "provider": "citadel",
+      "name": "Balor Brown",
+      "normalized_name": "balor brown",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 139,
+        "g": 89,
+        "b": 16
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/balthasar-gold",
+      "provider": "citadel",
+      "name": "Balthasar Gold",
+      "normalized_name": "balthasar gold",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 165,
+        "g": 124,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/baneblade-brown",
+      "provider": "citadel",
+      "name": "Baneblade Brown",
+      "normalized_name": "baneblade brown",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 147,
+        "g": 127,
+        "b": 109
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/barak-nar-burgundy",
+      "provider": "citadel",
+      "name": "Barak-Nar Burgundy",
+      "normalized_name": "barak nar burgundy",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 30,
+        "b": 40
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/basilicanum-grey",
+      "provider": "citadel",
+      "name": "Basilicanum Grey",
+      "normalized_name": "basilicanum grey",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 64,
+        "b": 72
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/berserker-bloodshade",
+      "provider": "citadel",
+      "name": "Berserker Bloodshade",
+      "normalized_name": "berserker bloodshade",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 26,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/bestigor-flesh",
+      "provider": "citadel",
+      "name": "Bestigor Flesh",
+      "normalized_name": "bestigor flesh",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 211,
+        "g": 138,
+        "b": 87
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/biel-tan-green",
+      "provider": "citadel",
+      "name": "Biel-Tan Green",
+      "normalized_name": "biel tan green",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 74,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/black-legion",
+      "provider": "citadel",
+      "name": "Black Legion",
+      "normalized_name": "black legion",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 26,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/black-templar",
+      "provider": "citadel",
+      "name": "Black Templar",
+      "normalized_name": "black templar",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 26,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blood-angels-red",
+      "provider": "citadel",
+      "name": "Blood Angels Red",
+      "normalized_name": "blood angels red",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 36,
+        "b": 44
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blood-for-the-blood-god",
+      "provider": "citadel",
+      "name": "Blood for the Blood God",
+      "normalized_name": "blood for the blood god",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 26,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/bloodreaver-flesh",
+      "provider": "citadel",
+      "name": "Bloodreaver Flesh",
+      "normalized_name": "bloodreaver flesh",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 106,
+        "g": 72,
+        "b": 72
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blue-horror",
+      "provider": "citadel",
+      "name": "Blue Horror",
+      "normalized_name": "blue horror",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 162,
+        "g": 186,
+        "b": 210
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/brass-scorpion",
+      "provider": "citadel",
+      "name": "Brass Scorpion",
+      "normalized_name": "brass scorpion",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 106,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/bugman-s-glow",
+      "provider": "citadel",
+      "name": "Bugman's Glow",
+      "normalized_name": "bugman s glow",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "brown",
+        "skin"
+      ],
+      "rgb": {
+        "r": 139,
+        "g": 90,
+        "b": 60
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/cadian-fleshtone",
+      "provider": "citadel",
+      "name": "Cadian Fleshtone",
+      "normalized_name": "cadian fleshtone",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "bone",
+        "skin"
+      ],
+      "rgb": {
+        "r": 196,
+        "g": 138,
+        "b": 108
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/caledor-sky",
+      "provider": "citadel",
+      "name": "Caledor Sky",
+      "normalized_name": "caledor sky",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 28,
+        "g": 78,
+        "b": 142
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/calgar-blue",
+      "provider": "citadel",
+      "name": "Calgar Blue",
+      "normalized_name": "calgar blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 90,
+        "b": 168
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/caliban-green",
+      "provider": "citadel",
+      "name": "Caliban Green",
+      "normalized_name": "caliban green",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 64,
+        "b": 31
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/calth-blue-clear",
+      "provider": "citadel",
+      "name": "Calth Blue Clear",
+      "normalized_name": "calth blue clear",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 135,
+        "b": 209
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/canoptek-alloy",
+      "provider": "citadel",
+      "name": "Canoptek Alloy",
+      "normalized_name": "canoptek alloy",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 138,
+        "b": 136
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carroburg-crimson",
+      "provider": "citadel",
+      "name": "Carroburg Crimson",
+      "normalized_name": "carroburg crimson",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 122,
+        "g": 26,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/casandora-yellow",
+      "provider": "citadel",
+      "name": "Casandora Yellow",
+      "normalized_name": "casandora yellow",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 254,
+        "g": 206,
+        "b": 90
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/castellan-green",
+      "provider": "citadel",
+      "name": "Castellan Green",
+      "normalized_name": "castellan green",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 90,
+        "b": 44
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/castellax-bronze",
+      "provider": "citadel",
+      "name": "Castellax Bronze",
+      "normalized_name": "castellax bronze",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 176,
+        "g": 138,
+        "b": 88
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/catachan-flesh",
+      "provider": "citadel",
+      "name": "Catachan Flesh",
+      "normalized_name": "catachan flesh",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "brown",
+        "skin"
+      ],
+      "rgb": {
+        "r": 107,
+        "g": 74,
+        "b": 50
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/celestra-grey",
+      "provider": "citadel",
+      "name": "Celestra Grey",
+      "normalized_name": "celestra grey",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 155,
+        "g": 164,
+        "b": 168
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/coelia-greenshade",
+      "provider": "citadel",
+      "name": "Coelia Greenshade",
+      "normalized_name": "coelia greenshade",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 74,
+        "b": 74
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/contrast-medium",
+      "provider": "citadel",
+      "name": "Contrast Medium",
+      "normalized_name": "contrast medium",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "white"
+      ],
+      "rgb": {
+        "r": 232,
+        "g": 232,
+        "b": 230
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/corax-white",
+      "provider": "citadel",
+      "name": "Corax White",
+      "normalized_name": "corax white",
+      "aliases": [
+        "white"
+      ],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 216,
+        "b": 214
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/corvus-black",
+      "provider": "citadel",
+      "name": "Corvus Black",
+      "normalized_name": "corvus black",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 23,
+        "g": 19,
+        "b": 20
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/creed-camo",
+      "provider": "citadel",
+      "name": "Creed Camo",
+      "normalized_name": "creed camo",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 122,
+        "g": 122,
+        "b": 72
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/cygor-brown",
+      "provider": "citadel",
+      "name": "Cygor Brown",
+      "normalized_name": "cygor brown",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 106,
+        "g": 74,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/daemonette-hide",
+      "provider": "citadel",
+      "name": "Daemonette Hide",
+      "normalized_name": "daemonette hide",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "purple",
+        "brown",
+        "leather"
+      ],
+      "rgb": {
+        "r": 92,
+        "g": 74,
+        "b": 102
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dark-angels-green",
+      "provider": "citadel",
+      "name": "Dark Angels Green",
+      "normalized_name": "dark angels green",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 58,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dark-reaper",
+      "provider": "citadel",
+      "name": "Dark Reaper",
+      "normalized_name": "dark reaper",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 59,
+        "g": 81,
+        "b": 80
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/darkoath-flesh",
+      "provider": "citadel",
+      "name": "Darkoath Flesh",
+      "normalized_name": "darkoath flesh",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "skin"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 138,
+        "b": 106
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dawnstone",
+      "provider": "citadel",
+      "name": "Dawnstone",
+      "normalized_name": "dawnstone",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 122,
+        "g": 124,
+        "b": 126
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/death-guard-green",
+      "provider": "citadel",
+      "name": "Death Guard Green",
+      "normalized_name": "death guard green",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 132,
+        "g": 138,
+        "b": 102
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/death-korps-drab",
+      "provider": "citadel",
+      "name": "Death Korps Drab",
+      "normalized_name": "death korps drab",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 92,
+        "g": 81,
+        "b": 64
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/deathclaw-brown",
+      "provider": "citadel",
+      "name": "Deathclaw Brown",
+      "normalized_name": "deathclaw brown",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 120,
+        "b": 72
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/deathworld-forest",
+      "provider": "citadel",
+      "name": "Deathworld Forest",
+      "normalized_name": "deathworld forest",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 106,
+        "g": 106,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dechala-lilac",
+      "provider": "citadel",
+      "name": "Dechala Lilac",
+      "normalized_name": "dechala lilac",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 201,
+        "g": 166,
+        "b": 212
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/deepkin-flesh",
+      "provider": "citadel",
+      "name": "Deepkin Flesh",
+      "normalized_name": "deepkin flesh",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 169,
+        "g": 183,
+        "b": 159
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/doombull-brown",
+      "provider": "citadel",
+      "name": "Doombull Brown",
+      "normalized_name": "doombull brown",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 93,
+        "g": 0,
+        "b": 9
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dorn-yellow",
+      "provider": "citadel",
+      "name": "Dorn Yellow",
+      "normalized_name": "dorn yellow",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 240,
+        "g": 200,
+        "b": 72
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/drakenhof-nightshade",
+      "provider": "citadel",
+      "name": "Drakenhof Nightshade",
+      "normalized_name": "drakenhof nightshade",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 42,
+        "b": 74
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/druchii-violet",
+      "provider": "citadel",
+      "name": "Druchii Violet",
+      "normalized_name": "druchii violet",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 26,
+        "b": 74
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dryad-bark",
+      "provider": "citadel",
+      "name": "Dryad Bark",
+      "normalized_name": "dryad bark",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 62,
+        "g": 42,
+        "b": 30
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/eidolon-purple-clear",
+      "provider": "citadel",
+      "name": "Eidolon Purple Clear",
+      "normalized_name": "eidolon purple clear",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 125,
+        "g": 77,
+        "b": 153
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/eldar-flesh",
+      "provider": "citadel",
+      "name": "Eldar Flesh",
+      "normalized_name": "eldar flesh",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "skin"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 168,
+        "b": 136
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/elysian-green",
+      "provider": "citadel",
+      "name": "Elysian Green",
+      "normalized_name": "elysian green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 122,
+        "g": 168,
+        "b": 88
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/emperor-s-children",
+      "provider": "citadel",
+      "name": "Emperor's Children",
+      "normalized_name": "emperor s children",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 180,
+        "g": 74,
+        "b": 138
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/eshin-grey",
+      "provider": "citadel",
+      "name": "Eshin Grey",
+      "normalized_name": "eshin grey",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 76,
+        "b": 78
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/etherium-blue",
+      "provider": "citadel",
+      "name": "Etherium Blue",
+      "normalized_name": "etherium blue",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 200,
+        "b": 216
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/evil-sunz-scarlet",
+      "provider": "citadel",
+      "name": "Evil Sunz Scarlet",
+      "normalized_name": "evil sunz scarlet",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 40,
+        "b": 40
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/fenrisian-grey",
+      "provider": "citadel",
+      "name": "Fenrisian Grey",
+      "normalized_name": "fenrisian grey",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 168,
+        "b": 184
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/fire-dragon-bright",
+      "provider": "citadel",
+      "name": "Fire Dragon Bright",
+      "normalized_name": "fire dragon bright",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 245,
+        "g": 134,
+        "b": 82
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/flash-gitz-yellow",
+      "provider": "citadel",
+      "name": "Flash Gitz Yellow",
+      "normalized_name": "flash gitz yellow",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 245,
+        "g": 216,
+        "b": 56
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/flayed-one-flesh",
+      "provider": "citadel",
+      "name": "Flayed One Flesh",
+      "normalized_name": "flayed one flesh",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "bone",
+        "skin"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 200,
+        "b": 154
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/flesh-tearers-red",
+      "provider": "citadel",
+      "name": "Flesh Tearers Red",
+      "normalized_name": "flesh tearers red",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 122,
+        "g": 26,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/frostheart",
+      "provider": "citadel",
+      "name": "Frostheart",
+      "normalized_name": "frostheart",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 184,
+        "b": 200
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/fuegan-orange",
+      "provider": "citadel",
+      "name": "Fuegan Orange",
+      "normalized_name": "fuegan orange",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 58,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/fulgrim-pink",
+      "provider": "citadel",
+      "name": "Fulgrim Pink",
+      "normalized_name": "fulgrim pink",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 244,
+        "g": 175,
+        "b": 205
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/fulgurite-copper",
+      "provider": "citadel",
+      "name": "Fulgurite Copper",
+      "normalized_name": "fulgurite copper",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "metallic",
+        "white"
+      ],
+      "rgb": {
+        "r": 252,
+        "g": 252,
+        "b": 222
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/fyreslayer-flesh",
+      "provider": "citadel",
+      "name": "Fyreslayer Flesh",
+      "normalized_name": "fyreslayer flesh",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "skin"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 138,
+        "b": 106
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gal-vorbak-red",
+      "provider": "citadel",
+      "name": "Gal Vorbak Red",
+      "normalized_name": "gal vorbak red",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 75,
+        "g": 33,
+        "b": 60
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/garaghak-s-sewer",
+      "provider": "citadel",
+      "name": "Garaghak's Sewer",
+      "normalized_name": "garaghak s sewer",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 90,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gauss-blaster-green",
+      "provider": "citadel",
+      "name": "Gauss Blaster Green",
+      "normalized_name": "gauss blaster green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 142,
+        "g": 200,
+        "b": 88
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gehenna-s-gold",
+      "provider": "citadel",
+      "name": "Gehenna's Gold",
+      "normalized_name": "gehenna s gold",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 154,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/genestealer-purple",
+      "provider": "citadel",
+      "name": "Genestealer Purple",
+      "normalized_name": "genestealer purple",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 122,
+        "g": 74,
+        "b": 138
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/golden-griffon",
+      "provider": "citadel",
+      "name": "Golden Griffon",
+      "normalized_name": "golden griffon",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "metallic",
+        "red"
+      ],
+      "rgb": {
+        "r": 169,
+        "g": 144,
+        "b": 88
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/golgfag-brown",
+      "provider": "citadel",
+      "name": "Golgfag Brown",
+      "normalized_name": "golgfag brown",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 120,
+        "b": 88
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gore-grunta-fur",
+      "provider": "citadel",
+      "name": "Gore-Grunta Fur",
+      "normalized_name": "gore grunta fur",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 58,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gorthor-brown",
+      "provider": "citadel",
+      "name": "Gorthor Brown",
+      "normalized_name": "gorthor brown",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 101,
+        "g": 71,
+        "b": 65
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/grey-knights-steel",
+      "provider": "citadel",
+      "name": "Grey Knights Steel",
+      "normalized_name": "grey knights steel",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 70,
+        "g": 88,
+        "b": 99
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/grey-seer",
+      "provider": "citadel",
+      "name": "Grey Seer",
+      "normalized_name": "grey seer",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 184,
+        "b": 180
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gryph-charger-grey",
+      "provider": "citadel",
+      "name": "Gryph-Charger Grey",
+      "normalized_name": "gryph charger grey",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 154,
+        "g": 154,
+        "b": 152
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gryph-hound-orange",
+      "provider": "citadel",
+      "name": "Gryph-Hound Orange",
+      "normalized_name": "gryph hound orange",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 224,
+        "g": 120,
+        "b": 56
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/guilliman-flesh",
+      "provider": "citadel",
+      "name": "Guilliman Flesh",
+      "normalized_name": "guilliman flesh",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "skin"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 168,
+        "b": 136
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gutrippa-flesh",
+      "provider": "citadel",
+      "name": "Gutrippa Flesh",
+      "normalized_name": "gutrippa flesh",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 168,
+        "b": 120
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hashut-copper",
+      "provider": "citadel",
+      "name": "Hashut Copper",
+      "normalized_name": "hashut copper",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 180,
+        "g": 120,
+        "b": 56
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hexos-palesun",
+      "provider": "citadel",
+      "name": "Hexos Palesun",
+      "normalized_name": "hexos palesun",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 240,
+        "g": 216,
+        "b": 104
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hexwraith-flame",
+      "provider": "citadel",
+      "name": "Hexwraith Flame",
+      "normalized_name": "hexwraith flame",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 168,
+        "b": 88
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hobgrot-hide",
+      "provider": "citadel",
+      "name": "Hobgrot Hide",
+      "normalized_name": "hobgrot hide",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 161,
+        "g": 129,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hoeth-blue",
+      "provider": "citadel",
+      "name": "Hoeth Blue",
+      "normalized_name": "hoeth blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 140,
+        "b": 200
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/imrik-blue",
+      "provider": "citadel",
+      "name": "Imrik Blue",
+      "normalized_name": "imrik blue",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 170,
+        "b": 216
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/incubi-darkness",
+      "provider": "citadel",
+      "name": "Incubi Darkness",
+      "normalized_name": "incubi darkness",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 30,
+        "g": 58,
+        "b": 60
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ionrach-skin",
+      "provider": "citadel",
+      "name": "Ionrach Skin",
+      "normalized_name": "ionrach skin",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 151,
+        "g": 163,
+        "b": 132
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/iron-hands-steel",
+      "provider": "citadel",
+      "name": "Iron Hands Steel",
+      "normalized_name": "iron hands steel",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 68,
+        "g": 66,
+        "b": 63
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/iron-warriors",
+      "provider": "citadel",
+      "name": "Iron Warriors",
+      "normalized_name": "iron warriors",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 41,
+        "g": 39,
+        "b": 37
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ironbreaker",
+      "provider": "citadel",
+      "name": "Ironbreaker",
+      "normalized_name": "ironbreaker",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 140,
+        "b": 142
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/iyanden-yellow",
+      "provider": "citadel",
+      "name": "Iyanden Yellow",
+      "normalized_name": "iyanden yellow",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 240,
+        "g": 192,
+        "b": 72
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/jokaero-orange",
+      "provider": "citadel",
+      "name": "Jokaero Orange",
+      "normalized_name": "jokaero orange",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 212,
+        "g": 90,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kabalite-green",
+      "provider": "citadel",
+      "name": "Kabalite Green",
+      "normalized_name": "kabalite green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 24,
+        "g": 106,
+        "b": 90
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kakophoni-purple",
+      "provider": "citadel",
+      "name": "Kakophoni Purple",
+      "normalized_name": "kakophoni purple",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 136,
+        "g": 105,
+        "b": 174
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kantor-blue",
+      "provider": "citadel",
+      "name": "Kantor Blue",
+      "normalized_name": "kantor blue",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 46,
+        "b": 88
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/karak-stone",
+      "provider": "citadel",
+      "name": "Karak Stone",
+      "normalized_name": "karak stone",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 187,
+        "g": 150,
+        "b": 98
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/karandras-green",
+      "provider": "citadel",
+      "name": "Karandras Green",
+      "normalized_name": "karandras green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 122,
+        "b": 74
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/khorne-red",
+      "provider": "citadel",
+      "name": "Khorne Red",
+      "normalized_name": "khorne red",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 122,
+        "g": 26,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kislev-flesh",
+      "provider": "citadel",
+      "name": "Kislev Flesh",
+      "normalized_name": "kislev flesh",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "skin"
+      ],
+      "rgb": {
+        "r": 228,
+        "g": 180,
+        "b": 138
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/knight-questor-flesh",
+      "provider": "citadel",
+      "name": "Knight-Questor Flesh",
+      "normalized_name": "knight-questor flesh",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 153,
+        "g": 101,
+        "b": 99
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/krieg-khaki",
+      "provider": "citadel",
+      "name": "Krieg Khaki",
+      "normalized_name": "krieg khaki",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 168,
+        "b": 120
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kroxigor-scales",
+      "provider": "citadel",
+      "name": "Kroxigor Scales",
+      "normalized_name": "kroxigor scales",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 106,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/lahmian-medium",
+      "provider": "citadel",
+      "name": "Lahmian Medium",
+      "normalized_name": "lahmian medium",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "white"
+      ],
+      "rgb": {
+        "r": 232,
+        "g": 232,
+        "b": 230
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/leadbelcher",
+      "provider": "citadel",
+      "name": "Leadbelcher",
+      "normalized_name": "leadbelcher",
+      "aliases": [
+        "silver metallic"
+      ],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 92,
+        "g": 94,
+        "b": 96
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/leviadon-blue",
+      "provider": "citadel",
+      "name": "Leviadon Blue",
+      "normalized_name": "leviadon blue",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 74,
+        "b": 138
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/liberator-gold",
+      "provider": "citadel",
+      "name": "Liberator Gold",
+      "normalized_name": "liberator gold",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "metallic",
+        "red"
+      ],
+      "rgb": {
+        "r": 211,
+        "g": 181,
+        "b": 135
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/longbeard-grey",
+      "provider": "citadel",
+      "name": "Longbeard Grey",
+      "normalized_name": "longbeard grey",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 168,
+        "b": 166
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/loren-forest",
+      "provider": "citadel",
+      "name": "Loren Forest",
+      "normalized_name": "loren forest",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 80,
+        "g": 112,
+        "b": 45
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/lothern-blue",
+      "provider": "citadel",
+      "name": "Lothern Blue",
+      "normalized_name": "lothern blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 188,
+        "b": 232
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/lucius-lilac",
+      "provider": "citadel",
+      "name": "Lucius Lilac",
+      "normalized_name": "lucius lilac",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 154,
+        "b": 202
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/lugganath-orange",
+      "provider": "citadel",
+      "name": "Lugganath Orange",
+      "normalized_name": "lugganath orange",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 247,
+        "g": 158,
+        "b": 134
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/lupercal-green",
+      "provider": "citadel",
+      "name": "Lupercal Green",
+      "normalized_name": "lupercal green",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 44,
+        "b": 43
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/luxion-purple",
+      "provider": "citadel",
+      "name": "Luxion Purple",
+      "normalized_name": "luxion purple",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 42,
+        "b": 122
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/macragge-blue",
+      "provider": "citadel",
+      "name": "Macragge Blue",
+      "normalized_name": "macragge blue",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 31,
+        "g": 58,
+        "b": 120
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/magmadroth-flame",
+      "provider": "citadel",
+      "name": "Magmadroth Flame",
+      "normalized_name": "magmadroth flame",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 224,
+        "g": 74,
+        "b": 24
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/magos-purple",
+      "provider": "citadel",
+      "name": "Magos Purple",
+      "normalized_name": "magos purple",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "purple",
+        "pink"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 42,
+        "b": 90
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/martian-ironcrust",
+      "provider": "citadel",
+      "name": "Martian Ironcrust",
+      "normalized_name": "martian ironcrust",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 74,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/martian-ironearth",
+      "provider": "citadel",
+      "name": "Martian Ironearth",
+      "normalized_name": "martian ironearth",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 88,
+        "b": 56
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/mechanicus-standard-grey",
+      "provider": "citadel",
+      "name": "Mechanicus Standard Grey",
+      "normalized_name": "mechanicus standard grey",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 59,
+        "g": 64,
+        "b": 68
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/mephiston-red",
+      "provider": "citadel",
+      "name": "Mephiston Red",
+      "normalized_name": "mephiston red",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 154,
+        "g": 28,
+        "b": 28
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/militarum-green",
+      "provider": "citadel",
+      "name": "Militarum Green",
+      "normalized_name": "militarum green",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 106,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/moot-green",
+      "provider": "citadel",
+      "name": "Moot Green",
+      "normalized_name": "moot green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 202,
+        "b": 40
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/mordant-earth",
+      "provider": "citadel",
+      "name": "Mordant Earth",
+      "normalized_name": "mordant earth",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 106,
+        "g": 74,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/morghast-bone",
+      "provider": "citadel",
+      "name": "Morghast Bone",
+      "normalized_name": "morghast bone",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "yellow",
+        "bone"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 164,
+        "b": 116
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/mortarion-green-clear",
+      "provider": "citadel",
+      "name": "Mortarion Green Clear",
+      "normalized_name": "mortarion green clear",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 131,
+        "b": 43
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/mournfang-brown",
+      "provider": "citadel",
+      "name": "Mournfang Brown",
+      "normalized_name": "mournfang brown",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 100,
+        "g": 9,
+        "b": 9
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/munitorum-varnish",
+      "provider": "citadel",
+      "name": "Munitorum Varnish",
+      "normalized_name": "munitorum varnish",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "bone"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 200,
+        "b": 168
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/naggaroth-night",
+      "provider": "citadel",
+      "name": "Naggaroth Night",
+      "normalized_name": "naggaroth night",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 59,
+        "g": 42,
+        "b": 74
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/nazdreg-yellow",
+      "provider": "citadel",
+      "name": "Nazdreg Yellow",
+      "normalized_name": "nazdreg yellow",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 232,
+        "g": 176,
+        "b": 32
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/necron-compound",
+      "provider": "citadel",
+      "name": "Necron Compound",
+      "normalized_name": "necron compound",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 168,
+        "b": 160
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/niblet-green",
+      "provider": "citadel",
+      "name": "Niblet Green",
+      "normalized_name": "niblet green",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 125,
+        "g": 199,
+        "b": 52
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/night-lords-blue",
+      "provider": "citadel",
+      "name": "Night Lords Blue",
+      "normalized_name": "night lords blue",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 43,
+        "b": 92
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/nighthaunt-gloom",
+      "provider": "citadel",
+      "name": "Nighthaunt Gloom",
+      "normalized_name": "nighthaunt gloom",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 106,
+        "g": 138,
+        "b": 154
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/nihilakh-oxide",
+      "provider": "citadel",
+      "name": "Nihilakh Oxide",
+      "normalized_name": "nihilakh oxide",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 200,
+        "b": 184
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/nocturne-green",
+      "provider": "citadel",
+      "name": "Nocturne Green",
+      "normalized_name": "nocturne green",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 22,
+        "g": 42,
+        "b": 41
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/nuln-oil",
+      "provider": "citadel",
+      "name": "Nuln Oil",
+      "normalized_name": "nuln oil",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 26,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/nurgles-rot",
+      "provider": "citadel",
+      "name": "Nurgles Rot",
+      "normalized_name": "nurgles rot",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 157,
+        "g": 139,
+        "b": 22
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/nurgling-green",
+      "provider": "citadel",
+      "name": "Nurgling Green",
+      "normalized_name": "nurgling green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 186,
+        "g": 202,
+        "b": 120
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ogryn-camo",
+      "provider": "citadel",
+      "name": "Ogryn Camo",
+      "normalized_name": "ogryn camo",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 138,
+        "b": 90
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ork-flesh",
+      "provider": "citadel",
+      "name": "Ork Flesh",
+      "normalized_name": "ork flesh",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 138,
+        "b": 74
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/orruk-flesh",
+      "provider": "citadel",
+      "name": "Orruk Flesh",
+      "normalized_name": "orruk flesh",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 140,
+        "g": 194,
+        "b": 118
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/pallid-wych-flesh",
+      "provider": "citadel",
+      "name": "Pallid Wych Flesh",
+      "normalized_name": "pallid wych flesh",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "bone"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 212,
+        "b": 184
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/phalanx-yellow",
+      "provider": "citadel",
+      "name": "Phalanx Yellow",
+      "normalized_name": "phalanx yellow",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 255,
+        "g": 226,
+        "b": 0
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/phoenician-purple",
+      "provider": "citadel",
+      "name": "Phoenician Purple",
+      "normalized_name": "phoenician purple",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "purple",
+        "pink"
+      ],
+      "rgb": {
+        "r": 106,
+        "g": 42,
+        "b": 90
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/pink-horror",
+      "provider": "citadel",
+      "name": "Pink Horror",
+      "normalized_name": "pink horror",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 88,
+        "b": 120
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/plaguebearer-flesh",
+      "provider": "citadel",
+      "name": "Plaguebearer Flesh",
+      "normalized_name": "plaguebearer flesh",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 168,
+        "b": 104
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/praxeti-white",
+      "provider": "citadel",
+      "name": "Praxeti White",
+      "normalized_name": "praxeti white",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "white"
+      ],
+      "rgb": {
+        "r": 232,
+        "g": 232,
+        "b": 230
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/rakarth-flesh",
+      "provider": "citadel",
+      "name": "Rakarth Flesh",
+      "normalized_name": "rakarth flesh",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "bone",
+        "skin"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 168,
+        "b": 144
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ratling-grime",
+      "provider": "citadel",
+      "name": "Ratling Grime",
+      "normalized_name": "ratling grime",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 74,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ratskin-flesh",
+      "provider": "citadel",
+      "name": "Ratskin Flesh",
+      "normalized_name": "ratskin flesh",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 173,
+        "g": 107,
+        "b": 76
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/reikland-fleshshade",
+      "provider": "citadel",
+      "name": "Reikland Fleshshade",
+      "normalized_name": "reikland fleshshade",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "brown",
+        "skin"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 74,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/retributor-armour",
+      "provider": "citadel",
+      "name": "Retributor Armour",
+      "normalized_name": "retributor armour",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 176,
+        "g": 136,
+        "b": 56
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/rhinox-hide",
+      "provider": "citadel",
+      "name": "Rhinox Hide",
+      "normalized_name": "rhinox hide",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "brown",
+        "leather"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 36,
+        "b": 24
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/runefang-steel",
+      "provider": "citadel",
+      "name": "Runefang Steel",
+      "normalized_name": "runefang steel",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 202,
+        "b": 204
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/runelord-brass",
+      "provider": "citadel",
+      "name": "Runelord Brass",
+      "normalized_name": "runelord brass",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "metallic",
+        "red"
+      ],
+      "rgb": {
+        "r": 182,
+        "g": 168,
+        "b": 154
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/russ-grey",
+      "provider": "citadel",
+      "name": "Russ Grey",
+      "normalized_name": "russ grey",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 106,
+        "b": 138
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ryza-rust",
+      "provider": "citadel",
+      "name": "Ryza Rust",
+      "normalized_name": "ryza rust",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 104,
+        "b": 40
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/screamer-pink",
+      "provider": "citadel",
+      "name": "Screamer Pink",
+      "normalized_name": "screamer pink",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 106,
+        "g": 26,
+        "b": 60
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/screaming-bell",
+      "provider": "citadel",
+      "name": "Screaming Bell",
+      "normalized_name": "screaming bell",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "metallic",
+        "red"
+      ],
+      "rgb": {
+        "r": 193,
+        "g": 111,
+        "b": 69
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/screaming-skull",
+      "provider": "citadel",
+      "name": "Screaming Skull",
+      "normalized_name": "screaming skull",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "bone"
+      ],
+      "rgb": {
+        "r": 212,
+        "g": 200,
+        "b": 154
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/seraphim-sepia",
+      "provider": "citadel",
+      "name": "Seraphim Sepia",
+      "normalized_name": "seraphim sepia",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 138,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/shyish-purple",
+      "provider": "citadel",
+      "name": "Shyish Purple",
+      "normalized_name": "shyish purple",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 26,
+        "b": 90
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/sigmarite",
+      "provider": "citadel",
+      "name": "Sigmarite",
+      "normalized_name": "sigmarite",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 190,
+        "g": 192,
+        "b": 194
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/skarsnik-green",
+      "provider": "citadel",
+      "name": "Skarsnik Green",
+      "normalized_name": "skarsnik green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 202,
+        "b": 106
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/skavenblight-dinge",
+      "provider": "citadel",
+      "name": "Skavenblight Dinge",
+      "normalized_name": "skavenblight dinge",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 74,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/skeleton-horde",
+      "provider": "citadel",
+      "name": "Skeleton Horde",
+      "normalized_name": "skeleton horde",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 138,
+        "b": 90
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/skink-blue",
+      "provider": "citadel",
+      "name": "Skink Blue",
+      "normalized_name": "skink blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 186,
+        "b": 202
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/skrag-brown",
+      "provider": "citadel",
+      "name": "Skrag Brown",
+      "normalized_name": "skrag brown",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 144,
+        "g": 73,
+        "b": 15
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/skullcrusher-brass",
+      "provider": "citadel",
+      "name": "Skullcrusher Brass",
+      "normalized_name": "skullcrusher brass",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "metallic",
+        "red"
+      ],
+      "rgb": {
+        "r": 241,
+        "g": 199,
+        "b": 142
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/slaanesh-grey",
+      "provider": "citadel",
+      "name": "Slaanesh Grey",
+      "normalized_name": "slaanesh grey",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 170,
+        "b": 186
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/snakebite-leather",
+      "provider": "citadel",
+      "name": "Snakebite Leather",
+      "normalized_name": "snakebite leather",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "brown",
+        "leather"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 90,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/sons-of-horus-green",
+      "provider": "citadel",
+      "name": "Sons of Horus Green",
+      "normalized_name": "sons of horus green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 84,
+        "b": 94
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/sotek-green",
+      "provider": "citadel",
+      "name": "Sotek Green",
+      "normalized_name": "sotek green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 24,
+        "g": 106,
+        "b": 138
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/soulstone-blue",
+      "provider": "citadel",
+      "name": "Soulstone Blue",
+      "normalized_name": "soulstone blue",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 78,
+        "b": 250
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/space-wolves-grey",
+      "provider": "citadel",
+      "name": "Space Wolves Grey",
+      "normalized_name": "space wolves grey",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 106,
+        "g": 138,
+        "b": 168
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/spiritstone-red",
+      "provider": "citadel",
+      "name": "Spiritstone Red",
+      "normalized_name": "spiritstone red",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 40,
+        "b": 40
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/squig-orange",
+      "provider": "citadel",
+      "name": "Squig Orange",
+      "normalized_name": "squig orange",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 232,
+        "g": 88,
+        "b": 24
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/steel-legion-drab",
+      "provider": "citadel",
+      "name": "Steel Legion Drab",
+      "normalized_name": "steel legion drab",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "brown",
+        "khaki"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 114,
+        "b": 73
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stegadon-scale-green",
+      "provider": "citadel",
+      "name": "Stegadon Scale Green",
+      "normalized_name": "stegadon scale green",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 30,
+        "g": 74,
+        "b": 82
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stirland-mud",
+      "provider": "citadel",
+      "name": "Stirland Mud",
+      "normalized_name": "stirland mud",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 74,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stormfang",
+      "provider": "citadel",
+      "name": "Stormfang",
+      "normalized_name": "stormfang",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 128,
+        "g": 167,
+        "b": 193
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stormhost-silver",
+      "provider": "citadel",
+      "name": "Stormhost Silver",
+      "normalized_name": "stormhost silver",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "white"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 218,
+        "b": 220
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stormshield",
+      "provider": "citadel",
+      "name": "Stormshield",
+      "normalized_name": "stormshield",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "white"
+      ],
+      "rgb": {
+        "r": 232,
+        "g": 232,
+        "b": 230
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stormvermin-fur",
+      "provider": "citadel",
+      "name": "Stormvermin Fur",
+      "normalized_name": "stormvermin fur",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 115,
+        "g": 107,
+        "b": 101
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/straken-green",
+      "provider": "citadel",
+      "name": "Straken Green",
+      "normalized_name": "straken green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 106,
+        "g": 138,
+        "b": 74
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/striking-scorpion-green",
+      "provider": "citadel",
+      "name": "Striking Scorpion Green",
+      "normalized_name": "striking scorpion green",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 42,
+        "g": 138,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/sybarite-green",
+      "provider": "citadel",
+      "name": "Sybarite Green",
+      "normalized_name": "sybarite green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 202,
+        "b": 138
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/sycorax-bronze",
+      "provider": "citadel",
+      "name": "Sycorax Bronze",
+      "normalized_name": "sycorax bronze",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "metallic",
+        "red"
+      ],
+      "rgb": {
+        "r": 203,
+        "g": 179,
+        "b": 148
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/sylvaneth-bark",
+      "provider": "citadel",
+      "name": "Sylvaneth Bark",
+      "normalized_name": "sylvaneth bark",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 172,
+        "g": 130,
+        "b": 98
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/talassar-blue",
+      "provider": "citadel",
+      "name": "Talassar Blue",
+      "normalized_name": "talassar blue",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 74,
+        "b": 138
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/tallarn-sand",
+      "provider": "citadel",
+      "name": "Tallarn Sand",
+      "normalized_name": "tallarn sand",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 138,
+        "b": 90
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/targor-rageshade",
+      "provider": "citadel",
+      "name": "Targor Rageshade",
+      "normalized_name": "targor rageshade",
+      "aliases": [],
+      "usage_roles": [
+        "shade"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 90,
+        "g": 26,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/tau-light-ochre",
+      "provider": "citadel",
+      "name": "Tau Light Ochre",
+      "normalized_name": "tau light ochre",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 191,
+        "g": 110,
+        "b": 29
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/teclis-blue",
+      "provider": "citadel",
+      "name": "Teclis Blue",
+      "normalized_name": "teclis blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 42,
+        "g": 138,
+        "b": 200
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/temple-guard-blue",
+      "provider": "citadel",
+      "name": "Temple Guard Blue",
+      "normalized_name": "temple guard blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 186,
+        "b": 184
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/terminatus-stone",
+      "provider": "citadel",
+      "name": "Terminatus Stone",
+      "normalized_name": "terminatus stone",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "yellow",
+        "skin"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 168,
+        "b": 120
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/terradon-turquoise",
+      "provider": "citadel",
+      "name": "Terradon Turquoise",
+      "normalized_name": "terradon turquoise",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 138,
+        "b": 154
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/tesseract-glow",
+      "provider": "citadel",
+      "name": "Tesseract Glow",
+      "normalized_name": "tesseract glow",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 200,
+        "b": 168
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/thallax-gold",
+      "provider": "citadel",
+      "name": "Thallax Gold",
+      "normalized_name": "thallax gold",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 114,
+        "g": 42,
+        "b": 11
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/the-fang",
+      "provider": "citadel",
+      "name": "The Fang",
+      "normalized_name": "the fang",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 90,
+        "b": 106
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/thondia-brown",
+      "provider": "citadel",
+      "name": "Thondia Brown",
+      "normalized_name": "thondia brown",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 84,
+        "g": 48,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/thousand-sons-blue",
+      "provider": "citadel",
+      "name": "Thousand Sons Blue",
+      "normalized_name": "thousand sons blue",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "teal"
+      ],
+      "rgb": {
+        "r": 30,
+        "g": 92,
+        "b": 120
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/thunderhawk-blue",
+      "provider": "citadel",
+      "name": "Thunderhawk Blue",
+      "normalized_name": "thunderhawk blue",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 74,
+        "b": 90
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/troll-slayer-orange",
+      "provider": "citadel",
+      "name": "Troll Slayer Orange",
+      "normalized_name": "troll slayer orange",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 240,
+        "g": 104,
+        "b": 24
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/tuskgor-fur",
+      "provider": "citadel",
+      "name": "Tuskgor Fur",
+      "normalized_name": "tuskgor fur",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 74,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/typhon-ash",
+      "provider": "citadel",
+      "name": "Typhon Ash",
+      "normalized_name": "typhon ash",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 228,
+        "g": 216,
+        "b": 193
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/typhus-corrosion",
+      "provider": "citadel",
+      "name": "Typhus Corrosion",
+      "normalized_name": "typhus corrosion",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 42,
+        "b": 26
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/tyrant-skull",
+      "provider": "citadel",
+      "name": "Tyrant Skull",
+      "normalized_name": "tyrant skull",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "bone"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 200,
+        "b": 168
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ulthuan-grey",
+      "provider": "citadel",
+      "name": "Ulthuan Grey",
+      "normalized_name": "ulthuan grey",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 202,
+        "b": 196
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ultramarines-blue",
+      "provider": "citadel",
+      "name": "Ultramarines Blue",
+      "normalized_name": "ultramarines blue",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 58,
+        "b": 138
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/underhive-ash",
+      "provider": "citadel",
+      "name": "Underhive Ash",
+      "normalized_name": "underhive ash",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 138,
+        "g": 138,
+        "b": 136
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ungor-flesh",
+      "provider": "citadel",
+      "name": "Ungor Flesh",
+      "normalized_name": "ungor flesh",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "bone",
+        "skin"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 154,
+        "b": 122
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ushabti-bone",
+      "provider": "citadel",
+      "name": "Ushabti Bone",
+      "normalized_name": "ushabti bone",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 187,
+        "g": 187,
+        "b": 127
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/valdor-gold",
+      "provider": "citadel",
+      "name": "Valdor Gold",
+      "normalized_name": "valdor gold",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 109,
+        "g": 39,
+        "b": 17
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/valhallan-blizzard",
+      "provider": "citadel",
+      "name": "Valhallan Blizzard",
+      "normalized_name": "valhallan blizzard",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "white"
+      ],
+      "rgb": {
+        "r": 232,
+        "g": 232,
+        "b": 230
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/volupus-pink",
+      "provider": "citadel",
+      "name": "Volupus Pink",
+      "normalized_name": "volupus pink",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 74,
+        "b": 122
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/vulkan-green",
+      "provider": "citadel",
+      "name": "Vulkan Green",
+      "normalized_name": "vulkan green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 34,
+        "g": 60,
+        "b": 46
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/waaagh-flesh",
+      "provider": "citadel",
+      "name": "Waaagh! Flesh",
+      "normalized_name": "waaagh flesh",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 26,
+        "g": 74,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/warboss-green",
+      "provider": "citadel",
+      "name": "Warboss Green",
+      "normalized_name": "warboss green",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 138,
+        "b": 58
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/warp-lightning",
+      "provider": "citadel",
+      "name": "Warp Lightning",
+      "normalized_name": "warp lightning",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 78,
+        "b": 27
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/warpfiend-grey",
+      "provider": "citadel",
+      "name": "Warpfiend Grey",
+      "normalized_name": "warpfiend grey",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 107,
+        "g": 106,
+        "b": 116
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/warplock-bronze",
+      "provider": "citadel",
+      "name": "Warplock Bronze",
+      "normalized_name": "warplock bronze",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "metallic",
+        "grey"
+      ],
+      "rgb": {
+        "r": 146,
+        "g": 125,
+        "b": 123
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/warpstone-glow",
+      "provider": "citadel",
+      "name": "Warpstone Glow",
+      "normalized_name": "warpstone glow",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 138,
+        "b": 74
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/waystone-green",
+      "provider": "citadel",
+      "name": "Waystone Green",
+      "normalized_name": "waystone green",
+      "aliases": [],
+      "usage_roles": [
+        "technical"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 192,
+        "b": 0
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/wazdakka-red",
+      "provider": "citadel",
+      "name": "Wazdakka Red",
+      "normalized_name": "wazdakka red",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 140,
+        "g": 10,
+        "b": 12
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/white-scar",
+      "provider": "citadel",
+      "name": "White Scar",
+      "normalized_name": "white scar",
+      "aliases": [
+        "white"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "bone"
+      ],
+      "rgb": {
+        "r": 248,
+        "g": 248,
+        "b": 246
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/wild-rider-red",
+      "provider": "citadel",
+      "name": "Wild Rider Red",
+      "normalized_name": "wild rider red",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 224,
+        "g": 40,
+        "b": 40
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/word-bearers-red",
+      "provider": "citadel",
+      "name": "Word Bearers Red",
+      "normalized_name": "word bearers red",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 98,
+        "g": 1,
+        "b": 4
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/wrack-white",
+      "provider": "citadel",
+      "name": "Wrack White",
+      "normalized_name": "wrack white",
+      "aliases": [],
+      "usage_roles": [
+        "dry"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 216,
+        "g": 216,
+        "b": 212
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/wraithbone",
+      "provider": "citadel",
+      "name": "Wraithbone",
+      "normalized_name": "wraithbone",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "bone"
+      ],
+      "rgb": {
+        "r": 212,
+        "g": 200,
+        "b": 168
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/wyldwood",
+      "provider": "citadel",
+      "name": "Wyldwood",
+      "normalized_name": "wyldwood",
+      "aliases": [],
+      "usage_roles": [
+        "contrast"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 36,
+        "b": 24
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/xereus-purple",
+      "provider": "citadel",
+      "name": "Xereus Purple",
+      "normalized_name": "xereus purple",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 71,
+        "g": 31,
+        "b": 95
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/xv-88",
+      "provider": "citadel",
+      "name": "XV-88",
+      "normalized_name": "xv 88",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 106,
+        "g": 74,
+        "b": 30
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/yriel-yellow",
+      "provider": "citadel",
+      "name": "Yriel Yellow",
+      "normalized_name": "yriel yellow",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 240,
+        "g": 168,
+        "b": 24
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/zamesi-desert",
+      "provider": "citadel",
+      "name": "Zamesi Desert",
+      "normalized_name": "zamesi desert",
+      "aliases": [],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 221,
+        "g": 160,
+        "b": 38
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/zandri-dust",
+      "provider": "citadel",
+      "name": "Zandri Dust",
+      "normalized_name": "zandri dust",
+      "aliases": [],
+      "usage_roles": [
+        "base"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 168,
+        "g": 152,
+        "b": 104
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carmine-blades-1",
+      "provider": "citadel",
+      "name": "Carmine Blades 1",
+      "normalized_name": "carmine blades 1",
+      "aliases": [
+        "Tone Pro Carmine Blades 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 60,
+        "g": 38,
+        "b": 42
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carmine-blades-2",
+      "provider": "citadel",
+      "name": "Carmine Blades 2",
+      "normalized_name": "carmine blades 2",
+      "aliases": [
+        "Tone Pro Carmine Blades 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 91,
+        "g": 53,
+        "b": 57
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carmine-blades-3",
+      "provider": "citadel",
+      "name": "Carmine Blades 3",
+      "normalized_name": "carmine blades 3",
+      "aliases": [
+        "Tone Pro Carmine Blades 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 117,
+        "g": 0,
+        "b": 25
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carmine-blades-4",
+      "provider": "citadel",
+      "name": "Carmine Blades 4",
+      "normalized_name": "carmine blades 4",
+      "aliases": [
+        "Tone Pro Carmine Blades 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 145,
+        "g": 0,
+        "b": 34
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carmine-blades-5",
+      "provider": "citadel",
+      "name": "Carmine Blades 5",
+      "normalized_name": "carmine blades 5",
+      "aliases": [
+        "Tone Pro Carmine Blades 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 198,
+        "g": 77,
+        "b": 80
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/bloodtoof-red-1",
+      "provider": "citadel",
+      "name": "Bloodtoof Red 1",
+      "normalized_name": "bloodtoof red 1",
+      "aliases": [
+        "Tone Pro Bloodtoof Red 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 88,
+        "g": 30,
+        "b": 22
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/bloodtoof-red-2",
+      "provider": "citadel",
+      "name": "Bloodtoof Red 2",
+      "normalized_name": "bloodtoof red 2",
+      "aliases": [
+        "Tone Pro Bloodtoof Red 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 148,
+        "g": 0,
+        "b": 30
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/bloodtoof-red-3",
+      "provider": "citadel",
+      "name": "Bloodtoof Red 3",
+      "normalized_name": "bloodtoof red 3",
+      "aliases": [
+        "Tone Pro Bloodtoof Red 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 173,
+        "g": 7,
+        "b": 43
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/bloodtoof-red-4",
+      "provider": "citadel",
+      "name": "Bloodtoof Red 4",
+      "normalized_name": "bloodtoof red 4",
+      "aliases": [
+        "Tone Pro Bloodtoof Red 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 214,
+        "g": 0,
+        "b": 32
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/bloodtoof-red-5",
+      "provider": "citadel",
+      "name": "Bloodtoof Red 5",
+      "normalized_name": "bloodtoof red 5",
+      "aliases": [
+        "Tone Pro Bloodtoof Red 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 239,
+        "g": 53,
+        "b": 60
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/chotec-orange-1",
+      "provider": "citadel",
+      "name": "Chotec Orange 1",
+      "normalized_name": "chotec orange 1",
+      "aliases": [
+        "Tone Pro Chotec Orange 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 147,
+        "g": 21,
+        "b": 11
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/chotec-orange-2",
+      "provider": "citadel",
+      "name": "Chotec Orange 2",
+      "normalized_name": "chotec orange 2",
+      "aliases": [
+        "Tone Pro Chotec Orange 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 184,
+        "g": 47,
+        "b": 45
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/chotec-orange-3",
+      "provider": "citadel",
+      "name": "Chotec Orange 3",
+      "normalized_name": "chotec orange 3",
+      "aliases": [
+        "Tone Pro Chotec Orange 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 224,
+        "g": 74,
+        "b": 51
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/chotec-orange-4",
+      "provider": "citadel",
+      "name": "Chotec Orange 4",
+      "normalized_name": "chotec orange 4",
+      "aliases": [
+        "Tone Pro Chotec Orange 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 245,
+        "g": 98,
+        "b": 48
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/chotec-orange-5",
+      "provider": "citadel",
+      "name": "Chotec Orange 5",
+      "normalized_name": "chotec orange 5",
+      "aliases": [
+        "Tone Pro Chotec Orange 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 247,
+        "g": 128,
+        "b": 48
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ta-unar-ochre-1",
+      "provider": "citadel",
+      "name": "Ta’unar Ochre 1",
+      "normalized_name": "ta unar ochre 1",
+      "aliases": [
+        "Tone Pro Ta’unar Ochre 1",
+        "Taunar Ochre 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 187,
+        "g": 85,
+        "b": 40
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ta-unar-ochre-2",
+      "provider": "citadel",
+      "name": "Ta’unar Ochre 2",
+      "normalized_name": "ta unar ochre 2",
+      "aliases": [
+        "Tone Pro Ta’unar Ochre 2",
+        "Taunar Ochre 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 210,
+        "g": 113,
+        "b": 68
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ta-unar-ochre-3",
+      "provider": "citadel",
+      "name": "Ta’unar Ochre 3",
+      "normalized_name": "ta unar ochre 3",
+      "aliases": [
+        "Tone Pro Ta’unar Ochre 3",
+        "Taunar Ochre 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 231,
+        "g": 131,
+        "b": 68
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ta-unar-ochre-4",
+      "provider": "citadel",
+      "name": "Ta’unar Ochre 4",
+      "normalized_name": "ta unar ochre 4",
+      "aliases": [
+        "Tone Pro Ta’unar Ochre 4",
+        "Taunar Ochre 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 234,
+        "g": 155,
+        "b": 107
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ta-unar-ochre-5",
+      "provider": "citadel",
+      "name": "Ta’unar Ochre 5",
+      "normalized_name": "ta unar ochre 5",
+      "aliases": [
+        "Tone Pro Ta’unar Ochre 5",
+        "Taunar Ochre 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 233,
+        "g": 176,
+        "b": 110
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/khemri-sands-1",
+      "provider": "citadel",
+      "name": "Khemri Sands 1",
+      "normalized_name": "khemri sands 1",
+      "aliases": [
+        "Tone Pro Khemri Sands 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 108,
+        "g": 75,
+        "b": 18
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/khemri-sands-2",
+      "provider": "citadel",
+      "name": "Khemri Sands 2",
+      "normalized_name": "khemri sands 2",
+      "aliases": [
+        "Tone Pro Khemri Sands 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 141,
+        "g": 94,
+        "b": 6
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/khemri-sands-3",
+      "provider": "citadel",
+      "name": "Khemri Sands 3",
+      "normalized_name": "khemri sands 3",
+      "aliases": [
+        "Tone Pro Khemri Sands 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 177,
+        "g": 121,
+        "b": 30
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/khemri-sands-4",
+      "provider": "citadel",
+      "name": "Khemri Sands 4",
+      "normalized_name": "khemri sands 4",
+      "aliases": [
+        "Tone Pro Khemri Sands 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 207,
+        "g": 132,
+        "b": 0
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/khemri-sands-5",
+      "provider": "citadel",
+      "name": "Khemri Sands 5",
+      "normalized_name": "khemri sands 5",
+      "aliases": [
+        "Tone Pro Khemri Sands 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 220,
+        "g": 154,
+        "b": 0
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hawkshroud-yellow-1",
+      "provider": "citadel",
+      "name": "Hawkshroud Yellow 1",
+      "normalized_name": "hawkshroud yellow 1",
+      "aliases": [
+        "Tone Pro Hawkshroud Yellow 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 246,
+        "g": 145,
+        "b": 19
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hawkshroud-yellow-2",
+      "provider": "citadel",
+      "name": "Hawkshroud Yellow 2",
+      "normalized_name": "hawkshroud yellow 2",
+      "aliases": [
+        "Tone Pro Hawkshroud Yellow 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 251,
+        "g": 162,
+        "b": 0
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hawkshroud-yellow-3",
+      "provider": "citadel",
+      "name": "Hawkshroud Yellow 3",
+      "normalized_name": "hawkshroud yellow 3",
+      "aliases": [
+        "Tone Pro Hawkshroud Yellow 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 254,
+        "g": 187,
+        "b": 0
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hawkshroud-yellow-4",
+      "provider": "citadel",
+      "name": "Hawkshroud Yellow 4",
+      "normalized_name": "hawkshroud yellow 4",
+      "aliases": [
+        "Tone Pro Hawkshroud Yellow 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 255,
+        "g": 211,
+        "b": 0
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hawkshroud-yellow-5",
+      "provider": "citadel",
+      "name": "Hawkshroud Yellow 5",
+      "normalized_name": "hawkshroud yellow 5",
+      "aliases": [
+        "Tone Pro Hawkshroud Yellow 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 253,
+        "g": 224,
+        "b": 126
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/megaboss-yellow-1",
+      "provider": "citadel",
+      "name": "Megaboss Yellow 1",
+      "normalized_name": "megaboss yellow 1",
+      "aliases": [
+        "Tone Pro Megaboss Yellow 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 249,
+        "g": 173,
+        "b": 0
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/megaboss-yellow-2",
+      "provider": "citadel",
+      "name": "Megaboss Yellow 2",
+      "normalized_name": "megaboss yellow 2",
+      "aliases": [
+        "Tone Pro Megaboss Yellow 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 248,
+        "g": 206,
+        "b": 0
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/megaboss-yellow-3",
+      "provider": "citadel",
+      "name": "Megaboss Yellow 3",
+      "normalized_name": "megaboss yellow 3",
+      "aliases": [
+        "Tone Pro Megaboss Yellow 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 255,
+        "g": 228,
+        "b": 64
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/megaboss-yellow-4",
+      "provider": "citadel",
+      "name": "Megaboss Yellow 4",
+      "normalized_name": "megaboss yellow 4",
+      "aliases": [
+        "Tone Pro Megaboss Yellow 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 248,
+        "g": 232,
+        "b": 95
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/megaboss-yellow-5",
+      "provider": "citadel",
+      "name": "Megaboss Yellow 5",
+      "normalized_name": "megaboss yellow 5",
+      "aliases": [
+        "Tone Pro Megaboss Yellow 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 255,
+        "g": 241,
+        "b": 117
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/plague-toad-venom-1",
+      "provider": "citadel",
+      "name": "Plague Toad Venom 1",
+      "normalized_name": "plague toad venom 1",
+      "aliases": [
+        "Tone Pro Plague Toad Venom 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 73,
+        "g": 137,
+        "b": 45
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/plague-toad-venom-2",
+      "provider": "citadel",
+      "name": "Plague Toad Venom 2",
+      "normalized_name": "plague toad venom 2",
+      "aliases": [
+        "Tone Pro Plague Toad Venom 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 84,
+        "g": 155,
+        "b": 50
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/plague-toad-venom-3",
+      "provider": "citadel",
+      "name": "Plague Toad Venom 3",
+      "normalized_name": "plague toad venom 3",
+      "aliases": [
+        "Tone Pro Plague Toad Venom 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 128,
+        "g": 194,
+        "b": 52
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/plague-toad-venom-4",
+      "provider": "citadel",
+      "name": "Plague Toad Venom 4",
+      "normalized_name": "plague toad venom 4",
+      "aliases": [
+        "Tone Pro Plague Toad Venom 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 156,
+        "g": 200,
+        "b": 41
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/plague-toad-venom-5",
+      "provider": "citadel",
+      "name": "Plague Toad Venom 5",
+      "normalized_name": "plague toad venom 5",
+      "aliases": [
+        "Tone Pro Plague Toad Venom 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 200,
+        "g": 214,
+        "b": 0
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kruleboyz-green-1",
+      "provider": "citadel",
+      "name": "Kruleboyz Green 1",
+      "normalized_name": "kruleboyz green 1",
+      "aliases": [
+        "Tone Pro Kruleboyz Green 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 125,
+        "b": 54
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kruleboyz-green-2",
+      "provider": "citadel",
+      "name": "Kruleboyz Green 2",
+      "normalized_name": "kruleboyz green 2",
+      "aliases": [
+        "Tone Pro Kruleboyz Green 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 98,
+        "g": 127,
+        "b": 60
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kruleboyz-green-3",
+      "provider": "citadel",
+      "name": "Kruleboyz Green 3",
+      "normalized_name": "kruleboyz green 3",
+      "aliases": [
+        "Tone Pro Kruleboyz Green 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 122,
+        "g": 130,
+        "b": 63
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kruleboyz-green-4",
+      "provider": "citadel",
+      "name": "Kruleboyz Green 4",
+      "normalized_name": "kruleboyz green 4",
+      "aliases": [
+        "Tone Pro Kruleboyz Green 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 147,
+        "g": 152,
+        "b": 89
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kruleboyz-green-5",
+      "provider": "citadel",
+      "name": "Kruleboyz Green 5",
+      "normalized_name": "kruleboyz green 5",
+      "aliases": [
+        "Tone Pro Kruleboyz Green 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 174,
+        "g": 177,
+        "b": 108
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/lustria-green-1",
+      "provider": "citadel",
+      "name": "Lustria Green 1",
+      "normalized_name": "lustria green 1",
+      "aliases": [
+        "Tone Pro Lustria Green 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 72,
+        "b": 22
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/lustria-green-2",
+      "provider": "citadel",
+      "name": "Lustria Green 2",
+      "normalized_name": "lustria green 2",
+      "aliases": [
+        "Tone Pro Lustria Green 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 105,
+        "b": 41
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/lustria-green-3",
+      "provider": "citadel",
+      "name": "Lustria Green 3",
+      "normalized_name": "lustria green 3",
+      "aliases": [
+        "Tone Pro Lustria Green 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 121,
+        "b": 49
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/lustria-green-4",
+      "provider": "citadel",
+      "name": "Lustria Green 4",
+      "normalized_name": "lustria green 4",
+      "aliases": [
+        "Tone Pro Lustria Green 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 52,
+        "g": 173,
+        "b": 64
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/lustria-green-5",
+      "provider": "citadel",
+      "name": "Lustria Green 5",
+      "normalized_name": "lustria green 5",
+      "aliases": [
+        "Tone Pro Lustria Green 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 78,
+        "g": 179,
+        "b": 63
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kasrkin-green-1",
+      "provider": "citadel",
+      "name": "Kasrkin Green 1",
+      "normalized_name": "kasrkin green 1",
+      "aliases": [
+        "Tone Pro Kasrkin Green 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 27,
+        "b": 27
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kasrkin-green-2",
+      "provider": "citadel",
+      "name": "Kasrkin Green 2",
+      "normalized_name": "kasrkin green 2",
+      "aliases": [
+        "Tone Pro Kasrkin Green 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 31,
+        "g": 69,
+        "b": 48
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kasrkin-green-3",
+      "provider": "citadel",
+      "name": "Kasrkin Green 3",
+      "normalized_name": "kasrkin green 3",
+      "aliases": [
+        "Tone Pro Kasrkin Green 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 64,
+        "g": 113,
+        "b": 60
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kasrkin-green-4",
+      "provider": "citadel",
+      "name": "Kasrkin Green 4",
+      "normalized_name": "kasrkin green 4",
+      "aliases": [
+        "Tone Pro Kasrkin Green 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 103,
+        "g": 142,
+        "b": 85
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/kasrkin-green-5",
+      "provider": "citadel",
+      "name": "Kasrkin Green 5",
+      "normalized_name": "kasrkin green 5",
+      "aliases": [
+        "Tone Pro Kasrkin Green 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 134,
+        "g": 169,
+        "b": 120
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hierotek-green-1",
+      "provider": "citadel",
+      "name": "Hierotek Green 1",
+      "normalized_name": "hierotek green 1",
+      "aliases": [
+        "Tone Pro Hierotek Green 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 50,
+        "b": 28
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hierotek-green-2",
+      "provider": "citadel",
+      "name": "Hierotek Green 2",
+      "normalized_name": "hierotek green 2",
+      "aliases": [
+        "Tone Pro Hierotek Green 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 84,
+        "b": 45
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hierotek-green-3",
+      "provider": "citadel",
+      "name": "Hierotek Green 3",
+      "normalized_name": "hierotek green 3",
+      "aliases": [
+        "Tone Pro Hierotek Green 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 106,
+        "b": 46
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hierotek-green-4",
+      "provider": "citadel",
+      "name": "Hierotek Green 4",
+      "normalized_name": "hierotek green 4",
+      "aliases": [
+        "Tone Pro Hierotek Green 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 137,
+        "b": 78
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hierotek-green-5",
+      "provider": "citadel",
+      "name": "Hierotek Green 5",
+      "normalized_name": "hierotek green 5",
+      "aliases": [
+        "Tone Pro Hierotek Green 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 182,
+        "b": 129
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/green-morkshroom-1",
+      "provider": "citadel",
+      "name": "Green Morkshroom 1",
+      "normalized_name": "green morkshroom 1",
+      "aliases": [
+        "Tone Pro Green Morkshroom 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 20,
+        "g": 50,
+        "b": 48
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/green-morkshroom-2",
+      "provider": "citadel",
+      "name": "Green Morkshroom 2",
+      "normalized_name": "green morkshroom 2",
+      "aliases": [
+        "Tone Pro Green Morkshroom 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 79,
+        "b": 72
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/green-morkshroom-3",
+      "provider": "citadel",
+      "name": "Green Morkshroom 3",
+      "normalized_name": "green morkshroom 3",
+      "aliases": [
+        "Tone Pro Green Morkshroom 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 100,
+        "b": 88
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/green-morkshroom-4",
+      "provider": "citadel",
+      "name": "Green Morkshroom 4",
+      "normalized_name": "green morkshroom 4",
+      "aliases": [
+        "Tone Pro Green Morkshroom 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 123,
+        "b": 109
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/green-morkshroom-5",
+      "provider": "citadel",
+      "name": "Green Morkshroom 5",
+      "normalized_name": "green morkshroom 5",
+      "aliases": [
+        "Tone Pro Green Morkshroom 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "green"
+      ],
+      "rgb": {
+        "r": 55,
+        "g": 172,
+        "b": 131
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/seraphon-blue-1",
+      "provider": "citadel",
+      "name": "Seraphon Blue 1",
+      "normalized_name": "seraphon blue 1",
+      "aliases": [
+        "Tone Pro Seraphon Blue 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 47,
+        "b": 52
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/seraphon-blue-2",
+      "provider": "citadel",
+      "name": "Seraphon Blue 2",
+      "normalized_name": "seraphon blue 2",
+      "aliases": [
+        "Tone Pro Seraphon Blue 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 70,
+        "b": 80
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/seraphon-blue-3",
+      "provider": "citadel",
+      "name": "Seraphon Blue 3",
+      "normalized_name": "seraphon blue 3",
+      "aliases": [
+        "Tone Pro Seraphon Blue 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 104,
+        "b": 116
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/seraphon-blue-4",
+      "provider": "citadel",
+      "name": "Seraphon Blue 4",
+      "normalized_name": "seraphon blue 4",
+      "aliases": [
+        "Tone Pro Seraphon Blue 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 141,
+        "b": 146
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/seraphon-blue-5",
+      "provider": "citadel",
+      "name": "Seraphon Blue 5",
+      "normalized_name": "seraphon blue 5",
+      "aliases": [
+        "Tone Pro Seraphon Blue 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 183,
+        "b": 185
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/craventhrone-cloak-1",
+      "provider": "citadel",
+      "name": "Craventhrone Cloak 1",
+      "normalized_name": "craventhrone cloak 1",
+      "aliases": [
+        "Tone Pro Craventhrone Cloak 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 8,
+        "g": 35,
+        "b": 46
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/craventhrone-cloak-2",
+      "provider": "citadel",
+      "name": "Craventhrone Cloak 2",
+      "normalized_name": "craventhrone cloak 2",
+      "aliases": [
+        "Tone Pro Craventhrone Cloak 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 18,
+        "g": 55,
+        "b": 62
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/craventhrone-cloak-3",
+      "provider": "citadel",
+      "name": "Craventhrone Cloak 3",
+      "normalized_name": "craventhrone cloak 3",
+      "aliases": [
+        "Tone Pro Craventhrone Cloak 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 22,
+        "g": 72,
+        "b": 88
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/craventhrone-cloak-4",
+      "provider": "citadel",
+      "name": "Craventhrone Cloak 4",
+      "normalized_name": "craventhrone cloak 4",
+      "aliases": [
+        "Tone Pro Craventhrone Cloak 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 65,
+        "g": 113,
+        "b": 125
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/craventhrone-cloak-5",
+      "provider": "citadel",
+      "name": "Craventhrone Cloak 5",
+      "normalized_name": "craventhrone cloak 5",
+      "aliases": [
+        "Tone Pro Craventhrone Cloak 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 89,
+        "g": 138,
+        "b": 142
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stormwolf-blue-1",
+      "provider": "citadel",
+      "name": "Stormwolf Blue 1",
+      "normalized_name": "stormwolf blue 1",
+      "aliases": [
+        "Tone Pro Stormwolf Blue 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 35,
+        "g": 63,
+        "b": 85
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stormwolf-blue-2",
+      "provider": "citadel",
+      "name": "Stormwolf Blue 2",
+      "normalized_name": "stormwolf blue 2",
+      "aliases": [
+        "Tone Pro Stormwolf Blue 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 64,
+        "g": 85,
+        "b": 104
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stormwolf-blue-3",
+      "provider": "citadel",
+      "name": "Stormwolf Blue 3",
+      "normalized_name": "stormwolf blue 3",
+      "aliases": [
+        "Tone Pro Stormwolf Blue 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 84,
+        "g": 105,
+        "b": 125
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stormwolf-blue-4",
+      "provider": "citadel",
+      "name": "Stormwolf Blue 4",
+      "normalized_name": "stormwolf blue 4",
+      "aliases": [
+        "Tone Pro Stormwolf Blue 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 110,
+        "g": 149,
+        "b": 164
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/stormwolf-blue-5",
+      "provider": "citadel",
+      "name": "Stormwolf Blue 5",
+      "normalized_name": "stormwolf blue 5",
+      "aliases": [
+        "Tone Pro Stormwolf Blue 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 135,
+        "g": 175,
+        "b": 185
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/scinari-blue-1",
+      "provider": "citadel",
+      "name": "Scinari Blue 1",
+      "normalized_name": "scinari blue 1",
+      "aliases": [
+        "Tone Pro Scinari Blue 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 71,
+        "b": 137
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/scinari-blue-2",
+      "provider": "citadel",
+      "name": "Scinari Blue 2",
+      "normalized_name": "scinari blue 2",
+      "aliases": [
+        "Tone Pro Scinari Blue 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 88,
+        "b": 149
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/scinari-blue-3",
+      "provider": "citadel",
+      "name": "Scinari Blue 3",
+      "normalized_name": "scinari blue 3",
+      "aliases": [
+        "Tone Pro Scinari Blue 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 108,
+        "b": 154
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/scinari-blue-4",
+      "provider": "citadel",
+      "name": "Scinari Blue 4",
+      "normalized_name": "scinari blue 4",
+      "aliases": [
+        "Tone Pro Scinari Blue 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 136,
+        "b": 187
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/scinari-blue-5",
+      "provider": "citadel",
+      "name": "Scinari Blue 5",
+      "normalized_name": "scinari blue 5",
+      "aliases": [
+        "Tone Pro Scinari Blue 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 154,
+        "b": 185
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blue-gorkshroom-1",
+      "provider": "citadel",
+      "name": "Blue Gorkshroom 1",
+      "normalized_name": "blue gorkshroom 1",
+      "aliases": [
+        "Tone Pro Blue Gorkshroom 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 35,
+        "b": 86
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blue-gorkshroom-2",
+      "provider": "citadel",
+      "name": "Blue Gorkshroom 2",
+      "normalized_name": "blue gorkshroom 2",
+      "aliases": [
+        "Tone Pro Blue Gorkshroom 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 68,
+        "b": 135
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blue-gorkshroom-3",
+      "provider": "citadel",
+      "name": "Blue Gorkshroom 3",
+      "normalized_name": "blue gorkshroom 3",
+      "aliases": [
+        "Tone Pro Blue Gorkshroom 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 87,
+        "b": 163
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blue-gorkshroom-4",
+      "provider": "citadel",
+      "name": "Blue Gorkshroom 4",
+      "normalized_name": "blue gorkshroom 4",
+      "aliases": [
+        "Tone Pro Blue Gorkshroom 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 108,
+        "b": 173
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blue-gorkshroom-5",
+      "provider": "citadel",
+      "name": "Blue Gorkshroom 5",
+      "normalized_name": "blue gorkshroom 5",
+      "aliases": [
+        "Tone Pro Blue Gorkshroom 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 123,
+        "b": 178
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ultramar-blue-1",
+      "provider": "citadel",
+      "name": "Ultramar Blue 1",
+      "normalized_name": "ultramar blue 1",
+      "aliases": [
+        "Tone Pro Ultramar Blue 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 26,
+        "b": 66
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ultramar-blue-2",
+      "provider": "citadel",
+      "name": "Ultramar Blue 2",
+      "normalized_name": "ultramar blue 2",
+      "aliases": [
+        "Tone Pro Ultramar Blue 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 15,
+        "g": 48,
+        "b": 98
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ultramar-blue-3",
+      "provider": "citadel",
+      "name": "Ultramar Blue 3",
+      "normalized_name": "ultramar blue 3",
+      "aliases": [
+        "Tone Pro Ultramar Blue 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 13,
+        "g": 79,
+        "b": 136
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ultramar-blue-4",
+      "provider": "citadel",
+      "name": "Ultramar Blue 4",
+      "normalized_name": "ultramar blue 4",
+      "aliases": [
+        "Tone Pro Ultramar Blue 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 67,
+        "g": 108,
+        "b": 161
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/ultramar-blue-5",
+      "provider": "citadel",
+      "name": "Ultramar Blue 5",
+      "normalized_name": "ultramar blue 5",
+      "aliases": [
+        "Tone Pro Ultramar Blue 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 109,
+        "g": 158,
+        "b": 207
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/shalaxi-violet-1",
+      "provider": "citadel",
+      "name": "Shalaxi Violet 1",
+      "normalized_name": "shalaxi violet 1",
+      "aliases": [
+        "Tone Pro Shalaxi Violet 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 19,
+        "g": 0,
+        "b": 64
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/shalaxi-violet-2",
+      "provider": "citadel",
+      "name": "Shalaxi Violet 2",
+      "normalized_name": "shalaxi violet 2",
+      "aliases": [
+        "Tone Pro Shalaxi Violet 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 38,
+        "g": 46,
+        "b": 109
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/shalaxi-violet-3",
+      "provider": "citadel",
+      "name": "Shalaxi Violet 3",
+      "normalized_name": "shalaxi violet 3",
+      "aliases": [
+        "Tone Pro Shalaxi Violet 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 50,
+        "g": 78,
+        "b": 153
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/shalaxi-violet-4",
+      "provider": "citadel",
+      "name": "Shalaxi Violet 4",
+      "normalized_name": "shalaxi violet 4",
+      "aliases": [
+        "Tone Pro Shalaxi Violet 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 100,
+        "g": 114,
+        "b": 185
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/shalaxi-violet-5",
+      "provider": "citadel",
+      "name": "Shalaxi Violet 5",
+      "normalized_name": "shalaxi violet 5",
+      "aliases": [
+        "Tone Pro Shalaxi Violet 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 126,
+        "g": 139,
+        "b": 200
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/enrapturess-dusk-1",
+      "provider": "citadel",
+      "name": "Enrapturess Dusk 1",
+      "normalized_name": "enrapturess dusk 1",
+      "aliases": [
+        "Tone Pro Enrapturess Dusk 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 30,
+        "g": 20,
+        "b": 53
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/enrapturess-dusk-2",
+      "provider": "citadel",
+      "name": "Enrapturess Dusk 2",
+      "normalized_name": "enrapturess dusk 2",
+      "aliases": [
+        "Tone Pro Enrapturess Dusk 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 65,
+        "g": 53,
+        "b": 73
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/enrapturess-dusk-3",
+      "provider": "citadel",
+      "name": "Enrapturess Dusk 3",
+      "normalized_name": "enrapturess dusk 3",
+      "aliases": [
+        "Tone Pro Enrapturess Dusk 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 83,
+        "g": 77,
+        "b": 94
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/enrapturess-dusk-4",
+      "provider": "citadel",
+      "name": "Enrapturess Dusk 4",
+      "normalized_name": "enrapturess dusk 4",
+      "aliases": [
+        "Tone Pro Enrapturess Dusk 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 110,
+        "g": 103,
+        "b": 115
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/enrapturess-dusk-5",
+      "provider": "citadel",
+      "name": "Enrapturess Dusk 5",
+      "normalized_name": "enrapturess dusk 5",
+      "aliases": [
+        "Tone Pro Enrapturess Dusk 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 129,
+        "g": 122,
+        "b": 134
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hive-fleet-purple-1",
+      "provider": "citadel",
+      "name": "Hive Fleet Purple 1",
+      "normalized_name": "hive fleet purple 1",
+      "aliases": [
+        "Tone Pro Hive Fleet Purple 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 30,
+        "g": 26,
+        "b": 64
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hive-fleet-purple-2",
+      "provider": "citadel",
+      "name": "Hive Fleet Purple 2",
+      "normalized_name": "hive fleet purple 2",
+      "aliases": [
+        "Tone Pro Hive Fleet Purple 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 60,
+        "g": 30,
+        "b": 84
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hive-fleet-purple-3",
+      "provider": "citadel",
+      "name": "Hive Fleet Purple 3",
+      "normalized_name": "hive fleet purple 3",
+      "aliases": [
+        "Tone Pro Hive Fleet Purple 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 101,
+        "g": 81,
+        "b": 146
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hive-fleet-purple-4",
+      "provider": "citadel",
+      "name": "Hive Fleet Purple 4",
+      "normalized_name": "hive fleet purple 4",
+      "aliases": [
+        "Tone Pro Hive Fleet Purple 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 135,
+        "g": 105,
+        "b": 177
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/hive-fleet-purple-5",
+      "provider": "citadel",
+      "name": "Hive Fleet Purple 5",
+      "normalized_name": "hive fleet purple 5",
+      "aliases": [
+        "Tone Pro Hive Fleet Purple 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "blue"
+      ],
+      "rgb": {
+        "r": 143,
+        "g": 130,
+        "b": 174
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/magnus-the-red-1",
+      "provider": "citadel",
+      "name": "Magnus The Red 1",
+      "normalized_name": "magnus the red 1",
+      "aliases": [
+        "Tone Pro Magnus The Red 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 58,
+        "g": 32,
+        "b": 45
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/magnus-the-red-2",
+      "provider": "citadel",
+      "name": "Magnus The Red 2",
+      "normalized_name": "magnus the red 2",
+      "aliases": [
+        "Tone Pro Magnus The Red 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "purple"
+      ],
+      "rgb": {
+        "r": 74,
+        "g": 18,
+        "b": 62
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/magnus-the-red-3",
+      "provider": "citadel",
+      "name": "Magnus The Red 3",
+      "normalized_name": "magnus the red 3",
+      "aliases": [
+        "Tone Pro Magnus The Red 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 118,
+        "g": 0,
+        "b": 63
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/magnus-the-red-4",
+      "provider": "citadel",
+      "name": "Magnus The Red 4",
+      "normalized_name": "magnus the red 4",
+      "aliases": [
+        "Tone Pro Magnus The Red 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 154,
+        "g": 27,
+        "b": 89
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/magnus-the-red-5",
+      "provider": "citadel",
+      "name": "Magnus The Red 5",
+      "normalized_name": "magnus the red 5",
+      "aliases": [
+        "Tone Pro Magnus The Red 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 170,
+        "g": 66,
+        "b": 119
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/eye-of-terror-1",
+      "provider": "citadel",
+      "name": "Eye Of Terror 1",
+      "normalized_name": "eye of terror 1",
+      "aliases": [
+        "Tone Pro Eye Of Terror 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 146,
+        "g": 0,
+        "b": 48
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/eye-of-terror-2",
+      "provider": "citadel",
+      "name": "Eye Of Terror 2",
+      "normalized_name": "eye of terror 2",
+      "aliases": [
+        "Tone Pro Eye Of Terror 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 189,
+        "g": 0,
+        "b": 71
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/eye-of-terror-3",
+      "provider": "citadel",
+      "name": "Eye Of Terror 3",
+      "normalized_name": "eye of terror 3",
+      "aliases": [
+        "Tone Pro Eye Of Terror 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 194,
+        "g": 0,
+        "b": 96
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/eye-of-terror-4",
+      "provider": "citadel",
+      "name": "Eye Of Terror 4",
+      "normalized_name": "eye of terror 4",
+      "aliases": [
+        "Tone Pro Eye Of Terror 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 212,
+        "g": 65,
+        "b": 123
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/eye-of-terror-5",
+      "provider": "citadel",
+      "name": "Eye Of Terror 5",
+      "normalized_name": "eye of terror 5",
+      "aliases": [
+        "Tone Pro Eye Of Terror 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "pink"
+      ],
+      "rgb": {
+        "r": 219,
+        "g": 100,
+        "b": 153
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carthalos-skin-1",
+      "provider": "citadel",
+      "name": "Carthalos Skin 1",
+      "normalized_name": "carthalos skin 1",
+      "aliases": [
+        "Tone Pro Carthalos Skin 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 36,
+        "g": 24,
+        "b": 21
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carthalos-skin-2",
+      "provider": "citadel",
+      "name": "Carthalos Skin 2",
+      "normalized_name": "carthalos skin 2",
+      "aliases": [
+        "Tone Pro Carthalos Skin 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 45,
+        "g": 20,
+        "b": 12
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carthalos-skin-3",
+      "provider": "citadel",
+      "name": "Carthalos Skin 3",
+      "normalized_name": "carthalos skin 3",
+      "aliases": [
+        "Tone Pro Carthalos Skin 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 78,
+        "g": 34,
+        "b": 18
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carthalos-skin-4",
+      "provider": "citadel",
+      "name": "Carthalos Skin 4",
+      "normalized_name": "carthalos skin 4",
+      "aliases": [
+        "Tone Pro Carthalos Skin 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 95,
+        "g": 58,
+        "b": 55
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/carthalos-skin-5",
+      "provider": "citadel",
+      "name": "Carthalos Skin 5",
+      "normalized_name": "carthalos skin 5",
+      "aliases": [
+        "Tone Pro Carthalos Skin 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 121,
+        "g": 83,
+        "b": 70
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/celestine-skin-1",
+      "provider": "citadel",
+      "name": "Celestine Skin 1",
+      "normalized_name": "celestine skin 1",
+      "aliases": [
+        "Tone Pro Celestine Skin 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 205,
+        "g": 129,
+        "b": 105
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/celestine-skin-2",
+      "provider": "citadel",
+      "name": "Celestine Skin 2",
+      "normalized_name": "celestine skin 2",
+      "aliases": [
+        "Tone Pro Celestine Skin 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 213,
+        "g": 139,
+        "b": 112
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/celestine-skin-3",
+      "provider": "citadel",
+      "name": "Celestine Skin 3",
+      "normalized_name": "celestine skin 3",
+      "aliases": [
+        "Tone Pro Celestine Skin 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 217,
+        "g": 149,
+        "b": 120
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/celestine-skin-4",
+      "provider": "citadel",
+      "name": "Celestine Skin 4",
+      "normalized_name": "celestine skin 4",
+      "aliases": [
+        "Tone Pro Celestine Skin 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 234,
+        "g": 168,
+        "b": 137
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/celestine-skin-5",
+      "provider": "citadel",
+      "name": "Celestine Skin 5",
+      "normalized_name": "celestine skin 5",
+      "aliases": [
+        "Tone Pro Celestine Skin 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 221,
+        "g": 179,
+        "b": 152
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gnarlwood-1",
+      "provider": "citadel",
+      "name": "Gnarlwood 1",
+      "normalized_name": "gnarlwood 1",
+      "aliases": [
+        "Tone Pro Gnarlwood 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "red"
+      ],
+      "rgb": {
+        "r": 52,
+        "g": 41,
+        "b": 40
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gnarlwood-2",
+      "provider": "citadel",
+      "name": "Gnarlwood 2",
+      "normalized_name": "gnarlwood 2",
+      "aliases": [
+        "Tone Pro Gnarlwood 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 81,
+        "g": 66,
+        "b": 53
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gnarlwood-3",
+      "provider": "citadel",
+      "name": "Gnarlwood 3",
+      "normalized_name": "gnarlwood 3",
+      "aliases": [
+        "Tone Pro Gnarlwood 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "brown"
+      ],
+      "rgb": {
+        "r": 114,
+        "g": 92,
+        "b": 68
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gnarlwood-4",
+      "provider": "citadel",
+      "name": "Gnarlwood 4",
+      "normalized_name": "gnarlwood 4",
+      "aliases": [
+        "Tone Pro Gnarlwood 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 119,
+        "g": 104,
+        "b": 87
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/gnarlwood-5",
+      "provider": "citadel",
+      "name": "Gnarlwood 5",
+      "normalized_name": "gnarlwood 5",
+      "aliases": [
+        "Tone Pro Gnarlwood 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 136,
+        "g": 123,
+        "b": 103
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/necrolith-bone-1",
+      "provider": "citadel",
+      "name": "Necrolith Bone 1",
+      "normalized_name": "necrolith bone 1",
+      "aliases": [
+        "Tone Pro Necrolith Bone 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 135,
+        "g": 117,
+        "b": 97
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/necrolith-bone-2",
+      "provider": "citadel",
+      "name": "Necrolith Bone 2",
+      "normalized_name": "necrolith bone 2",
+      "aliases": [
+        "Tone Pro Necrolith Bone 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 176,
+        "g": 145,
+        "b": 106
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/necrolith-bone-3",
+      "provider": "citadel",
+      "name": "Necrolith Bone 3",
+      "normalized_name": "necrolith bone 3",
+      "aliases": [
+        "Tone Pro Necrolith Bone 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 185,
+        "g": 159,
+        "b": 125
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/necrolith-bone-4",
+      "provider": "citadel",
+      "name": "Necrolith Bone 4",
+      "normalized_name": "necrolith bone 4",
+      "aliases": [
+        "Tone Pro Necrolith Bone 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "orange"
+      ],
+      "rgb": {
+        "r": 193,
+        "g": 171,
+        "b": 134
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/necrolith-bone-5",
+      "provider": "citadel",
+      "name": "Necrolith Bone 5",
+      "normalized_name": "necrolith bone 5",
+      "aliases": [
+        "Tone Pro Necrolith Bone 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "yellow"
+      ],
+      "rgb": {
+        "r": 188,
+        "g": 183,
+        "b": 158
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dataslate-grey-1",
+      "provider": "citadel",
+      "name": "Dataslate Grey 1",
+      "normalized_name": "dataslate grey 1",
+      "aliases": [
+        "Tone Pro Dataslate Grey 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 43,
+        "g": 45,
+        "b": 40
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dataslate-grey-2",
+      "provider": "citadel",
+      "name": "Dataslate Grey 2",
+      "normalized_name": "dataslate grey 2",
+      "aliases": [
+        "Tone Pro Dataslate Grey 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 62,
+        "g": 61,
+        "b": 53
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dataslate-grey-3",
+      "provider": "citadel",
+      "name": "Dataslate Grey 3",
+      "normalized_name": "dataslate grey 3",
+      "aliases": [
+        "Tone Pro Dataslate Grey 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 85,
+        "g": 86,
+        "b": 80
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dataslate-grey-4",
+      "provider": "citadel",
+      "name": "Dataslate Grey 4",
+      "normalized_name": "dataslate grey 4",
+      "aliases": [
+        "Tone Pro Dataslate Grey 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 115,
+        "g": 112,
+        "b": 105
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/dataslate-grey-5",
+      "provider": "citadel",
+      "name": "Dataslate Grey 5",
+      "normalized_name": "dataslate grey 5",
+      "aliases": [
+        "Tone Pro Dataslate Grey 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 135,
+        "g": 137,
+        "b": 131
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blackstone-void-1",
+      "provider": "citadel",
+      "name": "Blackstone Void 1",
+      "normalized_name": "blackstone void 1",
+      "aliases": [
+        "Tone Pro Blackstone Void 1"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "black"
+      ],
+      "rgb": {
+        "r": 0,
+        "g": 2,
+        "b": 8
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blackstone-void-2",
+      "provider": "citadel",
+      "name": "Blackstone Void 2",
+      "normalized_name": "blackstone void 2",
+      "aliases": [
+        "Tone Pro Blackstone Void 2"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 78,
+        "g": 84,
+        "b": 88
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blackstone-void-3",
+      "provider": "citadel",
+      "name": "Blackstone Void 3",
+      "normalized_name": "blackstone void 3",
+      "aliases": [
+        "Tone Pro Blackstone Void 3"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 110,
+        "g": 112,
+        "b": 116
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blackstone-void-4",
+      "provider": "citadel",
+      "name": "Blackstone Void 4",
+      "normalized_name": "blackstone void 4",
+      "aliases": [
+        "Tone Pro Blackstone Void 4"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "grey"
+      ],
+      "rgb": {
+        "r": 155,
+        "g": 157,
+        "b": 159
+      },
+      "owned": false
+    },
+    {
+      "id": "citadel/blackstone-void-5",
+      "provider": "citadel",
+      "name": "Blackstone Void 5",
+      "normalized_name": "blackstone void 5",
+      "aliases": [
+        "Tone Pro Blackstone Void 5"
+      ],
+      "usage_roles": [
+        "layer"
+      ],
+      "color_families": [
+        "white"
+      ],
+      "rgb": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "owned": false
+    }
+  ]
+}

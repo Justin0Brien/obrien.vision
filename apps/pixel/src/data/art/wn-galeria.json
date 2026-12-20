@@ -1,0 +1,328 @@
+{
+  "id": "wn-galeria",
+  "brand": "Winsor & Newton",
+  "name": "Galeria",
+  "medium": "acrylic",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "60",
+      "name": "Buff Titanium",
+      "hex": "#E0BA90",
+      "pigments": [
+        "PW6",
+        "PY42",
+        "PR101",
+        "PBk11"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "74",
+      "name": "Burnt Sienna",
+      "hex": "#57332F",
+      "pigments": [
+        "PR101",
+        "PY42",
+        "PBk11"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "76",
+      "name": "Burnt Umber",
+      "hex": "#493937",
+      "pigments": [
+        "PBr7"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "95",
+      "name": "Cadmium Red Hue",
+      "hex": "#BE2525",
+      "pigments": [
+        "PR112"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "115",
+      "name": "Cadmium Yellow Deep Hue",
+      "hex": "#FFA100",
+      "pigments": [
+        "PY65"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "120",
+      "name": "Cadmium Yellow Medium Hue",
+      "hex": "#FFBA00",
+      "pigments": [
+        "PY73",
+        "PY83"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "178",
+      "name": "Cobalt Blue",
+      "hex": "#2550B4",
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "203",
+      "name": "Crimson",
+      "hex": "#A70121",
+      "pigments": [
+        "PR170"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "294",
+      "name": "Green Gold",
+      "hex": "#937F2E",
+      "pigments": [
+        "PY129"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "311",
+      "name": "Hooker's Green",
+      "hex": "#2F3A34",
+      "pigments": [
+        "PB15",
+        "PY83"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "331",
+      "name": "Ivory Black",
+      "hex": "#2B292C",
+      "pigments": [
+        "PBk9"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "337",
+      "name": "Lamp Black",
+      "hex": "#2A292D",
+      "pigments": [
+        "PBk6"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "346",
+      "name": "Lemon Yellow",
+      "hex": "#FFE300",
+      "pigments": [
+        "PY3"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "415",
+      "name": "Mixing White",
+      "hex": "#FFF7FE",
+      "pigments": [
+        "PW6"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "488",
+      "name": "Permanent Magenta",
+      "hex": "#6A243A",
+      "pigments": [
+        "PR122",
+        "PV19"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "522",
+      "name": "Phthalo Green",
+      "hex": "#0E3237",
+      "pigments": [
+        "PG7"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "533",
+      "name": "Process Magenta",
+      "hex": "#B6223C",
+      "pigments": [
+        "PV19"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "535",
+      "name": "Process Cyan",
+      "hex": "#1A3676",
+      "pigments": [
+        "PB15",
+        "PW6"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "537",
+      "name": "Process Yellow",
+      "hex": "#FFC800",
+      "pigments": [
+        "PY74"
+      ],
+      "opacity": "Semi-transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "541",
+      "name": "Prussian Blue Hue",
+      "hex": "#2A2536",
+      "pigments": [
+        "PB29",
+        "PB15",
+        "PBk11"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "552",
+      "name": "Raw Sienna",
+      "hex": "#744734",
+      "pigments": [
+        "PY42",
+        "PR101",
+        "PBk9"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "554",
+      "name": "Raw Umber",
+      "hex": "#41352E",
+      "pigments": [
+        "PBr7"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "564",
+      "name": "Red Ochre",
+      "hex": "#7E2B24",
+      "pigments": [
+        "PR101"
+      ],
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "599",
+      "name": "Sap Green",
+      "hex": "#33643A",
+      "pigments": [
+        "PY14",
+        "PG7",
+        "PBk7",
+        "PW6"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "644",
+      "name": "Titanium White",
+      "hex": "#FEF6FD",
+      "pigments": [
+        "PW6"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    },
+    {
+      "code": "653",
+      "name": "Transparent Yellow",
+      "hex": "#BF891F",
+      "pigments": [
+        "PY150",
+        "PY3"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "660",
+      "name": "Ultramarine",
+      "hex": "#362F53",
+      "pigments": [
+        "PB29"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "682",
+      "name": "Vermilion Hue",
+      "hex": "#D42220",
+      "pigments": [
+        "PR9"
+      ],
+      "opacity": "Semi-opaque",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "728",
+      "name": "Winsor Violet",
+      "hex": "#30282C",
+      "pigments": [
+        "PV23"
+      ],
+      "opacity": "Transparent",
+      "lightfastness": "Winsor & Newton permanence A"
+    },
+    {
+      "code": "744",
+      "name": "Yellow Ochre",
+      "hex": "#BC863D",
+      "pigments": [
+        "PY42",
+        "PW6",
+        "PBk11"
+      ],
+      "opacity": "Opaque",
+      "lightfastness": "Winsor & Newton permanence AA"
+    }
+  ]
+}

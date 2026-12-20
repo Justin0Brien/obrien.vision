@@ -1,0 +1,3876 @@
+{
+  "id": "mini-ak-interactive",
+  "brand": "AK Interactive",
+  "name": "Miniature acrylics",
+  "medium": "miniature",
+  "provenance": {
+    "url": "https://github.com/ArturSkowronski/minipainter",
+    "method": "Artur Skowronski / minipainter (MIT), community RGB catalogue; entries without manufacturer codes use catalogue identifiers",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "3b-au-zb-au",
+      "name": "3B Au/Zb Au",
+      "hex": "#1F2211",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "a-14-interior-steel-grey",
+      "name": "A-14 Interior Steel Grey",
+      "hex": "#647275",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "a-18f-light-grey-blue",
+      "name": "A-18f Light Grey-Blue",
+      "hex": "#83A398",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "a-19f-grass-green",
+      "name": "A-19f Grass Green",
+      "hex": "#52643A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "a-21m-light-yellowish-brown",
+      "name": "A-21m Light Yellowish Brown",
+      "hex": "#8F8762",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "adc-grey-fs-16473",
+      "name": "Adc Grey Fs 16473",
+      "hex": "#9FAAA6",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ae-9-aii-light-grey",
+      "name": "Ae-9/Aii Light Grey",
+      "hex": "#D3D4CE",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "afro-shadow",
+      "name": "Afro Shadow",
+      "hex": "#0A0D12",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "aggressor-blue-fs-35109",
+      "name": "Aggressor Blue Fs 35109",
+      "hex": "#3B6C71",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "aggressor-grey-fs-36251",
+      "name": "Aggressor Grey Fs 36251",
+      "hex": "#828385",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "aii-green",
+      "name": "Aii Green",
+      "hex": "#323D1B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "aii-light-blue",
+      "name": "Aii Light Blue",
+      "hex": "#7BA3AD",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "air-superiority-blue-fs-35450",
+      "name": "Air Superiority Blue Fs 35450",
+      "hex": "#8AB0C3",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "alga-green",
+      "name": "Alga Green",
+      "hex": "#446127",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "aluminium",
+      "name": "Aluminium",
+      "hex": "#ADAA97",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "amaranth-red",
+      "name": "Amaranth Red",
+      "hex": "#CF4E27",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "amethyst-blue",
+      "name": "Amethyst Blue",
+      "hex": "#35213D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "amt-11-blue-grey",
+      "name": "Amt-11 Blue-Grey",
+      "hex": "#465960",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "amt-12-dark-grey",
+      "name": "Amt-12 Dark Grey",
+      "hex": "#2A3537",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "amt-4-a-24m-green",
+      "name": "Amt-4 (A-24m) Green",
+      "hex": "#415122",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "amt-7-light-blue",
+      "name": "Amt-7 Light Blue",
+      "hex": "#6790A6",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ana-613-olive-drab",
+      "name": "Ana 613 Olive Drab",
+      "hex": "#5A5748",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "anodized-violet",
+      "name": "Anodized Violet",
+      "hex": "#998292",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "anthracite-grey",
+      "name": "Anthracite Grey",
+      "hex": "#1E2C2D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "apc-interior-light-green-fs-24533",
+      "name": "Apc Interior Light Green (Fs 24533)",
+      "hex": "#C9CBA3",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "aquatic-turquoise",
+      "name": "Aquatic Turquoise",
+      "hex": "#01655B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "archaic-turquoise",
+      "name": "Archaic Turquoise",
+      "hex": "#013739",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ash-grey",
+      "name": "Ash Grey",
+      "hex": "#3D4144",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "astral-beryllium",
+      "name": "Astral Beryllium",
+      "hex": "#6D9487",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "australian-camouflage-brown",
+      "name": "Australian Camouflage Brown",
+      "hex": "#967E5A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "australian-camouflage-green",
+      "name": "Australian Camouflage Green",
+      "hex": "#565632",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "basalt-grey",
+      "name": "Basalt Grey",
+      "hex": "#525B62",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "base-flesh",
+      "name": "Base Flesh",
+      "hex": "#824C30",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "base-green-protective",
+      "name": "Base Green (Protective)",
+      "hex": "#373622",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "basic-skin-tone",
+      "name": "Basic Skin Tone",
+      "hex": "#F9CBAA",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "beast-brown",
+      "name": "Beast Brown",
+      "hex": "#AE421B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "beige",
+      "name": "Beige",
+      "hex": "#E4C78F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "beige-red",
+      "name": "Beige Red",
+      "hex": "#B77157",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "bile-yellow",
+      "name": "Bile Yellow",
+      "hex": "#A6B31B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "black-ak11029",
+      "name": "Black",
+      "hex": "#212322",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "black-ak16005",
+      "name": "Black",
+      "hex": "#2C2C2A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "black-ak17049",
+      "name": "Black",
+      "hex": "#5C5C5A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "black-green",
+      "name": "Black Green",
+      "hex": "#172116",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "black-night-ak13001",
+      "name": "Black Night",
+      "hex": "#5B5857",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "black-night-ak19303",
+      "name": "Black Night",
+      "hex": "#242424",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "black-purple",
+      "name": "Black Purple",
+      "hex": "#21152B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "black-red",
+      "name": "Black Red",
+      "hex": "#42271E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "black-uniform-base",
+      "name": "Black Uniform Base",
+      "hex": "#151611",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "blood-effect",
+      "name": "Blood Effect",
+      "hex": "#735248",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "blood-red",
+      "name": "Blood Red",
+      "hex": "#B51D1A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "blood-scarlet",
+      "name": "Blood Scarlet",
+      "hex": "#E52A1E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "blue-black",
+      "name": "Blue Black",
+      "hex": "#111820",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "blue-fs-35190",
+      "name": "Blue Fs 35190",
+      "hex": "#5C979F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "blue-green",
+      "name": "Blue-Green",
+      "hex": "#008678",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "blue-grey",
+      "name": "Blue Grey",
+      "hex": "#9BB3B5",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "blue-moon-ak13008",
+      "name": "Blue Moon",
+      "hex": "#627679",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "blue-moon-ak19307",
+      "name": "Blue Moon",
+      "hex": "#213E46",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "blue-violet",
+      "name": "Blue Violet",
+      "hex": "#5E4DAB",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "bluish-grey",
+      "name": "Bluish Grey",
+      "hex": "#0D2A30",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "bone-brown",
+      "name": "Bone Brown",
+      "hex": "#A0783A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "bordeaux-red",
+      "name": "Bordeaux Red",
+      "hex": "#9A4042",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "brass",
+      "name": "Brass",
+      "hex": "#9F5814",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "brick-red",
+      "name": "Brick Red",
+      "hex": "#9F2C25",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "british-dark-olive-green-pfi",
+      "name": "British Dark Olive Green Pfi",
+      "hex": "#49442E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "british-desert-pink-zi",
+      "name": "British Desert Pink Zi",
+      "hex": "#B7978A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "british-khaki",
+      "name": "British Khaki",
+      "hex": "#66491D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "british-light-mud",
+      "name": "British Light Mud",
+      "hex": "#94825C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "british-sand-yellow",
+      "name": "British Sand Yellow",
+      "hex": "#D29B4B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "british-uniform",
+      "name": "British Uniform",
+      "hex": "#91683A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "british-uniform-base",
+      "name": "British Uniform Base",
+      "hex": "#70542F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "british-uniform-lights",
+      "name": "British Uniform Lights",
+      "hex": "#8B692A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "bronze-ak11196",
+      "name": "Bronze",
+      "hex": "#7E5512",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "bronze-ak17069",
+      "name": "Bronze",
+      "hex": "#66340E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "bronze-green",
+      "name": "Bronze Green",
+      "hex": "#283524",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "brown-black-ak11418",
+      "name": "Brown Black",
+      "hex": "#23160D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "brown-black-ak16011",
+      "name": "Brown Black",
+      "hex": "#2C1913",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "brown-black-ak17047",
+      "name": "Brown Black",
+      "hex": "#93776B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "brown-rose",
+      "name": "Brown Rose",
+      "hex": "#AB6F64",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "brownish-green",
+      "name": "Brownish Green",
+      "hex": "#55471A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "buff",
+      "name": "Buff",
+      "hex": "#DAC188",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "burn-orange",
+      "name": "Burn Orange",
+      "hex": "#DD3D1B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "burnt-red",
+      "name": "Burnt Red",
+      "hex": "#533125",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "burnt-tin",
+      "name": "Burnt Tin",
+      "hex": "#3A1F0E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "burnt-umber",
+      "name": "Burnt Umber",
+      "hex": "#1B2117",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadmium-red",
+      "name": "Cadmium Red",
+      "hex": "#E95030",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "camel-brown",
+      "name": "Camel Brown",
+      "hex": "#925E15",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "camo-green",
+      "name": "Camo Green",
+      "hex": "#5D6B59",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "camouflage-green",
+      "name": "Camouflage Green",
+      "hex": "#4E4228",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "camouflage-grey-fs-36622",
+      "name": "Camouflage Grey Fs 36622",
+      "hex": "#C2C0B3",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "canvas-tone",
+      "name": "Canvas Tone",
+      "hex": "#5B512E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "carc-tan-686a-fs-33446",
+      "name": "Carc Tan 686A (Fs 33446)",
+      "hex": "#A98F6E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "carmine",
+      "name": "Carmine",
+      "hex": "#A6381F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "carmine-dawn-ak13009",
+      "name": "Carmine Dawn",
+      "hex": "#E03B5B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "carmine-dawn-ak19308",
+      "name": "Carmine Dawn",
+      "hex": "#ED2458",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "chipping-effect",
+      "name": "Chipping Effect",
+      "hex": "#606B85",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "chocolate-chipping",
+      "name": "Chocolate (Chipping)",
+      "hex": "#2D2319",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "clear-blue",
+      "name": "Clear Blue",
+      "hex": "#66708B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "clear-green",
+      "name": "Clear Green",
+      "hex": "#4EB274",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "clear-orange",
+      "name": "Clear Orange",
+      "hex": "#F08A60",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "clear-red",
+      "name": "Clear Red",
+      "hex": "#D75C5E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "clear-smoke",
+      "name": "Clear Smoke",
+      "hex": "#9D8264",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "clear-yellow",
+      "name": "Clear Yellow",
+      "hex": "#F7B05F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cobalt-blue",
+      "name": "Cobalt Blue",
+      "hex": "#112A40",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "cold-green",
+      "name": "Cold Green",
+      "hex": "#136851",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cold-steel",
+      "name": "Cold Steel",
+      "hex": "#536C82",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "command-green",
+      "name": "Command Green",
+      "hex": "#302E17",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "copper-ak11197",
+      "name": "Copper",
+      "hex": "#C65E1F",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "copper-ak17066",
+      "name": "Copper",
+      "hex": "#D2882A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "cork",
+      "name": "Cork",
+      "hex": "#9E6337",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cremeweiss",
+      "name": "Cremeweiss",
+      "hex": "#E8DEAD",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "crimson",
+      "name": "Crimson",
+      "hex": "#B28A81",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "crimson-red",
+      "name": "Crimson Red",
+      "hex": "#781A1B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "crimson-veil",
+      "name": "Crimson Veil",
+      "hex": "#B1374C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "cyan",
+      "name": "Cyan",
+      "hex": "#00A5E6",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dak-green",
+      "name": "Dak Green",
+      "hex": "#4C531F",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dark-aluminium",
+      "name": "Dark Aluminium",
+      "hex": "#7F7D6E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dark-blue",
+      "name": "Dark Blue",
+      "hex": "#242C5A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-blue-grey",
+      "name": "Dark Blue-Grey",
+      "hex": "#42514C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-brown",
+      "name": "Dark Brown",
+      "hex": "#3D2813",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-flesh-ak11056",
+      "name": "Dark Flesh",
+      "hex": "#DA9B4C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-flesh-ak17061",
+      "name": "Dark Flesh",
+      "hex": "#603A27",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dark-ghost-grey-fs-36320",
+      "name": "Dark Ghost Grey Fs 36320",
+      "hex": "#8A949D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-green-ak11146",
+      "name": "Dark Green",
+      "hex": "#1E522C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-green-ak11410",
+      "name": "Dark Green",
+      "hex": "#212F22",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-green-fs-34102",
+      "name": "Dark Green (Fs 34102)",
+      "hex": "#363D1E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-green-grey",
+      "name": "Dark Green-Grey",
+      "hex": "#2C4944",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-grey-ak11022",
+      "name": "Dark Grey",
+      "hex": "#2F333C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-grey-ak19314",
+      "name": "Dark Grey",
+      "hex": "#272725",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dark-gull-grey-fs-36231",
+      "name": "Dark Gull Grey Fs 36231",
+      "hex": "#7F8386",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-leather",
+      "name": "Dark Leather",
+      "hex": "#49201A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dark-olive-drab-41",
+      "name": "Dark Olive Drab 41",
+      "hex": "#524F40",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-olive-green",
+      "name": "Dark Olive Green",
+      "hex": "#2A3513",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-prussian-blue",
+      "name": "Dark Prussian Blue",
+      "hex": "#0B0D1A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-rust",
+      "name": "Dark Rust",
+      "hex": "#532611",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-sand",
+      "name": "Dark Sand",
+      "hex": "#CAB17B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-sea-blue",
+      "name": "Dark Sea Blue",
+      "hex": "#0D1814",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-sea-grey",
+      "name": "Dark Sea Grey",
+      "hex": "#555150",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-shadow-flesh",
+      "name": "Dark Shadow Flesh",
+      "hex": "#5D2C27",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-steel",
+      "name": "Dark Steel",
+      "hex": "#5E5E5D",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dead-red",
+      "name": "Dead Red",
+      "hex": "#E84A4B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deck-tan",
+      "name": "Deck Tan",
+      "hex": "#CCC4AD",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "decomposed-flesh",
+      "name": "Decomposed Flesh",
+      "hex": "#B59D6F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-blue-ak11182",
+      "name": "Deep Blue",
+      "hex": "#18385F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-blue-ak16002",
+      "name": "Deep Blue",
+      "hex": "#585B76",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "deep-brown",
+      "name": "Deep Brown",
+      "hex": "#834B28",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-green",
+      "name": "Deep Green",
+      "hex": "#04622D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-orange",
+      "name": "Deep Orange",
+      "hex": "#E95925",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-purple",
+      "name": "Deep Purple",
+      "hex": "#511E95",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-red",
+      "name": "Deep Red",
+      "hex": "#E3201C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-sea-blue",
+      "name": "Deep Sea Blue",
+      "hex": "#37444D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-shade-medium",
+      "name": "Deep Shade Medium",
+      "hex": "#CCCCCC",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "deep-sky-blue",
+      "name": "Deep Sky Blue",
+      "hex": "#65B3C7",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-violet",
+      "name": "Deep Violet",
+      "hex": "#5D3EB5",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-yellow",
+      "name": "Deep Yellow",
+      "hex": "#FFD01E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "demon-purple",
+      "name": "Demon Purple",
+      "hex": "#51215B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "denison-tan-base",
+      "name": "Denison Tan Base",
+      "hex": "#8F6C46",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "desert-sand",
+      "name": "Desert Sand",
+      "hex": "#AD842A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "desert-uniform-base",
+      "name": "Desert Uniform Base",
+      "hex": "#9A6A15",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "desert-yellow",
+      "name": "Desert Yellow",
+      "hex": "#7F6616",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dirtveil",
+      "name": "Dirtveil",
+      "hex": "#BEB1A9",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dirty-grey",
+      "name": "Dirty Grey",
+      "hex": "#2E2916",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dirty-red",
+      "name": "Dirty Red",
+      "hex": "#7F1A10",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dirty-yellow-ak11043",
+      "name": "Dirty Yellow",
+      "hex": "#F7B32A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dirty-yellow-ak17007",
+      "name": "Dirty Yellow",
+      "hex": "#F2BB00",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dot44-brown-base",
+      "name": "Dot44 Brown Base",
+      "hex": "#554631",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dragon-blood",
+      "name": "Dragon Blood",
+      "hex": "#881D65",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ducat-blue",
+      "name": "Ducat Blue",
+      "hex": "#2B84A2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "duck-egg-blue-fs-35622",
+      "name": "Duck Egg Blue Fs 35622",
+      "hex": "#C4D0C6",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dull-dark-green-fs-34092",
+      "name": "Dull Dark Green Fs 34092",
+      "hex": "#495851",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dwarf-flesh",
+      "name": "Dwarf Flesh",
+      "hex": "#D14716",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "eggplant",
+      "name": "Eggplant",
+      "hex": "#816794",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "emerald",
+      "name": "Emerald",
+      "hex": "#005842",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "emerald-metallic-green",
+      "name": "Emerald Metallic Green",
+      "hex": "#027651",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "english-grey",
+      "name": "English Grey",
+      "hex": "#69737D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "extra-dark-green",
+      "name": "Extra Dark Green",
+      "hex": "#243024",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "f-15-dark-grey-mod-eagle-fs-36176",
+      "name": "F-15 Dark Grey (Mod Eagle) Fs 36176",
+      "hex": "#6E7881",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "faded-green",
+      "name": "Faded Green",
+      "hex": "#7A8670",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "field-drab",
+      "name": "Field Drab",
+      "hex": "#785F40",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "field-drab-fs-30118",
+      "name": "Field Drab (Fs 30118)",
+      "hex": "#544A31",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "field-green-fs-34097",
+      "name": "Field Green Fs 34097",
+      "hex": "#686D2A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "field-grey",
+      "name": "Field Grey",
+      "hex": "#1F1F17",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "field-grey-base-1-green-uniform",
+      "name": "Field Grey Base #1 (Green Uniform)",
+      "hex": "#423E25",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "field-grey-base-2-grey-uniform",
+      "name": "Field Grey Base #2 (Grey Uniform)",
+      "hex": "#424437",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "fire-orange",
+      "name": "Fire Orange",
+      "hex": "#E9520F",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluor-blue",
+      "name": "Fluor Blue",
+      "hex": "#354496",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluor-green",
+      "name": "Fluor Green",
+      "hex": "#76B841",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluor-magenta",
+      "name": "Fluor Magenta",
+      "hex": "#E5046C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluor-orange",
+      "name": "Fluor Orange",
+      "hex": "#E84910",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluor-red",
+      "name": "Fluor Red",
+      "hex": "#F5A69D",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluor-yellow",
+      "name": "Fluor Yellow",
+      "hex": "#FEEE0A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluorescent-blue",
+      "name": "Fluorescent Blue",
+      "hex": "#233A8A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluorescent-green",
+      "name": "Fluorescent Green",
+      "hex": "#5AAF30",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluorescent-magenta",
+      "name": "Fluorescent Magenta",
+      "hex": "#FC0168",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluorescent-orange",
+      "name": "Fluorescent Orange",
+      "hex": "#E6471F",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fluorescent-yellow",
+      "name": "Fluorescent Yellow",
+      "hex": "#ECFD21",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "forest-green",
+      "name": "Forest Green",
+      "hex": "#4A5922",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "forest-green-fs-34079",
+      "name": "Forest Green (Fs 34079)",
+      "hex": "#3E432C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "forge-red",
+      "name": "Forge Red",
+      "hex": "#F4A289",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "foundry-red",
+      "name": "Foundry Red",
+      "hex": "#C33531",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "french-army-desert-sand",
+      "name": "French Army Desert Sand",
+      "hex": "#C69E6D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "french-army-green",
+      "name": "French Army Green",
+      "hex": "#4B584E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "french-army-grey-blue",
+      "name": "French Army Grey-Blue",
+      "hex": "#A1A9AB",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "french-blue",
+      "name": "French Blue",
+      "hex": "#47504F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "french-greyish-blue",
+      "name": "French Greyish Blue",
+      "hex": "#415057",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "frog-green",
+      "name": "Frog Green",
+      "hex": "#97B821",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "frost-effect",
+      "name": "Frost Effect",
+      "hex": "#4C5A6A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "german-field-grey",
+      "name": "German Field Grey",
+      "hex": "#413E2D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "german-grey-ak11025",
+      "name": "German Grey",
+      "hex": "#333438",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "german-grey-ak17071",
+      "name": "German Grey",
+      "hex": "#72727E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "glaze-medium",
+      "name": "Glaze Medium",
+      "hex": "#D4D4D4",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "gloss-medium",
+      "name": "Gloss Medium",
+      "hex": "#C5C5C5",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "gold-ak11191",
+      "name": "Gold",
+      "hex": "#986313",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "gold-ak17065",
+      "name": "Gold",
+      "hex": "#BB700B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "golden-brown",
+      "name": "Golden Brown",
+      "hex": "#AC7614",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "golden-olive",
+      "name": "Golden Olive",
+      "hex": "#788128",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "golden-yellow",
+      "name": "Golden Yellow",
+      "hex": "#E9B770",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "graphite",
+      "name": "Graphite",
+      "hex": "#6E706D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grass-green",
+      "name": "Grass Green",
+      "hex": "#62832C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "green",
+      "name": "Green",
+      "hex": "#384C07",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "green-brown",
+      "name": "Green-Brown",
+      "hex": "#705A21",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "green-fs-34258",
+      "name": "Green Fs 34258",
+      "hex": "#7F8159",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "green-grey",
+      "name": "Green-Grey",
+      "hex": "#D2D4BC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "green-ochre",
+      "name": "Green Ochre",
+      "hex": "#A98144",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "green-sky",
+      "name": "Green Sky",
+      "hex": "#87AE77",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "green-uniform-base",
+      "name": "Green Uniform Base",
+      "hex": "#303820",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "greendark",
+      "name": "Greendark",
+      "hex": "#188362",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "greenish-white",
+      "name": "Greenish White",
+      "hex": "#E1EBD2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "greenskin-punch",
+      "name": "Greenskin Punch",
+      "hex": "#155A2B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grey-blue-1920s-1930s",
+      "name": "Grey-Blue 1920S-1930S",
+      "hex": "#9AB2A4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grey-blue-ak11165",
+      "name": "Grey-Blue",
+      "hex": "#4F6570",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grey-blue-ak11426",
+      "name": "Grey Blue",
+      "hex": "#747879",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grey-brown",
+      "name": "Grey-Brown",
+      "hex": "#5B4935",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grey-green-ak11016",
+      "name": "Grey Green",
+      "hex": "#797A68",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grey-green-ak11424",
+      "name": "Grey Green",
+      "hex": "#9B9352",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grey-shadow",
+      "name": "Grey Shadow",
+      "hex": "#7E6D77",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "grim-brown",
+      "name": "Grim Brown",
+      "hex": "#1D1F12",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grimy-grey",
+      "name": "Grimy Grey",
+      "hex": "#D9CFB4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "gun-metal",
+      "name": "Gun Metal",
+      "hex": "#5F5E59",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "gunship-green",
+      "name": "Gunship Green",
+      "hex": "#404A2F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "have-glass-grey-fs-36170",
+      "name": "Have Glass Grey Fs 36170",
+      "hex": "#6E6D6B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "hazel-brown-ak13004",
+      "name": "Hazel Brown",
+      "hex": "#985C18",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "hazel-brown-ak19306",
+      "name": "Hazel Brown",
+      "hex": "#87461C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "highlight-flesh",
+      "name": "Highlight Flesh",
+      "hex": "#FBCFA2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "hull-red",
+      "name": "Hull Red",
+      "hex": "#341C10",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "human-flesh",
+      "name": "Human Flesh",
+      "hex": "#AA6C43",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "human-skin",
+      "name": "Human Skin",
+      "hex": "#CD5F63",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ice-blue",
+      "name": "Ice Blue",
+      "hex": "#0E87BE",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ice-yellow",
+      "name": "Ice Yellow",
+      "hex": "#EFE5AA",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "idf-early-sand-yellow",
+      "name": "Idf Early Sand Yellow",
+      "hex": "#8C7D54",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "idf-green",
+      "name": "Idf Green",
+      "hex": "#32361D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "idf-modern-grey",
+      "name": "Idf Modern Grey",
+      "hex": "#6C6342",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "idf-sand-grey-1970s-1980s",
+      "name": "Idf Sand Grey 1970S-1980S",
+      "hex": "#73643B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ija-1-hairyokushoku-grey-green",
+      "name": "Ija #1 Hairyokushoku (Grey-Green)",
+      "hex": "#A7A896",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ija-21-midori-iro-green",
+      "name": "Ija #21 Midori Iro (Green)",
+      "hex": "#30432D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ija-27-ao-midori-iro-blue-green",
+      "name": "Ija #27 Ao Midori Iro (Blue-Green)",
+      "hex": "#03372B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ija-29-ki-midori-iro-yellow-green",
+      "name": "Ija #29 Ki Midori Iro (Yellow-Green)",
+      "hex": "#767026",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ija-3-hairanshoku-grey-indigo",
+      "name": "Ija #3 Hairanshoku (Grey Indigo)",
+      "hex": "#495E59",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ija-30-karekusa-iro-dry-grass",
+      "name": "Ija #30 Karekusa Iro (Dry Grass)",
+      "hex": "#867855",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ija-31-cha-kasshoku-tea-colour",
+      "name": "Ija #31 Cha Kasshoku (Tea Colour)",
+      "hex": "#675144",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ija-7-ohryuko-nana-go-shoku-olive-brown",
+      "name": "Ija #7 Ohryuko Nana Go Shoku (Olive Brown)",
+      "hex": "#4F4929",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ijn-d1-deep-green-black",
+      "name": "Ijn D1 Deep Green Black",
+      "hex": "#29352B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ijn-d2-green-black",
+      "name": "Ijn D2 Green Black",
+      "hex": "#253532",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ijn-ija-aotake",
+      "name": "Ijn/Ija Aotake",
+      "hex": "#015E70",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ijn-j3-hai-iro-grey",
+      "name": "Ijn J3 Hai-iro (Grey)",
+      "hex": "#919388",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ijn-j3-sp-amber-grey",
+      "name": "Ijn J3 Sp (Amber Grey)",
+      "hex": "#948E74",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ijn-m3-m-mitsubishi-interior-green",
+      "name": "Ijn M3 (M) Mitsubishi Interior Green",
+      "hex": "#666232",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ijn-m3-n-nakajima-interior-green",
+      "name": "Ijn M3 (N) Nakajima Interior Green",
+      "hex": "#4F4929",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ijn-q1-anti-glare-blue-black",
+      "name": "Ijn Q1 Anti-Glare Blue-Black",
+      "hex": "#1B2325",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "imperial-blue",
+      "name": "Imperial Blue",
+      "hex": "#262E5F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "infernal-red",
+      "name": "Infernal Red",
+      "hex": "#A93826",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "inmaculate-white",
+      "name": "Inmaculate White",
+      "hex": "#4D4D4D",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "insignia-white-fs-17875",
+      "name": "Insignia White Fs 17875",
+      "hex": "#E6E8DB",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "intense-pink",
+      "name": "Intense Pink",
+      "hex": "#C953AB",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "intense-sienna",
+      "name": "Intense Sienna",
+      "hex": "#521C10",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "interior-yellow-green",
+      "name": "Interior Yellow Green",
+      "hex": "#BFA905",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "intermediate-blue",
+      "name": "Intermediate Blue",
+      "hex": "#666A69",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "intermediate-green",
+      "name": "Intermediate Green",
+      "hex": "#4E7534",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "invocation-purple-ak13005",
+      "name": "Invocation Purple",
+      "hex": "#955689",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "invocation-purple-ak19309",
+      "name": "Invocation Purple",
+      "hex": "#240E3C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ivory",
+      "name": "Ivory",
+      "hex": "#F2EDD9",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "jade-green",
+      "name": "Jade Green",
+      "hex": "#01A87C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "japanese-brown",
+      "name": "Japanese Brown",
+      "hex": "#8A6018",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "khaki-green-no-3",
+      "name": "Khaki Green No.3",
+      "hex": "#4F4231",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "king-purple",
+      "name": "King Purple",
+      "hex": "#41245C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "laf-green",
+      "name": "Laf Green",
+      "hex": "#2E3022",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "laser-magenta",
+      "name": "Laser Magenta",
+      "hex": "#760136",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "laser-yellow",
+      "name": "Laser Yellow",
+      "hex": "#ECF343",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "lavender",
+      "name": "Lavender",
+      "hex": "#552682",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "lead-grey",
+      "name": "Lead Grey",
+      "hex": "#2D3739",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "leaf-green",
+      "name": "Leaf Green",
+      "hex": "#7F7D30",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "leather",
+      "name": "Leather",
+      "hex": "#693A20",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "leather-brown",
+      "name": "Leather Brown",
+      "hex": "#44321E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "lemon-yellow",
+      "name": "Lemon Yellow",
+      "hex": "#EAE026",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-brown",
+      "name": "Light Brown",
+      "hex": "#CF8137",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-earth",
+      "name": "Light Earth",
+      "hex": "#D0B57E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-flesh-ak11050",
+      "name": "Light Flesh",
+      "hex": "#FAE5D4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-flesh-ak11402",
+      "name": "Light Flesh",
+      "hex": "#D1957B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-ghost-grey-fs-36375",
+      "name": "Light Ghost Grey Fs 36375",
+      "hex": "#9CA5AC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-green-ak11141",
+      "name": "Light Green",
+      "hex": "#528F32",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-green-ak11411",
+      "name": "Light Green",
+      "hex": "#788E43",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-green-uniform",
+      "name": "Light Green Uniform",
+      "hex": "#575F2C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-grey-fs-36495",
+      "name": "Light Grey Fs 36495",
+      "hex": "#C3C7C6",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-grey-shadow",
+      "name": "Light Grey Shadow",
+      "hex": "#524650",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "light-gull-grey-fs-16440",
+      "name": "Light Gull Grey Fs 16440",
+      "hex": "#AEAEA4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-leather",
+      "name": "Light Leather",
+      "hex": "#B27314",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "light-orange",
+      "name": "Light Orange",
+      "hex": "#EE7723",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-prussian-blue",
+      "name": "Light Prussian Blue",
+      "hex": "#132E41",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-rust-ak11105",
+      "name": "Light Rust",
+      "hex": "#DA5713",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-rust-ak19316",
+      "name": "Light Rust",
+      "hex": "#A13800",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "light-stone-no-61",
+      "name": "Light Stone No.61",
+      "hex": "#D1B359",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-wood",
+      "name": "Light Wood",
+      "hex": "#F9B430",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "light-yellow",
+      "name": "Light Yellow",
+      "hex": "#F3E601",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "lilac",
+      "name": "Lilac",
+      "hex": "#4E6EBB",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "lime-green-ak11137",
+      "name": "Lime Green",
+      "hex": "#809D29",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "lime-green-ak16049",
+      "name": "Lime Green",
+      "hex": "#A9CB5D",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "lizard-green",
+      "name": "Lizard Green",
+      "hex": "#155F3C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "luminous-flesh",
+      "name": "Luminous Flesh",
+      "hex": "#F4D0AE",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "luminous-green",
+      "name": "Luminous Green",
+      "hex": "#D6D434",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "luminous-orange",
+      "name": "Luminous Orange",
+      "hex": "#EF8219",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "m-485-blue-grey",
+      "name": "M-485 Blue-Grey",
+      "hex": "#70848B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "magenta",
+      "name": "Magenta",
+      "hex": "#9A0049",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "mahogani",
+      "name": "Mahogani",
+      "hex": "#381501",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "mahogany-brown",
+      "name": "Mahogany Brown",
+      "hex": "#612B0F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "matt-red",
+      "name": "Matt Red",
+      "hex": "#B4321C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "matte-medium",
+      "name": "Matte Medium",
+      "hex": "#A7A7A7",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-blue",
+      "name": "Medium Blue",
+      "hex": "#0A3847",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-flesh-tone",
+      "name": "Medium Flesh Tone",
+      "hex": "#C0834A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-for-quick-gen-paints",
+      "name": "Medium For Quick Gen Paints",
+      "hex": "#E5E5E5",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-green",
+      "name": "Medium Green",
+      "hex": "#2B3B1E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-green-42",
+      "name": "Medium Green 42",
+      "hex": "#46523E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-grey",
+      "name": "Medium Grey",
+      "hex": "#AFBDBD",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-grey-fs-36270",
+      "name": "Medium Grey Fs 36270",
+      "hex": "#84898C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-gunship-grey-fs-36118",
+      "name": "Medium Gunship Grey Fs 36118",
+      "hex": "#5D616A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-olive-green",
+      "name": "Medium Olive Green",
+      "hex": "#405423",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-orange",
+      "name": "Medium Orange",
+      "hex": "#E94C21",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-rust",
+      "name": "Medium Rust",
+      "hex": "#9C4B2E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-sand",
+      "name": "Medium Sand",
+      "hex": "#BE955D",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "medium-sea-grey",
+      "name": "Medium Sea Grey",
+      "hex": "#9CA296",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "merdc-sand-fs-30277",
+      "name": "Merdc Sand (Fs 30277)",
+      "hex": "#B7A790",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "metal-medium",
+      "name": "Metal Medium",
+      "hex": "#D2D2D2",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "metallic-blue",
+      "name": "Metallic Blue",
+      "hex": "#789F9E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "metallic-green",
+      "name": "Metallic Green",
+      "hex": "#71954B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "middle-stone",
+      "name": "Middle Stone",
+      "hex": "#8B7029",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "mig-25-mig-31-grey",
+      "name": "MiG-25/MiG-31 Grey",
+      "hex": "#BFC0BB",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "mint-green",
+      "name": "Mint Green",
+      "hex": "#008A70",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "modern-spanish-green",
+      "name": "Modern Spanish Green",
+      "hex": "#363A2B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "mud-brown",
+      "name": "Mud Brown",
+      "hex": "#624229",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "mustard-yellow",
+      "name": "Mustard Yellow",
+      "hex": "#BF913C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "n-1-light-green-fs-34151",
+      "name": "Nº1 Light Green (Fs 34151)",
+      "hex": "#5F621F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "n-13-desert-sand-fs-30279",
+      "name": "Nº13 Desert Sand (Fs 30279)",
+      "hex": "#A78464",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "n-5-earth-brown-fs-30099",
+      "name": "Nº5 Earth Brown (Fs 30099)",
+      "hex": "#4F4337",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "n-6-earth-yellow-fs-30257",
+      "name": "Nº6 Earth Yellow (Fs 30257)",
+      "hex": "#B07F45",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "n-8-earth-red-fs-30117",
+      "name": "Nº8 Earth Red (Fs 30117)",
+      "hex": "#6D3D26",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "n-9-olive-drab-fs-33070",
+      "name": "Nº9 Olive Drab (Fs 33070)",
+      "hex": "#3D4023",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "nato-black",
+      "name": "Nato Black",
+      "hex": "#262425",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "nato-brown",
+      "name": "Nato Brown",
+      "hex": "#493325",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "nato-green",
+      "name": "Nato Green",
+      "hex": "#2B3F26",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "natural-steel",
+      "name": "Natural Steel",
+      "hex": "#A2A19C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "nature-green",
+      "name": "Nature Green",
+      "hex": "#0E9750",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "necromancer-purple",
+      "name": "Necromancer Purple",
+      "hex": "#624595",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "neutral-grey",
+      "name": "Neutral Grey",
+      "hex": "#565F66",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "neutral-grey-43",
+      "name": "Neutral Grey 43",
+      "hex": "#6A6B66",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "new-iraqi-army-sand",
+      "name": "New Iraqi Army Sand",
+      "hex": "#BFAC84",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "night-black",
+      "name": "Night Black",
+      "hex": "#211F2C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "night-blood",
+      "name": "Night Blood",
+      "hex": "#7F2C26",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "night-blue",
+      "name": "Night Blue",
+      "hex": "#0C4A6F",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "night-purple",
+      "name": "Night Purple",
+      "hex": "#28214A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "obsidian-holt",
+      "name": "Obsidian Holt",
+      "hex": "#383530",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ocean-blue-ak11173",
+      "name": "Ocean Blue",
+      "hex": "#1E3636",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ocean-blue-ak16014",
+      "name": "Ocean Blue",
+      "hex": "#172B65",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ocean-gray-fs-35164",
+      "name": "Ocean Gray (Fs 35164)",
+      "hex": "#4B5B6B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ocher-khaki",
+      "name": "Ocher Khaki",
+      "hex": "#A3853C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ocher-orange",
+      "name": "Ocher Orange",
+      "hex": "#F5A75D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ochre",
+      "name": "Ochre",
+      "hex": "#D09C0A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ochre-green",
+      "name": "Ochre Green",
+      "hex": "#855E13",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "offwhite",
+      "name": "Offwhite",
+      "hex": "#F2F2E8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "oily-steel",
+      "name": "Oily Steel",
+      "hex": "#878576",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "old-gold-ak11192",
+      "name": "Old Gold",
+      "hex": "#B8940C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "old-gold-ak17068",
+      "name": "Old Gold",
+      "hex": "#AA7635",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "old-rose",
+      "name": "Old Rose",
+      "hex": "#D7868F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "olive-drab-base",
+      "name": "Olive Drab Base",
+      "hex": "#58542E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "olive-green",
+      "name": "Olive Green",
+      "hex": "#4D6124",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "orange",
+      "name": "Orange",
+      "hex": "#E8641C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "orange-brown-ak11101",
+      "name": "Orange Brown",
+      "hex": "#974E19",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "orange-brown-ak17054",
+      "name": "Orange Brown",
+      "hex": "#B5722E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "orange-tan",
+      "name": "Orange Tan",
+      "hex": "#BA804E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "orc-flesh",
+      "name": "Orc Flesh",
+      "hex": "#097B35",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "oxford",
+      "name": "Oxford",
+      "hex": "#202731",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pale-blue",
+      "name": "Pale Blue",
+      "hex": "#AFC1B5",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pale-grey",
+      "name": "Pale Grey",
+      "hex": "#939AA2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pale-sand",
+      "name": "Pale Sand",
+      "hex": "#E2D3AC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pale-yellow",
+      "name": "Pale Yellow",
+      "hex": "#F2E08E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pastel-blue",
+      "name": "Pastel Blue",
+      "hex": "#AFD1C0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pastel-green",
+      "name": "Pastel Green",
+      "hex": "#A2D1BF",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pastel-peach",
+      "name": "Pastel Peach",
+      "hex": "#F2A571",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pastel-pink",
+      "name": "Pastel Pink",
+      "hex": "#E7C7CC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pastel-violet",
+      "name": "Pastel Violet",
+      "hex": "#D4BCDC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pastel-yellow",
+      "name": "Pastel Yellow",
+      "hex": "#F7E9A2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pc10-late",
+      "name": "Pc10 Late",
+      "hex": "#3C412A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pc12",
+      "name": "Pc12",
+      "hex": "#3F362D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pearl",
+      "name": "Pearl",
+      "hex": "#E2DCC2",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "pink-flesh",
+      "name": "Pink Flesh",
+      "hex": "#962963",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "pistachio",
+      "name": "Pistachio",
+      "hex": "#D1CD0C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "plague-yellow",
+      "name": "Plague Yellow",
+      "hex": "#F5C300",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "portland-stone-no-64",
+      "name": "Portland Stone No.64",
+      "hex": "#F1DFA1",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "power-blue",
+      "name": "Power Blue",
+      "hex": "#005D9B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "primary-yellow",
+      "name": "Primary Yellow",
+      "hex": "#FFD825",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "protective-green-1920s-1930s",
+      "name": "Protective Green 1920S-1930S",
+      "hex": "#24361E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pure-grime-ak13002",
+      "name": "Pure Grime",
+      "hex": "#7A5F45",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "pure-grime-ak19304",
+      "name": "Pure Grime",
+      "hex": "#5A4031",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "pure-magenta",
+      "name": "Pure Magenta",
+      "hex": "#C68479",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "purple",
+      "name": "Purple",
+      "hex": "#3F2C7E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "purple-flesh",
+      "name": "Purple Flesh",
+      "hex": "#811C62",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "purulent-yellow",
+      "name": "Purulent Yellow",
+      "hex": "#D3C473",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "putrid-green-ak1931",
+      "name": "Putrid Green",
+      "hex": "#00462C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "putrid-green-ak19311",
+      "name": "Putrid Green",
+      "hex": "#00462C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "putrid-white",
+      "name": "Putrid White",
+      "hex": "#897C1C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "radiant-flesh",
+      "name": "Radiant Flesh",
+      "hex": "#EFB77E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "radiant-yellow",
+      "name": "Radiant Yellow",
+      "hex": "#FED61E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "radome-tan-fs-33613",
+      "name": "Radome Tan Fs 33613",
+      "hex": "#E7C7A1",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "radome-wheel-hub-green",
+      "name": "Radome & Wheel Hub Green",
+      "hex": "#2C652E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-azure-blue",
+      "name": "Raf Azure Blue",
+      "hex": "#7D9DC4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-camouflage-barley-grey-bs381c-626",
+      "name": "Raf Camouflage (Barley) Grey Bs381C/626",
+      "hex": "#949C9E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-camouflage-beige-hemp-bs381c-389",
+      "name": "Raf Camouflage Beige (Hemp) Bs381C/389",
+      "hex": "#9D9580",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-cockpit-grey-green",
+      "name": "Raf Cockpit Grey-Green",
+      "hex": "#728067",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-dark-camouflage-grey-bs381c-629",
+      "name": "Raf Dark Camouflage Grey Bs381C/629",
+      "hex": "#72797F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-dark-earth",
+      "name": "Raf Dark Earth",
+      "hex": "#71563B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-dark-green",
+      "name": "Raf Dark Green",
+      "hex": "#56564C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-dark-sea-grey-bs381c-638",
+      "name": "Raf Dark Sea Grey Bs381C/638",
+      "hex": "#686B70",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-dark-slate-grey",
+      "name": "Raf Dark Slate Grey",
+      "hex": "#5E5C50",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-extra-dark-sea-grey-bs381c-640",
+      "name": "Raf Extra Dark Sea Grey Bs381C/640",
+      "hex": "#4C555C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-light-aircraft-grey-bs381c-627",
+      "name": "Raf Light Aircraft Grey Bs381C/627",
+      "hex": "#B0B1AB",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-medium-sea-grey-bs381c-637",
+      "name": "Raf Medium Sea Grey Bs381C/637",
+      "hex": "#818C92",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "raf-middle-stone",
+      "name": "Raf Middle Stone",
+      "hex": "#A57E39",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-ocean-grey",
+      "name": "Raf Ocean Grey",
+      "hex": "#5C6769",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-pru-blue-bs381c-636",
+      "name": "Raf Pru Blue Bs381C/636",
+      "hex": "#536B77",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-sky-fs-34424",
+      "name": "Raf Sky / Fs 34424",
+      "hex": "#B3B59F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raf-sky-grey",
+      "name": "Raf Sky Grey",
+      "hex": "#A1A5A4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-1039-f9-sandbeige",
+      "name": "Ral 1039 F9 Sandbeige",
+      "hex": "#BB9B62",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-6003-olivgr-n-opt-1",
+      "name": "Ral 6003 Olivgrün Opt.1",
+      "hex": "#555636",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-6003-olivgr-n-opt-2",
+      "name": "Ral 6003 Olivgrün Opt.2",
+      "hex": "#433F26",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-6007-gr-n",
+      "name": "Ral 6007 Grün",
+      "hex": "#2A2D1C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-6011-resedagr-n",
+      "name": "Ral 6011 Resedagrün",
+      "hex": "#616D3F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-6011b-resedagr-n",
+      "name": "Ral 6011B Resedagrün",
+      "hex": "#5A6334",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-6040-f9-helloliv",
+      "name": "Ral 6040 F9 Helloliv",
+      "hex": "#70623F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-7008-graugr-n",
+      "name": "Ral 7008 Graugrün",
+      "hex": "#817136",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-7008-graugr-n-opt-2",
+      "name": "Ral 7008 Graugrün Opt 2",
+      "hex": "#6D7539",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-7009-hellgrau",
+      "name": "Ral 7009 Hellgrau",
+      "hex": "#65624F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-7017-dunkelbraun",
+      "name": "Ral 7017 Dunkelbraun",
+      "hex": "#4E3D2D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-7021-dunkelgrau",
+      "name": "Ral 7021 Dunkelgrau",
+      "hex": "#1D2120",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-7027-grau",
+      "name": "Ral 7027 Grau",
+      "hex": "#827B5F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-7028-dunkelgelb-ausgabe-1944",
+      "name": "Ral 7028 Dunkelgelb Ausgabe 1944",
+      "hex": "#967B36",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-7028-dunkelgelb-initial",
+      "name": "Ral 7028 Dunkelgelb (Initial)",
+      "hex": "#A48A40",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-7028-dunkelgelb-variant",
+      "name": "Ral 7028 Dunkelgelb (Variant)",
+      "hex": "#E3CF88",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-8000-gelbbraun",
+      "name": "Ral 8000 Gelbbraun",
+      "hex": "#846829",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-8012-rotbraun",
+      "name": "Ral 8012 Rotbraun",
+      "hex": "#6D2114",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-8013-rotbraun",
+      "name": "Ral 8013 Rotbraun",
+      "hex": "#531812",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-8017-rotbraun",
+      "name": "Ral 8017 Rotbraun",
+      "hex": "#3C251D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-8020-braun",
+      "name": "Ral 8020 Braun",
+      "hex": "#AC8355",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ral-8031-f9-sandbraun",
+      "name": "Ral 8031 F9 Sandbraun",
+      "hex": "#A37841",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "red-brown",
+      "name": "Red Brown",
+      "hex": "#56352C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "reddish-black",
+      "name": "Reddish Black",
+      "hex": "#3C2221",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "reddish-filth",
+      "name": "Reddish Filth",
+      "hex": "#945539",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "reddish-flesh",
+      "name": "Reddish Flesh",
+      "hex": "#A9504A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "reddish-grey",
+      "name": "Reddish Grey",
+      "hex": "#695C53",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "reddish-orange",
+      "name": "Reddish Orange",
+      "hex": "#D35024",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "reflective-green",
+      "name": "Reflective Green",
+      "hex": "#352F17",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "retarder",
+      "name": "Retarder",
+      "hex": "#DFDFDF",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-02-rlm-grau-1938",
+      "name": "Rlm 02 RLM-Grau (1938)",
+      "hex": "#979481",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-02-rlm-grau-1941",
+      "name": "Rlm 02 RLM-Grau (1941)",
+      "hex": "#807D5E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-04",
+      "name": "Rlm 04",
+      "hex": "#F1A501",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-61",
+      "name": "Rlm 61",
+      "hex": "#59514E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-62",
+      "name": "Rlm 62",
+      "hex": "#66694C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-63",
+      "name": "Rlm 63",
+      "hex": "#7D7A67",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-65-1938",
+      "name": "Rlm 65 (1938)",
+      "hex": "#85A1A4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-65-1941",
+      "name": "Rlm 65 (1941)",
+      "hex": "#91A197",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-66-1938",
+      "name": "Rlm 66 (1938)",
+      "hex": "#353D3F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-66-1941",
+      "name": "Rlm 66 (1941)",
+      "hex": "#51524C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-70",
+      "name": "Rlm 70",
+      "hex": "#464940",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-71",
+      "name": "Rlm 71",
+      "hex": "#504E42",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-72",
+      "name": "Rlm 72",
+      "hex": "#454641",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-73",
+      "name": "Rlm 73",
+      "hex": "#414840",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-74",
+      "name": "Rlm 74",
+      "hex": "#5A5954",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-75",
+      "name": "Rlm 75",
+      "hex": "#6E6E6E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-76-late-war-variation",
+      "name": "Rlm 76 Late War Variation",
+      "hex": "#C1C19D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-76-version-1",
+      "name": "Rlm 76 Version 1",
+      "hex": "#A8B5A4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-76-version-2",
+      "name": "Rlm 76 Version 2",
+      "hex": "#AEBEBE",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-78-1941",
+      "name": "Rlm 78 (1941)",
+      "hex": "#80979F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-78-1942",
+      "name": "Rlm 78 (1942)",
+      "hex": "#889D98",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-79-1941",
+      "name": "Rlm 79 (1941)",
+      "hex": "#E7A159",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-79-1942",
+      "name": "Rlm 79 (1942)",
+      "hex": "#9C704D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-80",
+      "name": "Rlm 80",
+      "hex": "#575644",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-81-version-1",
+      "name": "Rlm 81 Version 1",
+      "hex": "#575644",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-81-version-2",
+      "name": "Rlm 81 Version 2",
+      "hex": "#464C3E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-81-version-3",
+      "name": "Rlm 81 Version 3",
+      "hex": "#5A5044",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-82",
+      "name": "Rlm 82",
+      "hex": "#4D5B4A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rlm-83",
+      "name": "Rlm 83",
+      "hex": "#384452",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rock-grey",
+      "name": "Rock Grey",
+      "hex": "#B1ADA2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rotten-green",
+      "name": "Rotten Green",
+      "hex": "#B2B621",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "rotwood-brown",
+      "name": "Rotwood Brown",
+      "hex": "#432D20",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "rubber-black",
+      "name": "Rubber Black",
+      "hex": "#262626",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ruby",
+      "name": "Ruby",
+      "hex": "#BF2D51",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "russet-shadow",
+      "name": "Russet Shadow",
+      "hex": "#3C1F0F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "russian-blue",
+      "name": "Russian Blue",
+      "hex": "#285B8A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "russian-blue-base",
+      "name": "Russian Blue Base",
+      "hex": "#181F29",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "russian-blue-lights",
+      "name": "Russian Blue Lights",
+      "hex": "#30394A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "russian-dark-brown-6k",
+      "name": "Russian Dark Brown 6K",
+      "hex": "#302B28",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "russian-green",
+      "name": "Russian Green",
+      "hex": "#282917",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "russian-green-4bo",
+      "name": "Russian Green 4Bo",
+      "hex": "#4C4D25",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "russian-sand-7",
+      "name": "Russian Sand 7",
+      "hex": "#967E50",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "russian-uniform",
+      "name": "Russian Uniform",
+      "hex": "#4F5821",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "russian-uniform-base",
+      "name": "Russian Uniform Base",
+      "hex": "#595F23",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "russian-uniform-lights",
+      "name": "Russian Uniform Lights",
+      "hex": "#6E7321",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rusty-brass",
+      "name": "Rusty Brass",
+      "hex": "#9E4D17",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "rusty-gold",
+      "name": "Rusty Gold",
+      "hex": "#704D14",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "s-c-c-no-15-olive-drab",
+      "name": "S.C.C. No.15 Olive Drab",
+      "hex": "#4D4B32",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "s-c-c-no-1a-very-dark-brown",
+      "name": "S.C.C. No.1A Very Dark Brown",
+      "hex": "#27130A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "s-c-c-no-2-brown",
+      "name": "S.C.C. No.2 Brown",
+      "hex": "#5B432B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "saddle-brown",
+      "name": "Saddle Brown",
+      "hex": "#7B4636",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sahara-yellow",
+      "name": "Sahara Yellow",
+      "hex": "#B48744",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "salmon",
+      "name": "Salmon",
+      "hex": "#EE9E93",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sand-fs-33531",
+      "name": "Sand Fs 33531",
+      "hex": "#C6B49E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sand-yellow",
+      "name": "Sand Yellow",
+      "hex": "#DAB56E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "scarlet-red",
+      "name": "Scarlet Red",
+      "hex": "#CE3B27",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sepia-filth",
+      "name": "Sepia Filth",
+      "hex": "#5E3521",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "shadow-flesh",
+      "name": "Shadow Flesh",
+      "hex": "#90433B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sickly-pink",
+      "name": "Sickly Pink",
+      "hex": "#F1B0AA",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "silver",
+      "name": "Silver",
+      "hex": "#979F92",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "silver-grey",
+      "name": "Silver Grey",
+      "hex": "#D7D3CA",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "silver-grey-no-28",
+      "name": "Silver Grey No.28",
+      "hex": "#9F9D6A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "sky-blue",
+      "name": "Sky Blue",
+      "hex": "#87C2D4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sky-grey-fs-36463",
+      "name": "Sky Grey Fs 36463",
+      "hex": "#9FA0A4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sla-blue",
+      "name": "Sla Blue",
+      "hex": "#506663",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "slate-no-34",
+      "name": "Slate No.34",
+      "hex": "#4D4C2D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "slime-green",
+      "name": "Slime Green",
+      "hex": "#8BBD2A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "smoke-black",
+      "name": "Smoke Black",
+      "hex": "#252525",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "snow-blue",
+      "name": "Snow Blue",
+      "hex": "#C8E2DF",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "soft-black",
+      "name": "Soft Black",
+      "hex": "#736F70",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "solar-yellow",
+      "name": "Solar Yellow",
+      "hex": "#ECA900",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "space-dark-green",
+      "name": "Space Dark Green",
+      "hex": "#012B21",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "space-green",
+      "name": "Space Green",
+      "hex": "#008043",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "space-grey",
+      "name": "Space Grey",
+      "hex": "#3C3F4E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "space-magenta",
+      "name": "Space Magenta",
+      "hex": "#9E1662",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "space-red",
+      "name": "Space Red",
+      "hex": "#D1503A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "space-yellow",
+      "name": "Space Yellow",
+      "hex": "#DB7D01",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "spectral-blue",
+      "name": "Spectral Blue",
+      "hex": "#034A50",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "spectral-green",
+      "name": "Spectral Green",
+      "hex": "#228F3E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "spectrum-blue",
+      "name": "Spectrum Blue",
+      "hex": "#A5B8BC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "splittermuster-base",
+      "name": "Splittermuster Base",
+      "hex": "#756C45",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "splittermuster-green-spots",
+      "name": "Splittermuster Green Spots",
+      "hex": "#303E27",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "standard-rust",
+      "name": "Standard Rust",
+      "hex": "#7F2500",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "star-blue",
+      "name": "Star Blue",
+      "hex": "#003954",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "strong-dark-blue",
+      "name": "Strong Dark Blue",
+      "hex": "#08101B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "strong-grey",
+      "name": "Strong Grey",
+      "hex": "#2D2F3C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "sun-red",
+      "name": "Sun Red",
+      "hex": "#E04D3B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sunny-skin-tone",
+      "name": "Sunny Skin Tone",
+      "hex": "#EDA968",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "tan-earth",
+      "name": "Tan Earth",
+      "hex": "#7C5B32",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "tan-yellow",
+      "name": "Tan Yellow",
+      "hex": "#CF9647",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "tenebrous-grey",
+      "name": "Tenebrous Grey",
+      "hex": "#232122",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "toad-green",
+      "name": "Toad Green",
+      "hex": "#195226",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "turquoise",
+      "name": "Turquoise",
+      "hex": "#004A4D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "turquoise-blue",
+      "name": "Turquoise Blue",
+      "hex": "#0077A1",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "turquoise-green",
+      "name": "Turquoise Green",
+      "hex": "#008884",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ultramarine",
+      "name": "Ultramarine",
+      "hex": "#25367B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ultramarine-blue",
+      "name": "Ultramarine Blue",
+      "hex": "#364E8E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "us-army-helo-drab-fs-34031",
+      "name": "Us Army Helo Drab Fs 34031",
+      "hex": "#464742",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "us-dark-green",
+      "name": "Us Dark Green",
+      "hex": "#3E3B1C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "us-interior-yellow-green",
+      "name": "Us Interior Yellow Green",
+      "hex": "#868567",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "us-olive-base-uniform",
+      "name": "Us Olive Base Uniform",
+      "hex": "#544C1E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "us-olive-uniform",
+      "name": "Us Olive Uniform",
+      "hex": "#736A29",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "usmc-green-fs-34095",
+      "name": "Usmc Green Fs 34095",
+      "hex": "#595B1A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "usmc-sand-fs-33711",
+      "name": "Usmc Sand Fs 33711",
+      "hex": "#F8D092",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "vampire-flesh",
+      "name": "Vampire Flesh",
+      "hex": "#4B2B30",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "vampiric-flesh",
+      "name": "Vampiric Flesh",
+      "hex": "#C0B391",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "verdigris",
+      "name": "Verdigris",
+      "hex": "#5DA796",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "vermillion",
+      "name": "Vermillion",
+      "hex": "#AF2E19",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "violet-red",
+      "name": "Violet Red",
+      "hex": "#422A4E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "viscera-effect",
+      "name": "Viscera Effect",
+      "hex": "#B42F1B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "vivid-flesh",
+      "name": "Vivid Flesh",
+      "hex": "#B9391E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "vivid-green",
+      "name": "Vivid Green",
+      "hex": "#267631",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "volcanic-yellow",
+      "name": "Volcanic Yellow",
+      "hex": "#DD9E37",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "waffen-brown",
+      "name": "Waffen Brown",
+      "hex": "#634427",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "waffen-brown-grey",
+      "name": "Waffen Brown Grey",
+      "hex": "#4B3A30",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "waffen-green",
+      "name": "Waffen Green",
+      "hex": "#323F23",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "waffen-red-brown",
+      "name": "Waffen Red Brown",
+      "hex": "#4B2D25",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "warm-grey",
+      "name": "Warm Grey",
+      "hex": "#A3A091",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "warm-orange",
+      "name": "Warm Orange",
+      "hex": "#F6A201",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "warm-yellow",
+      "name": "Warm Yellow",
+      "hex": "#DE8B00",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "washable-white-paint",
+      "name": "Washable White Paint",
+      "hex": "#FFFFFF",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "white",
+      "name": "White",
+      "hex": "#FFFFFF",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "white-grey",
+      "name": "White Grey",
+      "hex": "#E4E4E4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "white-shadow",
+      "name": "White Shadow",
+      "hex": "#CACACA",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "wine-red",
+      "name": "Wine Red",
+      "hex": "#691610",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "winter-grey",
+      "name": "Winter Grey",
+      "hex": "#203C47",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "wood",
+      "name": "Wood",
+      "hex": "#391A05",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "wood-base",
+      "name": "Wood Base",
+      "hex": "#A59468",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wood-brown",
+      "name": "Wood Brown",
+      "hex": "#60433F",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "woodgrain",
+      "name": "Woodgrain",
+      "hex": "#541B14",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "wwi-british-khaki-brown-base",
+      "name": "Wwi British Khaki Brown Base",
+      "hex": "#52412D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-french-artillery-grey",
+      "name": "Wwi French Artillery Grey",
+      "hex": "#545D6C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-french-brown",
+      "name": "Wwi French Brown",
+      "hex": "#6E3E28",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-french-green-1",
+      "name": "Wwi French Green 1",
+      "hex": "#373F2A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-french-green-2",
+      "name": "Wwi French Green 2",
+      "hex": "#2A281C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-french-milky-coffee",
+      "name": "Wwi French Milky Coffee",
+      "hex": "#9B7C4D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-german-dark-green",
+      "name": "Wwi German Dark Green",
+      "hex": "#334630",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-german-fokker-grey",
+      "name": "Wwi German Fokker Grey",
+      "hex": "#7A8C7C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-german-light-blue",
+      "name": "Wwi German Light Blue",
+      "hex": "#C8DEEC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-german-light-green",
+      "name": "Wwi German Light Green",
+      "hex": "#72935C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-german-lilac",
+      "name": "Wwi German Lilac",
+      "hex": "#B193AF",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-german-mauve",
+      "name": "Wwi German Mauve",
+      "hex": "#816780",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wwi-german-red-brown",
+      "name": "Wwi German Red Brown",
+      "hex": "#673512",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "yellow",
+      "name": "Yellow",
+      "hex": "#FDCB36",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "zinc-chromate-yellow",
+      "name": "Zinc Chromate Yellow",
+      "hex": "#E2D000",
+      "codeType": "catalogue"
+    }
+  ]
+}

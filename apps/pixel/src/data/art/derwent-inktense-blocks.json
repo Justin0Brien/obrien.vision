@@ -1,0 +1,805 @@
+{
+  "id": "derwent-inktense-blocks",
+  "brand": "Derwent",
+  "name": "Inktense Blocks",
+  "medium": "water-soluble",
+  "provenance": {
+    "url": "https://media.accobrandspartner.com/a/561984",
+    "method": "Manufacturer chart; median sRGB of printed swatches (digital approximation)",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "1210",
+      "name": "Dark Aquamarine",
+      "hex": "#314E7D",
+      "productCode": "2302061",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1215",
+      "name": "Turquoise",
+      "hex": "#409FC2",
+      "productCode": "2302062",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1230",
+      "name": "Mallard Green",
+      "hex": "#356389",
+      "productCode": "2302063",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1220",
+      "name": "Green Aquamarine",
+      "hex": "#417E91",
+      "productCode": "2302064",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1300",
+      "name": "Teal Green",
+      "hex": "#408086",
+      "productCode": "2300430",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1310",
+      "name": "Iron Green",
+      "hex": "#304653",
+      "productCode": "2302065",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1320",
+      "name": "Ionian Green",
+      "hex": "#364E4E",
+      "productCode": "2300431",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1330",
+      "name": "Vivid Green",
+      "hex": "#4B8D74",
+      "productCode": "2302066",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1400",
+      "name": "Apple Green",
+      "hex": "#83BF69",
+      "productCode": "2300432",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1500",
+      "name": "Field Green",
+      "hex": "#4B6C57",
+      "productCode": "2300433",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1510",
+      "name": "Beech Green",
+      "hex": "#3C5951",
+      "productCode": "2302067",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1520",
+      "name": "Hooker's Green",
+      "hex": "#487759",
+      "productCode": "2302068",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1530",
+      "name": "Felt Green",
+      "hex": "#4B6D57",
+      "productCode": "2302069",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1540",
+      "name": "Light Olive",
+      "hex": "#4A5852",
+      "productCode": "2302070",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1550",
+      "name": "Spring Green",
+      "hex": "#628359",
+      "productCode": "2302071",
+      "lightfastness": "Blue Wool 6",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1560",
+      "name": "Fern",
+      "hex": "#7F9060",
+      "productCode": "2302072",
+      "lightfastness": "Blue Wool 6",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1600",
+      "name": "Leaf Green",
+      "hex": "#4D574F",
+      "productCode": "2300434",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1700",
+      "name": "Mustard",
+      "hex": "#B58D5F",
+      "productCode": "2300435",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1710",
+      "name": "Amber",
+      "hex": "#8E7459",
+      "productCode": "2302073",
+      "lightfastness": "Blue Wool 3",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1720",
+      "name": "Tan",
+      "hex": "#937758",
+      "productCode": "2302074",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1730",
+      "name": "Oak",
+      "hex": "#555950",
+      "productCode": "2302075",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1740",
+      "name": "Saddle Brown",
+      "hex": "#806855",
+      "productCode": "2302076",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1800",
+      "name": "Baked Earth",
+      "hex": "#A86D57",
+      "productCode": "2300436",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1900",
+      "name": "Willow",
+      "hex": "#8A6654",
+      "productCode": "2300437",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1910",
+      "name": "Red Oxide",
+      "hex": "#7C4D48",
+      "productCode": "2302077",
+      "lightfastness": "Blue Wool 3",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1920",
+      "name": "Madder Brown",
+      "hex": "#4B4445",
+      "productCode": "2302078",
+      "lightfastness": "Blue Wool 6",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "1930",
+      "name": "Dark Chocolate",
+      "hex": "#3B4247",
+      "productCode": "2302079",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "2000",
+      "name": "Bark",
+      "hex": "#3A4649",
+      "productCode": "2300438",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "2010",
+      "name": "Sepia Ink",
+      "hex": "#A76D57",
+      "productCode": "2302080",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "2020",
+      "name": "Indian Ink",
+      "hex": "#344145",
+      "productCode": "2302081",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "2030",
+      "name": "Chinese Ink",
+      "hex": "#313D42",
+      "productCode": "2302082",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "2100",
+      "name": "Charcoal Grey",
+      "hex": "#38474E",
+      "productCode": "2300439",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "2110",
+      "name": "Payne's Grey",
+      "hex": "#374857",
+      "productCode": "2302083",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "2120",
+      "name": "Neutral Grey",
+      "hex": "#344149",
+      "productCode": "2302084",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "2200",
+      "name": "Ink Black",
+      "hex": "#334046",
+      "productCode": "2300440",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "2300",
+      "name": "Antique White",
+      "hex": "#FFFFFF",
+      "productCode": "2300441",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0200",
+      "name": "Sun Yellow",
+      "hex": "#EFEA82",
+      "productCode": "2300419",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0100",
+      "name": "Sherbert Lemon",
+      "hex": "#FBEF82",
+      "productCode": "2300418",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0210",
+      "name": "Cadmium Lemon",
+      "hex": "#FBE67D",
+      "productCode": "2302037",
+      "lightfastness": "Blue Wool 6",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0220",
+      "name": "Sicilian Yellow",
+      "hex": "#F7CF91",
+      "productCode": "2302038",
+      "lightfastness": "Blue Wool 5",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0230",
+      "name": "Golden Yellow",
+      "hex": "#F4B36B",
+      "productCode": "2302039",
+      "lightfastness": "Blue Wool 5",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0240",
+      "name": "Sienna Gold",
+      "hex": "#EB9768",
+      "productCode": "2302040",
+      "lightfastness": "Blue Wool 5",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0250",
+      "name": "Cadmium Orange",
+      "hex": "#F19262",
+      "productCode": "2302041",
+      "lightfastness": "Blue Wool 5",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0260",
+      "name": "Burnt Orange",
+      "hex": "#B96E52",
+      "productCode": "2302042",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0300",
+      "name": "Tangerine",
+      "hex": "#EC7B59",
+      "productCode": "2300420",
+      "lightfastness": "Blue Wool 5",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0310",
+      "name": "Mid Vermilion",
+      "hex": "#DC7967",
+      "productCode": "2302043",
+      "lightfastness": "Blue Wool 4",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0320",
+      "name": "Scarlet Pink",
+      "hex": "#E46854",
+      "productCode": "2302044",
+      "lightfastness": "Blue Wool 5",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0400",
+      "name": "Poppy Red",
+      "hex": "#DA594B",
+      "productCode": "2300421",
+      "lightfastness": "Blue Wool 4",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0410",
+      "name": "Hot Red",
+      "hex": "#C75449",
+      "productCode": "2302045",
+      "lightfastness": "Blue Wool 4",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0500",
+      "name": "Chilli Red",
+      "hex": "#A94E47",
+      "productCode": "2300422",
+      "lightfastness": "Blue Wool 3",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0510",
+      "name": "Cherry",
+      "hex": "#B04D46",
+      "productCode": "2302046",
+      "lightfastness": "Blue Wool 2",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0520",
+      "name": "Carmine Pink",
+      "hex": "#BF595D",
+      "productCode": "2302047",
+      "lightfastness": "Blue Wool 2",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0530",
+      "name": "Crimson",
+      "hex": "#A14B50",
+      "productCode": "2302048",
+      "lightfastness": "Blue Wool 1",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0600",
+      "name": "Shiraz",
+      "hex": "#584648",
+      "productCode": "2300423",
+      "lightfastness": "Blue Wool 6",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0610",
+      "name": "Red Violet",
+      "hex": "#7F4959",
+      "productCode": "2302049",
+      "lightfastness": "Blue Wool 4",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0700",
+      "name": "Fuchsia",
+      "hex": "#BC5A7B",
+      "productCode": "2300424",
+      "lightfastness": "Blue Wool 4",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0710",
+      "name": "Deep Rose",
+      "hex": "#8F4B5E",
+      "productCode": "2302050",
+      "lightfastness": "Blue Wool 3",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0720",
+      "name": "Thistle",
+      "hex": "#815479",
+      "productCode": "2302051",
+      "lightfastness": "Blue Wool 3",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0730",
+      "name": "Dusky Pink",
+      "hex": "#3C4048",
+      "productCode": "2302052",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0740",
+      "name": "Mauve",
+      "hex": "#4C4461",
+      "productCode": "2302053",
+      "lightfastness": "Blue Wool 5",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0750",
+      "name": "Dark Purple",
+      "hex": "#4D4462",
+      "productCode": "2302054",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0760",
+      "name": "Deep Violet",
+      "hex": "#39415B",
+      "productCode": "2302055",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0800",
+      "name": "Violet",
+      "hex": "#434F75",
+      "productCode": "2300425",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0810",
+      "name": "Lagoon",
+      "hex": "#354278",
+      "productCode": "2302056",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0820",
+      "name": "Peacock Blue",
+      "hex": "#323B66",
+      "productCode": "2302057",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0830",
+      "name": "Navy Blue",
+      "hex": "#364661",
+      "productCode": "2302058",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0840",
+      "name": "Iron Blue",
+      "hex": "#33465E",
+      "productCode": "2302059",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        36,
+        72
+      ]
+    },
+    {
+      "code": "0850",
+      "name": "Deep Blue",
+      "hex": "#324B8D",
+      "productCode": "2302060",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        72
+      ]
+    },
+    {
+      "code": "0900",
+      "name": "Iris Blue",
+      "hex": "#5B8BC8",
+      "productCode": "2300426",
+      "lightfastness": "Blue Wool 7",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1000",
+      "name": "Bright Blue",
+      "hex": "#3761A6",
+      "productCode": "2300427",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1100",
+      "name": "Deep Indigo",
+      "hex": "#34465A",
+      "productCode": "2300428",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    },
+    {
+      "code": "1200",
+      "name": "Sea Blue",
+      "hex": "#335990",
+      "productCode": "2300429",
+      "lightfastness": "Blue Wool 8",
+      "setSizes": [
+        12,
+        24,
+        36,
+        72
+      ]
+    }
+  ]
+}

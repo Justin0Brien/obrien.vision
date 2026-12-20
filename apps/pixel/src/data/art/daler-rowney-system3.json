@@ -1,0 +1,153 @@
+{
+  "id": "daler-rowney-system3",
+  "brand": "Daler-Rowney",
+  "name": "System 3",
+  "medium": "acrylic",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "6",
+      "name": "Zinc Mixing White",
+      "hex": "#F7FAF5"
+    },
+    {
+      "code": "9",
+      "name": "Titanium White",
+      "hex": "#FBFBF6"
+    },
+    {
+      "code": "24",
+      "name": "Buff Titanium",
+      "hex": "#D5C3A1"
+    },
+    {
+      "code": "36",
+      "name": "Mars Black",
+      "hex": "#333132"
+    },
+    {
+      "code": "40",
+      "name": "Process Black",
+      "hex": "#313131"
+    },
+    {
+      "code": "110",
+      "name": "Cobalt Blue (hue)",
+      "hex": "#2B5BC0"
+    },
+    {
+      "code": "112",
+      "name": "Coeruleum Blue (hue)",
+      "hex": "#006DA1"
+    },
+    {
+      "code": "123",
+      "name": "Ultramarine",
+      "hex": "#333050"
+    },
+    {
+      "code": "134",
+      "name": "Prussian Blue (hue)",
+      "hex": "#2E2E3C"
+    },
+    {
+      "code": "142",
+      "name": "Phthalo Blue",
+      "hex": "#312D51"
+    },
+    {
+      "code": "221",
+      "name": "Burnt Sienna",
+      "hex": "#7B3E33"
+    },
+    {
+      "code": "223",
+      "name": "Burnt Umber",
+      "hex": "#4B3C37"
+    },
+    {
+      "code": "247",
+      "name": "Raw Umber",
+      "hex": "#433C37"
+    },
+    {
+      "code": "352",
+      "name": "Hooker’s Green",
+      "hex": "#2E3E34"
+    },
+    {
+      "code": "361",
+      "name": "Phthalo Green",
+      "hex": "#263A3A"
+    },
+    {
+      "code": "367",
+      "name": "Oxide of Chromium Green",
+      "hex": "#51754C"
+    },
+    {
+      "code": "375",
+      "name": "Sap Green",
+      "hex": "#2A4B31"
+    },
+    {
+      "code": "408",
+      "name": "Deep Violet",
+      "hex": "#393335"
+    },
+    {
+      "code": "412",
+      "name": "Process Magenta",
+      "hex": "#8A2F44"
+    },
+    {
+      "code": "503",
+      "name": "Cadmium Red (hue)",
+      "hex": "#BD2D2C"
+    },
+    {
+      "code": "504",
+      "name": "CadmiumRedDeep",
+      "hex": "#9F2B2C"
+    },
+    {
+      "code": "588",
+      "name": "Vermilion (hue)",
+      "hex": "#D22D25"
+    },
+    {
+      "code": "618",
+      "name": "Cadmium Yellow D Hue",
+      "hex": "#EE8B00"
+    },
+    {
+      "code": "619",
+      "name": "Cadmium Orange (hue)",
+      "hex": "#E34725"
+    },
+    {
+      "code": "651",
+      "name": "Lemon Yellow",
+      "hex": "#F1DE00"
+    },
+    {
+      "code": "663",
+      "name": "Yellow Ochre",
+      "hex": "#BD893E"
+    },
+    {
+      "code": "667",
+      "name": "Raw Sienna",
+      "hex": "#A3693B"
+    },
+    {
+      "code": "675",
+      "name": "Process Yellow",
+      "hex": "#FED000"
+    }
+  ]
+}

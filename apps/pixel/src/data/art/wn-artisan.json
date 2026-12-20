@@ -1,0 +1,173 @@
+{
+  "id": "wn-artisan",
+  "brand": "Winsor & Newton",
+  "name": "Artisan",
+  "medium": "oil",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "74",
+      "name": "Burnt Sienna",
+      "hex": "#3A160E"
+    },
+    {
+      "code": "76",
+      "name": "Burnt Umber",
+      "hex": "#321B0F"
+    },
+    {
+      "code": "90",
+      "name": "Cadmium Orange Hue",
+      "hex": "#DD3F00"
+    },
+    {
+      "code": "98",
+      "name": "Cadmium Red Deep Hue",
+      "hex": "#AB0005"
+    },
+    {
+      "code": "99",
+      "name": "Cadmium Red Medium",
+      "hex": "#DD3F00"
+    },
+    {
+      "code": "100",
+      "name": "Cadmium Red Light",
+      "hex": "#E52A00"
+    },
+    {
+      "code": "104",
+      "name": "Cadmium Red Dark",
+      "hex": "#A60009"
+    },
+    {
+      "code": "109",
+      "name": "Cadmium Yellow Hue",
+      "hex": "#FF8B00"
+    },
+    {
+      "code": "113",
+      "name": "Cadmium Yellow Light",
+      "hex": "#FFC200"
+    },
+    {
+      "code": "116",
+      "name": "Cadmium Yellow Medium",
+      "hex": "#FFA100"
+    },
+    {
+      "code": "137",
+      "name": "Cerulean Blue",
+      "hex": "#006166"
+    },
+    {
+      "code": "138",
+      "name": "Cerulean Blue Hue",
+      "hex": "#004A5B"
+    },
+    {
+      "code": "178",
+      "name": "Cobalt Blue",
+      "hex": "#002747"
+    },
+    {
+      "code": "229",
+      "name": "Dioxazine Purple",
+      "hex": "#150F11"
+    },
+    {
+      "code": "263",
+      "name": "French Ultramarine",
+      "hex": "#080820"
+    },
+    {
+      "code": "331",
+      "name": "Ivory Black",
+      "hex": "#1B1C1C"
+    },
+    {
+      "code": "337",
+      "name": "Lamp Black",
+      "hex": "#151514"
+    },
+    {
+      "code": "346",
+      "name": "Lemon Yellow",
+      "hex": "#EFAD00"
+    },
+    {
+      "code": "380",
+      "name": "Magenta",
+      "hex": "#620420"
+    },
+    {
+      "code": "468",
+      "name": "Permanent Alizarin Crimson",
+      "hex": "#4A0110"
+    },
+    {
+      "code": "502",
+      "name": "Permanent Rose",
+      "hex": "#820018"
+    },
+    {
+      "code": "503",
+      "name": "Permanent Sap Green",
+      "hex": "#1C2A0A"
+    },
+    {
+      "code": "514",
+      "name": "Phthalo Blue (Red Shade)",
+      "hex": "#110C25"
+    },
+    {
+      "code": "521",
+      "name": "Phthalo Green (Yellow Shade)",
+      "hex": "#002018"
+    },
+    {
+      "code": "522",
+      "name": "Phthalo Green (Blue Shade)",
+      "hex": "#031A21"
+    },
+    {
+      "code": "538",
+      "name": "Prussian Blue",
+      "hex": "#0F0B0B"
+    },
+    {
+      "code": "552",
+      "name": "Raw Sienna",
+      "hex": "#754611"
+    },
+    {
+      "code": "554",
+      "name": "Raw Umber",
+      "hex": "#251A14"
+    },
+    {
+      "code": "644",
+      "name": "Titanium White",
+      "hex": "#F9F5EA"
+    },
+    {
+      "code": "692",
+      "name": "Viridian",
+      "hex": "#003528"
+    },
+    {
+      "code": "744",
+      "name": "Yellow Ochre",
+      "hex": "#BB8012"
+    },
+    {
+      "code": "748",
+      "name": "Zinc White (Mixing White)",
+      "hex": "#FAF2DE"
+    }
+  ]
+}

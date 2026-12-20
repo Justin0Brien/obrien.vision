@@ -1,5 +1,20 @@
 # Verification
 
+## Web art media and mixing — 20 December 2026
+
+- **Scope:** web app only. The native iPhone source and its original reference resources were not changed. Changes are also integrated in `obrien.vision/apps/pixel`, preserving that copy's `/pixel` asset base and service-worker scope.
+- **Automated checks:** all 52 tests pass in both web copies. Coverage includes the existing colour science, naming, sampling and gesture cases, plus catalogue validity/unique identifiers, a known Spectral.js yellow/blue result, practical inverse recipes, third-colour refinement, retained simpler alternatives, owned/medium filtering, transparent washes over dark paper, CSV parsing, import validation and preference recovery.
+- **Builds:** standalone production build, embedded Pixel build and the full Astro website build pass. Non-blocking size notices cover the bundled colour catalogue and existing HEIC decoder. The embedded font URLs resolve successfully at runtime; Astro retains its unrelated schema-script hint.
+- **Reproducibility:** all 40 added catalogue JSON files rebuild byte-identically from the retained source snapshots. The standalone and embedded web sources match except for their existing hosting adaptations. The catalogue has 7,863 references across 43 ranges; special finishes are retained but excluded from automatic suggestions.
+- **Browser workflow (Chromium):** medium/range selection, pigment/opacity/permanence readouts, two/three-colour recipes, fewest-colours ordering, live crosshair refresh, paper choices, no-close-recipe notices, recipe saving and CSV export work. The CSV was independently parsed: all rows have the expected 13 columns, including the recipe and medium.
+- **Kit/import:** an owned three-paint kit survives reload, filters single matches and recipe ingredients, and stays empty when changing to an unowned medium. Invalid palette JSON shows an actionable error. A quoted-name CSV imports into acrylic gouache, preserves pigment metadata and continues matching/mixing after reload.
+- **Paper/model:** warm-cream paper changes the predicted wash; transparent washes on black paper do not claim a light-grey target can be reached. Digital approximations and the limited shortlist are described in the app and research notes.
+- **Layout/accessibility:** headed Chromium was positioned on the built-in Retina display before visual inspection. Collapsed phone, expanded recipes, 390×844, 320×568 and 844×390 layouts have no horizontal document overflow. WCAG A/AA axe scans of expanded recipes and the production website report zero violations after giving the ratio bars an appropriate image role. This is automated checking, not full accessibility certification.
+- **Production/offline:** the standalone preview and Wrangler's actual website routing at `/pixel` both calculate recipes after a network-disabled reload. The website returns its expected no-index and service-worker-allowed headers, resolves fonts and worker bundles under `/pixel/`, and registers the worker with `/pixel` scope. Browser artifacts and exported fixtures are under ignored `output/playwright/art-*` paths. These are the pre-deployment checks. Production releases follow the Git-backed Cloudflare Workers build from main.
+
+These checks use digital references and browser emulation. Physical pencil/paint behaviour, a measured pigment gamut, physical-device performance and a future native iPhone port remain outside this web update.
+
+
 ## Interaction and colour naming update — 19 December 2026
 
 - `npm test`: 40 passing tests, including off-centre picking/panning, edge and one-pixel image geometry, preserving source pixels through zoom/Fit/resize, three independent naming libraries, and broad colour families. The same 40 tests pass in the website copy under `apps/pixel/`.

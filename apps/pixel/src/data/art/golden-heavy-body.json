@@ -1,0 +1,188 @@
+{
+  "id": "golden-heavy-body",
+  "brand": "Golden",
+  "name": "Heavy Body",
+  "medium": "acrylic",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "1010",
+      "name": "Bone Black",
+      "hex": "#232224"
+    },
+    {
+      "code": "1020",
+      "name": "Burnt Sienna",
+      "hex": "#703E35"
+    },
+    {
+      "code": "1030",
+      "name": "Burnt Umber",
+      "hex": "#463836"
+    },
+    {
+      "code": "1040",
+      "name": "Carbon Black",
+      "hex": "#1E1D1F"
+    },
+    {
+      "code": "1050",
+      "name": "Cerulean Blue Chromium",
+      "hex": "#005598"
+    },
+    {
+      "code": "1060",
+      "name": "Chromium Oxide Green",
+      "hex": "#4C6A43"
+    },
+    {
+      "code": "1070",
+      "name": "C.P. Cadmium Orange",
+      "hex": "#FF6300"
+    },
+    {
+      "code": "1090",
+      "name": "C.P. Cadmium Red Light",
+      "hex": "#E32810"
+    },
+    {
+      "code": "1100",
+      "name": "C.P. Cadmium Red Medium",
+      "hex": "#B90520"
+    },
+    {
+      "code": "1130",
+      "name": "C.P. Cadmium Yellow Med",
+      "hex": "#FFC800"
+    },
+    {
+      "code": "1135",
+      "name": "C.P. Cadmium Yellow Primrose",
+      "hex": "#F9E714"
+    },
+    {
+      "code": "1140",
+      "name": "Cobalt Blue",
+      "hex": "#0832A0"
+    },
+    {
+      "code": "1147",
+      "name": "Diarylide Yellow",
+      "hex": "#FFA200"
+    },
+    {
+      "code": "1150",
+      "name": "Dioxazine Purple",
+      "hex": "#191113"
+    },
+    {
+      "code": "1180",
+      "name": "Hansa Yellow Light",
+      "hex": "#FAE200"
+    },
+    {
+      "code": "1225",
+      "name": "Nickel Azo Yellow",
+      "hex": "#7E5D09"
+    },
+    {
+      "code": "1255",
+      "name": "Phthalo Blue / G.S.",
+      "hex": "#10033E"
+    },
+    {
+      "code": "1270",
+      "name": "Phthalo Green / B.S.",
+      "hex": "#001F29"
+    },
+    {
+      "code": "1275",
+      "name": "Phthalo Green / Y.S.",
+      "hex": "#001F1B"
+    },
+    {
+      "code": "1276",
+      "name": "Pyrrole Orange",
+      "hex": "#EF3D00"
+    },
+    {
+      "code": "1277",
+      "name": "Pyrrole Red",
+      "hex": "#BB0000"
+    },
+    {
+      "code": "1305",
+      "name": "Quinacridone Magenta",
+      "hex": "#5A0025"
+    },
+    {
+      "code": "1310",
+      "name": "Quinacridone Red",
+      "hex": "#960025"
+    },
+    {
+      "code": "1340",
+      "name": "Raw Sienna",
+      "hex": "#9D6734"
+    },
+    {
+      "code": "1350",
+      "name": "Raw Umber",
+      "hex": "#403836"
+    },
+    {
+      "code": "1360",
+      "name": "Red Oxide",
+      "hex": "#843529"
+    },
+    {
+      "code": "1370",
+      "name": "Titan Buff",
+      "hex": "#E1CDBA"
+    },
+    {
+      "code": "1380",
+      "name": "Titanium White",
+      "hex": "#FFF7FF"
+    },
+    {
+      "code": "1400",
+      "name": "Ultramarine Blue",
+      "hex": "#322F4B"
+    },
+    {
+      "code": "1401",
+      "name": "Ultramarine Violet",
+      "hex": "#362F4B"
+    },
+    {
+      "code": "1407",
+      "name": "Yellow Ochre",
+      "hex": "#BA7C33"
+    },
+    {
+      "code": "1445",
+      "name": "Natural Gray N5",
+      "hex": "#78747A"
+    },
+    {
+      "code": "1500",
+      "name": "Primary Cyan",
+      "hex": "#003F82"
+    },
+    {
+      "code": "1510",
+      "name": "Primary Magenta",
+      "hex": "#A91A31"
+    },
+    {
+      "code": "1530",
+      "name": "Primary Yellow",
+      "hex": "#FFD700"
+    }
+  ]
+}

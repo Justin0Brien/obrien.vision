@@ -1,0 +1,233 @@
+{
+  "id": "grumbacher-pretested",
+  "brand": "Grumbacher",
+  "name": "Pre-Tested Professional Oil",
+  "medium": "oil",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "1",
+      "name": "Alizarin Crimson",
+      "hex": "#46151C"
+    },
+    {
+      "code": "23",
+      "name": "Burnt Sienna",
+      "hex": "#612E24"
+    },
+    {
+      "code": "24",
+      "name": "Burnt Umber",
+      "hex": "#2F251F"
+    },
+    {
+      "code": "25",
+      "name": "Cadmium Orange Medium",
+      "hex": "#E16200"
+    },
+    {
+      "code": "26",
+      "name": "Cadmium Red Deep",
+      "hex": "#90061E"
+    },
+    {
+      "code": "27",
+      "name": "Cadmium Red Light",
+      "hex": "#DA2217"
+    },
+    {
+      "code": "29",
+      "name": "Cadmium Red Medium",
+      "hex": "#A9061E"
+    },
+    {
+      "code": "30",
+      "name": "Cadmium Red",
+      "hex": "#C41924"
+    },
+    {
+      "code": "31",
+      "name": "Cadmium Yellow Deep",
+      "hex": "#FF9100"
+    },
+    {
+      "code": "33",
+      "name": "Cadmium Yellow Light",
+      "hex": "#FFC200"
+    },
+    {
+      "code": "34",
+      "name": "Cadmium Yellow Medium",
+      "hex": "#FFA300"
+    },
+    {
+      "code": "36",
+      "name": "Cadmium Yellow Pale",
+      "hex": "#FCDB00"
+    },
+    {
+      "code": "40",
+      "name": "Cerulean Blue",
+      "hex": "#005071"
+    },
+    {
+      "code": "48",
+      "name": "Chromium Oxide Green",
+      "hex": "#40653B"
+    },
+    {
+      "code": "49",
+      "name": "Cobalt Blue",
+      "hex": "#16336E"
+    },
+    {
+      "code": "51",
+      "name": "Cobalt Rose",
+      "hex": "#673549"
+    },
+    {
+      "code": "60",
+      "name": "Diarylide Yellow",
+      "hex": "#FF8F00"
+    },
+    {
+      "code": "61",
+      "name": "Dioxazine Purple",
+      "hex": "#2C2A2C"
+    },
+    {
+      "code": "76",
+      "name": "French Ultramarine Blue",
+      "hex": "#101026"
+    },
+    {
+      "code": "95",
+      "name": "Grumbacher Red",
+      "hex": "#C11409"
+    },
+    {
+      "code": "102",
+      "name": "Hansa Yellow",
+      "hex": "#F4BE00"
+    },
+    {
+      "code": "109",
+      "name": "Indanthrone Blue",
+      "hex": "#1A141C"
+    },
+    {
+      "code": "115",
+      "name": "Ivory Black",
+      "hex": "#222324"
+    },
+    {
+      "code": "160",
+      "name": "Permanent Blue",
+      "hex": "#191A2E"
+    },
+    {
+      "code": "166",
+      "name": "Prussian Green",
+      "hex": "#2B4619"
+    },
+    {
+      "code": "168",
+      "name": "Prussian Blue",
+      "hex": "#170F0C"
+    },
+    {
+      "code": "170",
+      "name": "Quinacridone Red",
+      "hex": "#9E0B25"
+    },
+    {
+      "code": "171",
+      "name": "Raw Sienna",
+      "hex": "#975C29"
+    },
+    {
+      "code": "172",
+      "name": "Raw Umber",
+      "hex": "#342D26"
+    },
+    {
+      "code": "200",
+      "name": "Superba White",
+      "hex": "#FDF9E4"
+    },
+    {
+      "code": "203",
+      "name": "Thalo Blue",
+      "hex": "#1B0F36"
+    },
+    {
+      "code": "205",
+      "name": "Thalo Green (Blue Shade)",
+      "hex": "#001C24"
+    },
+    {
+      "code": "208",
+      "name": "Thalo Red Rose",
+      "hex": "#841020"
+    },
+    {
+      "code": "211",
+      "name": "Thio Violet",
+      "hex": "#561D29"
+    },
+    {
+      "code": "218",
+      "name": "Unbleached Titanium White",
+      "hex": "#BFAD8D"
+    },
+    {
+      "code": "232",
+      "name": "Viridian",
+      "hex": "#00382C"
+    },
+    {
+      "code": "244",
+      "name": "Yellow Ochre",
+      "hex": "#B57C29"
+    },
+    {
+      "code": "306",
+      "name": "Thalo® Green Yellow Shade",
+      "hex": "#002C27"
+    },
+    {
+      "code": "309",
+      "name": "Cobalt Turquoise",
+      "hex": "#00959A"
+    },
+    {
+      "code": "310",
+      "name": "Cobalt Blue Deep",
+      "hex": "#032F60"
+    },
+    {
+      "code": "311",
+      "name": "Bismuth Yellow",
+      "hex": "#FEE200"
+    },
+    {
+      "code": "312",
+      "name": "Pyrrole Red",
+      "hex": "#D21918"
+    },
+    {
+      "code": "315",
+      "name": "Perylene Red",
+      "hex": "#740616"
+    },
+    {
+      "code": "21211",
+      "name": "Titanium White",
+      "hex": "#FDFBF1"
+    }
+  ]
+}

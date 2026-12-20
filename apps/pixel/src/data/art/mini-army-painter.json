@@ -1,0 +1,2657 @@
+{
+  "id": "mini-army-painter",
+  "brand": "The Army Painter",
+  "name": "Miniature acrylics",
+  "medium": "miniature",
+  "provenance": {
+    "url": "https://github.com/ArturSkowronski/minipainter",
+    "method": "Artur Skowronski / minipainter (MIT), community RGB catalogue; entries without manufacturer codes use catalogue identifiers",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "absolution-green",
+      "name": "Absolution Green",
+      "hex": "#0B4620",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "abyssal-blue",
+      "name": "Abyssal Blue",
+      "hex": "#1A2846",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "aegis-aqua",
+      "name": "Aegis Aqua",
+      "hex": "#3AB3D4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "afterglow",
+      "name": "Afterglow",
+      "hex": "#C6E580",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "agate-skin",
+      "name": "Agate Skin",
+      "hex": "#ECD4C0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "aged-hide",
+      "name": "Aged Hide",
+      "hex": "#DC6C4E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "airbrush-medium",
+      "name": "Airbrush Medium",
+      "hex": "#D0D0D0",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "algae-green",
+      "name": "Algae Green",
+      "hex": "#98AE52",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "alien-purple",
+      "name": "Alien Purple",
+      "hex": "#6A2A6C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "alpha-blue",
+      "name": "Alpha Blue",
+      "hex": "#667EBE",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "amber-skin",
+      "name": "Amber Skin",
+      "hex": "#8C7068",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "amulet-aqua",
+      "name": "Amulet Aqua",
+      "hex": "#7DD0C4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ancient-honey",
+      "name": "Ancient Honey",
+      "hex": "#F4C202",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ancient-stone",
+      "name": "Ancient Stone",
+      "hex": "#DCD5BC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "angel-green",
+      "name": "Angel Green",
+      "hex": "#2F6F3F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "angelic-red",
+      "name": "Angelic Red",
+      "hex": "#A41A1A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "anti-shine-matt-varnish",
+      "name": "Anti-Shine Matt Varnish",
+      "hex": "#D6D6D6",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "aqua-alchemy",
+      "name": "Aqua Alchemy",
+      "hex": "#38B8A8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "aquamarine",
+      "name": "Aquamarine",
+      "hex": "#6DC7C1",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "archangel-red",
+      "name": "Archangel Red",
+      "hex": "#E82915",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "arctic-gem",
+      "name": "Arctic Gem",
+      "hex": "#1195D3",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "army-green",
+      "name": "Army Green",
+      "hex": "#4E6B3A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ash-grey",
+      "name": "Ash Grey",
+      "hex": "#B7B8B3",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ashen-stone",
+      "name": "Ashen Stone",
+      "hex": "#8A8A82",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "augur-blue",
+      "name": "Augur Blue",
+      "hex": "#ABBFE2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "autumn-sage",
+      "name": "Autumn Sage",
+      "hex": "#788B75",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "aztec-gold",
+      "name": "Aztec Gold",
+      "hex": "#D5DD46",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "azure-magic",
+      "name": "Azure Magic",
+      "hex": "#2C5A57",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "barbarian-flesh",
+      "name": "Barbarian Flesh",
+      "hex": "#C97A58",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "baron-blue",
+      "name": "Baron Blue",
+      "hex": "#7D96CD",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "barren-dune",
+      "name": "Barren Dune",
+      "hex": "#C8B070",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "barren-yellow",
+      "name": "Barren Yellow",
+      "hex": "#9F6A1F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "basilisk-brown",
+      "name": "Basilisk Brown",
+      "hex": "#4A3A22",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "basilisk-red",
+      "name": "Basilisk Red",
+      "hex": "#701C18",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "battleship-grey",
+      "name": "Battleship Grey",
+      "hex": "#BACED7",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "beowulf-blue",
+      "name": "Beowulf Blue",
+      "hex": "#003E88",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "bleached-bone",
+      "name": "Bleached Bone",
+      "hex": "#EAE2C5",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "blinding-light",
+      "name": "Blinding Light",
+      "hex": "#FFFFFF",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "blood-chalice",
+      "name": "Blood Chalice",
+      "hex": "#BC4848",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "blood-red",
+      "name": "Blood Red",
+      "hex": "#6E1414",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "blue-flux",
+      "name": "Blue Flux",
+      "hex": "#BCE4F8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "blue-tone",
+      "name": "Blue Tone",
+      "hex": "#1A2A5A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "bogey-green",
+      "name": "Bogey Green",
+      "hex": "#95B067",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "bony-matter",
+      "name": "Bony Matter",
+      "hex": "#B79572",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "bony-spikes",
+      "name": "Bony Spikes",
+      "hex": "#E8E0C6",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "bootstrap-brown",
+      "name": "Bootstrap Brown",
+      "hex": "#5A4534",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "brainmatter-beige",
+      "name": "Brainmatter Beige",
+      "hex": "#D8C4A2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "brazen-copper",
+      "name": "Brazen Copper",
+      "hex": "#B6695B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "brethil-blush",
+      "name": "Brethil Blush",
+      "hex": "#DA9C5C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "brigade-grey",
+      "name": "Brigade Grey",
+      "hex": "#D0D1D3",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "brigandine-brown",
+      "name": "Brigandine Brown",
+      "hex": "#3E2E20",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "bright-gold",
+      "name": "Bright Gold",
+      "hex": "#E0B55A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "bright-red",
+      "name": "Bright Red",
+      "hex": "#EC583A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "bright-sapphire",
+      "name": "Bright Sapphire",
+      "hex": "#1E6FBF",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "broadsword-silver",
+      "name": "Broadsword Silver",
+      "hex": "#9C9E9E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "broodmother-purple",
+      "name": "Broodmother Purple",
+      "hex": "#2D2446",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "brownish-decay",
+      "name": "Brownish Decay",
+      "hex": "#635520",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "buffed-hide",
+      "name": "Buffed Hide",
+      "hex": "#C08A60",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "bullwhack-brown",
+      "name": "Bullwhack Brown",
+      "hex": "#A6724C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "burning-ore",
+      "name": "Burning Ore",
+      "hex": "#D04818",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "burnished-red",
+      "name": "Burnished Red",
+      "hex": "#643A2E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "burnt-moss",
+      "name": "Burnt Moss",
+      "hex": "#495C50",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "burnt-turf",
+      "name": "Burnt Turf",
+      "hex": "#8A7A4A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cadre-grey",
+      "name": "Cadre Grey",
+      "hex": "#9EAAAD",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "camo-cloak",
+      "name": "Camo Cloak",
+      "hex": "#5A6A3A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "camouflage-green",
+      "name": "Camouflage Green",
+      "hex": "#6A7A55",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "canopy-green",
+      "name": "Canopy Green",
+      "hex": "#B1C74B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "caribbean-ocean",
+      "name": "Caribbean Ocean",
+      "hex": "#00ACBE",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "carmine-dragon",
+      "name": "Carmine Dragon",
+      "hex": "#E82D5A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "carnelian-skin",
+      "name": "Carnelian Skin",
+      "hex": "#C49080",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "centaur-skin",
+      "name": "Centaur Skin",
+      "hex": "#8A5A36",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "chaotic-red",
+      "name": "Chaotic Red",
+      "hex": "#8C1F1F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "charming-chartreuse",
+      "name": "Charming Chartreuse",
+      "hex": "#D6DC33",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "charred-bone",
+      "name": "Charred Bone",
+      "hex": "#A58762",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "chimera-red",
+      "name": "Chimera Red",
+      "hex": "#6C2233",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cloudburst-blue",
+      "name": "Cloudburst Blue",
+      "hex": "#38415A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "cobalt-metal",
+      "name": "Cobalt Metal",
+      "hex": "#4860A0",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "command-khaki",
+      "name": "Command Khaki",
+      "hex": "#8A785A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "commando-green",
+      "name": "Commando Green",
+      "hex": "#3F5B33",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "company-grey",
+      "name": "Company Grey",
+      "hex": "#BBBCC1",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "consul-blue",
+      "name": "Consul Blue",
+      "hex": "#5779AC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "corpse-pale",
+      "name": "Corpse Pale",
+      "hex": "#CFC8B4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cosmic-dust",
+      "name": "Cosmic Dust",
+      "hex": "#F8E87F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "coven-purple",
+      "name": "Coven Purple",
+      "hex": "#956A9B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "crow-hue",
+      "name": "Crow Hue",
+      "hex": "#4A5654",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "crusader-skin",
+      "name": "Crusader Skin",
+      "hex": "#C89A7A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "crusted-sore",
+      "name": "Crusted Sore",
+      "hex": "#7A2A2A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "crystal-blue",
+      "name": "Crystal Blue",
+      "hex": "#2A64A8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cultist-purple",
+      "name": "Cultist Purple",
+      "hex": "#583E70",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cultist-robe",
+      "name": "Cultist Robe",
+      "hex": "#6A3A36",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "cypress-brown",
+      "name": "Cypress Brown",
+      "hex": "#664E42",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "daemonic-yellow",
+      "name": "Daemonic Yellow",
+      "hex": "#F2C840",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-blue-tone",
+      "name": "Dark Blue Tone",
+      "hex": "#102850",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dark-emerald",
+      "name": "Dark Emerald",
+      "hex": "#1A4A3A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dark-red-tone",
+      "name": "Dark Red Tone",
+      "hex": "#602020",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dark-rust",
+      "name": "Dark Rust",
+      "hex": "#704028",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-skin-shade",
+      "name": "Dark Skin Shade",
+      "hex": "#504030",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dark-sky",
+      "name": "Dark Sky",
+      "hex": "#293754",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-stone",
+      "name": "Dark Stone",
+      "hex": "#4A4642",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dark-tone",
+      "name": "Dark Tone",
+      "hex": "#1A1A1A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dark-wood",
+      "name": "Dark Wood",
+      "hex": "#4A2A1A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "data-system-glow",
+      "name": "Data System Glow",
+      "hex": "#40F080",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "death-metal",
+      "name": "Death Metal",
+      "hex": "#2C2C30",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "deep-azure",
+      "name": "Deep Azure",
+      "hex": "#004954",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-blue",
+      "name": "Deep Blue",
+      "hex": "#1B2E55",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-grey",
+      "name": "Deep Grey",
+      "hex": "#4D5265",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "deep-ocean-blue",
+      "name": "Deep Ocean Blue",
+      "hex": "#1C3244",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "demigod-flames",
+      "name": "Demigod Flames",
+      "hex": "#C07818",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "desert-yellow",
+      "name": "Desert Yellow",
+      "hex": "#C9A86A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "desolate-brown",
+      "name": "Desolate Brown",
+      "hex": "#777237",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "diabolic-plum",
+      "name": "Diabolic Plum",
+      "hex": "#54305C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dirt-spatter",
+      "name": "Dirt Spatter",
+      "hex": "#5A4634",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "disgusting-slime",
+      "name": "Disgusting Slime",
+      "hex": "#8ACC30",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "diviner-light",
+      "name": "Diviner Light",
+      "hex": "#DC98C6",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "doomfire-drab",
+      "name": "Doomfire Drab",
+      "hex": "#6C4C5A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dorado-skin",
+      "name": "Dorado Skin",
+      "hex": "#9C8078",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "drab-green",
+      "name": "Drab Green",
+      "hex": "#626D24",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dragon-red",
+      "name": "Dragon Red",
+      "hex": "#C62A2A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dry-blood",
+      "name": "Dry Blood",
+      "hex": "#601010",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dryad-brown",
+      "name": "Dryad Brown",
+      "hex": "#6A4A2C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "dusk-red",
+      "name": "Dusk Red",
+      "hex": "#6F3B3B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "dusty-skull",
+      "name": "Dusty Skull",
+      "hex": "#D6C9A6",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "elder-flower",
+      "name": "Elder Flower",
+      "hex": "#644858",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "electric-blue",
+      "name": "Electric Blue",
+      "hex": "#2A86C8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "electric-lime",
+      "name": "Electric Lime",
+      "hex": "#C8E66A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "elemental-bolt",
+      "name": "Elemental Bolt",
+      "hex": "#008D77",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "elven-armour",
+      "name": "Elven Armour",
+      "hex": "#203256",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "elven-flesh",
+      "name": "Elven Flesh",
+      "hex": "#E7C2A3",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "emerald-forest",
+      "name": "Emerald Forest",
+      "hex": "#004225",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "encarmine-red",
+      "name": "Encarmine Red",
+      "hex": "#920622",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "enchanted-pink",
+      "name": "Enchanted Pink",
+      "hex": "#CC70AA",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "enchanted-steel",
+      "name": "Enchanted Steel",
+      "hex": "#889CA5",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "eternal-hunt",
+      "name": "Eternal Hunt",
+      "hex": "#009E59",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "evergreen-fog",
+      "name": "Evergreen Fog",
+      "hex": "#4B574B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "evil-chrome",
+      "name": "Evil Chrome",
+      "hex": "#6A6C70",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "exile-green",
+      "name": "Exile Green",
+      "hex": "#4E776B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "fairy-dust",
+      "name": "Fairy Dust",
+      "hex": "#878787",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "fairy-pink",
+      "name": "Fairy Pink",
+      "hex": "#A04370",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "familiar-pink",
+      "name": "Familiar Pink",
+      "hex": "#DF2988",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "feral-green",
+      "name": "Feral Green",
+      "hex": "#619665",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ferocious-green",
+      "name": "Ferocious Green",
+      "hex": "#7ECF99",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "fey-pink",
+      "name": "Fey Pink",
+      "hex": "#DC94B9",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "feywild-glow",
+      "name": "Feywild Glow",
+      "hex": "#FDD8A9",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "fiendish-yellow",
+      "name": "Fiendish Yellow",
+      "hex": "#D89818",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "figgy-pink",
+      "name": "Figgy Pink",
+      "hex": "#8C7080",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "fire-drake",
+      "name": "Fire Drake",
+      "hex": "#CB6B3E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fire-giant-orange",
+      "name": "Fire Giant Orange",
+      "hex": "#F07A1A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "flesh-wash",
+      "name": "Flesh Wash",
+      "hex": "#A85A3A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "flickering-flame",
+      "name": "Flickering Flame",
+      "hex": "#F07830",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "forbidden-fruit",
+      "name": "Forbidden Fruit",
+      "hex": "#745668",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "forest-faun",
+      "name": "Forest Faun",
+      "hex": "#8EA488",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "forest-sprite",
+      "name": "Forest Sprite",
+      "hex": "#69A343",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "fresh-rust",
+      "name": "Fresh Rust",
+      "hex": "#A86A3A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "frost-blue",
+      "name": "Frost Blue",
+      "hex": "#AED4E6",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "fur-brown",
+      "name": "Fur Brown",
+      "hex": "#6B4A2A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "gargoyle-grey",
+      "name": "Gargoyle Grey",
+      "hex": "#A8A294",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "gauss-green",
+      "name": "Gauss Green",
+      "hex": "#D2E3B6",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "gemstone-red",
+      "name": "Gemstone Red",
+      "hex": "#591419",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ghillie-dew",
+      "name": "Ghillie Dew",
+      "hex": "#8ABD0D",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ghoul-green",
+      "name": "Ghoul Green",
+      "hex": "#3BAE65",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "glittering-green",
+      "name": "Glittering Green",
+      "hex": "#375730",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "glittering-loot",
+      "name": "Glittering Loot",
+      "hex": "#E5B100",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "gloss-varnish",
+      "name": "Gloss Varnish",
+      "hex": "#EAEAEA",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "glowing-inferno",
+      "name": "Glowing Inferno",
+      "hex": "#F8A058",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "gnome-cheeks",
+      "name": "Gnome Cheeks",
+      "hex": "#A88F7F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "goblin-green",
+      "name": "Goblin Green",
+      "hex": "#5A7A38",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "goddess-glow",
+      "name": "Goddess Glow",
+      "hex": "#9B5651",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "golden-armour",
+      "name": "Golden Armour",
+      "hex": "#C57C00",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "gothic-blue",
+      "name": "Gothic Blue",
+      "hex": "#2D3F77",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "gravelord-grey",
+      "name": "Gravelord Grey",
+      "hex": "#4A4A48",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "great-hall-grey",
+      "name": "Great Hall Grey",
+      "hex": "#BCB4A7",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "greedy-gold",
+      "name": "Greedy Gold",
+      "hex": "#D4A84A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "green-tone",
+      "name": "Green Tone",
+      "hex": "#1A3A1A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "greenskin",
+      "name": "Greenskin",
+      "hex": "#6FA04B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "gremlin-green",
+      "name": "Gremlin Green",
+      "hex": "#52672B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grey-castle",
+      "name": "Grey Castle",
+      "hex": "#919087",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grim-black",
+      "name": "Grim Black",
+      "hex": "#141414",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "grotesque-green",
+      "name": "Grotesque Green",
+      "hex": "#98A87A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "guardian-green",
+      "name": "Guardian Green",
+      "hex": "#006147",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "gun-metal",
+      "name": "Gun Metal",
+      "hex": "#4A4C50",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "gunner-camo",
+      "name": "Gunner Camo",
+      "hex": "#2C513D",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "hardened-leather",
+      "name": "Hardened Leather",
+      "hex": "#945201",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "hazardous-smog",
+      "name": "Hazardous Smog",
+      "hex": "#2FC5AD",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "hemp-rope",
+      "name": "Hemp Rope",
+      "hex": "#B89A60",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "hexed-violet",
+      "name": "Hexed Violet",
+      "hex": "#6C5082",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "highlord-blue",
+      "name": "Highlord Blue",
+      "hex": "#005587",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "hive-dweller",
+      "name": "Hive Dweller",
+      "hex": "#513372",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "hoard-bronze",
+      "name": "Hoard Bronze",
+      "hex": "#EAC86E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "hobgoblin-hue",
+      "name": "Hobgoblin Hue",
+      "hex": "#FAE3CD",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "holy-white",
+      "name": "Holy White",
+      "hex": "#E8E6DF",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "hoplite-gold",
+      "name": "Hoplite Gold",
+      "hex": "#FEC902",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "hot-pink",
+      "name": "Hot Pink",
+      "hex": "#E8C0D8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "howling-sand",
+      "name": "Howling Sand",
+      "hex": "#D1D5B7",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "husk-brown",
+      "name": "Husk Brown",
+      "hex": "#6D3523",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "hydra-turquoise",
+      "name": "Hydra Turquoise",
+      "hex": "#1A8A9A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ice-storm",
+      "name": "Ice Storm",
+      "hex": "#B8D8E8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ice-yellow",
+      "name": "Ice Yellow",
+      "hex": "#FCF5D0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "imp-yellow",
+      "name": "Imp Yellow",
+      "hex": "#F5C96E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "imperial-navy",
+      "name": "Imperial Navy",
+      "hex": "#003663",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "impish-rouge",
+      "name": "Impish Rouge",
+      "hex": "#D87890",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "incursion-orange",
+      "name": "Incursion Orange",
+      "hex": "#FE8401",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "inner-light",
+      "name": "Inner Light",
+      "hex": "#FAC080",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ionic-blue",
+      "name": "Ionic Blue",
+      "hex": "#00A1D8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "iron-wolf",
+      "name": "Iron Wolf",
+      "hex": "#365668",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "jasper-skin",
+      "name": "Jasper Skin",
+      "hex": "#DCBEAC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "jungle-green",
+      "name": "Jungle Green",
+      "hex": "#335C3A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "kobold-skin",
+      "name": "Kobold Skin",
+      "hex": "#A85A42",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "kraken-lavender",
+      "name": "Kraken Lavender",
+      "hex": "#A290B8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "kraken-skin",
+      "name": "Kraken Skin",
+      "hex": "#5A8A7A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "lava-orange",
+      "name": "Lava Orange",
+      "hex": "#E05A20",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "leafy-green",
+      "name": "Leafy Green",
+      "hex": "#006936",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "leather-brown",
+      "name": "Leather Brown",
+      "hex": "#7A5030",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "legendary-red",
+      "name": "Legendary Red",
+      "hex": "#C42024",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "lens-flare-glow",
+      "name": "Lens Flare Glow",
+      "hex": "#F05090",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "leopard-stone-skin",
+      "name": "Leopard Stone Skin",
+      "hex": "#D8A88A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "leviathan-light",
+      "name": "Leviathan Light",
+      "hex": "#BCDAC7",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "light-tone",
+      "name": "Light Tone",
+      "hex": "#B89A7A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "lizardfolk-cyan",
+      "name": "Lizardfolk Cyan",
+      "hex": "#339DA3",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "magecast-magenta",
+      "name": "Magecast Magenta",
+      "hex": "#7C4070",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "magenta-tone",
+      "name": "Magenta Tone",
+      "hex": "#6A1A3A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "maggot-skin",
+      "name": "Maggot Skin",
+      "hex": "#CCCF60",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "magic-blue",
+      "name": "Magic Blue",
+      "hex": "#2B50BF",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "magnolia-brown",
+      "name": "Magnolia Brown",
+      "hex": "#33322C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "maize-yellow",
+      "name": "Maize Yellow",
+      "hex": "#FFDC00",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "majestic-fortress",
+      "name": "Majestic Fortress",
+      "hex": "#007763",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "malignant-green",
+      "name": "Malignant Green",
+      "hex": "#CAD848",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "marine-mist",
+      "name": "Marine Mist",
+      "hex": "#C0E8E4",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "mars-red",
+      "name": "Mars Red",
+      "hex": "#B93A2A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "matt-black",
+      "name": "Matt Black",
+      "hex": "#1C1C1C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "matt-varnish",
+      "name": "Matt Varnish",
+      "hex": "#DADADA",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "matt-white",
+      "name": "Matt White",
+      "hex": "#F2F2EF",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "medieval-forest",
+      "name": "Medieval Forest",
+      "hex": "#5B6B5A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "meteor-rock",
+      "name": "Meteor Rock",
+      "hex": "#ECBB00",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "military-shade",
+      "name": "Military Shade",
+      "hex": "#405C38",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "militia-green",
+      "name": "Militia Green",
+      "hex": "#2D392A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "mithril",
+      "name": "Mithril",
+      "hex": "#E0E0E0",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "mocca-skin",
+      "name": "Mocca Skin",
+      "hex": "#7C6058",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "moldy-wine",
+      "name": "Moldy Wine",
+      "hex": "#5C3A48",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "molten-lava",
+      "name": "Molten Lava",
+      "hex": "#BA3210",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "molten-orange",
+      "name": "Molten Orange",
+      "hex": "#9C391F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "monster-brown",
+      "name": "Monster Brown",
+      "hex": "#5A3A24",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "moody-mauve",
+      "name": "Moody Mauve",
+      "hex": "#A14D80",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "moon-dust",
+      "name": "Moon Dust",
+      "hex": "#F5D959",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "moonlake-coral",
+      "name": "Moonlake Coral",
+      "hex": "#A83471",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "moonstone-skin",
+      "name": "Moonstone Skin",
+      "hex": "#E4C8B0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "mossy-green",
+      "name": "Mossy Green",
+      "hex": "#5A6A3A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "mulled-berry",
+      "name": "Mulled Berry",
+      "hex": "#4E303C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "mummified-grime",
+      "name": "Mummified Grime",
+      "hex": "#635E41",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "mummy-robes",
+      "name": "Mummy Robes",
+      "hex": "#C7B48A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "murder-scene",
+      "name": "Murder Scene",
+      "hex": "#6E2537",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "necrotic-flesh",
+      "name": "Necrotic Flesh",
+      "hex": "#B5BBA2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "neon-yellow",
+      "name": "Neon Yellow",
+      "hex": "#DCD49D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "neptune-glow",
+      "name": "Neptune Glow",
+      "hex": "#A3DAD5",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "night-scales",
+      "name": "Night Scales",
+      "hex": "#1B2024",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "night-sky",
+      "name": "Night Sky",
+      "hex": "#221F1F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "noble-skin",
+      "name": "Noble Skin",
+      "hex": "#4B4736",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "nomad-flesh",
+      "name": "Nomad Flesh",
+      "hex": "#D17255",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "nuclear-sunrise",
+      "name": "Nuclear Sunrise",
+      "hex": "#EF6F1A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "oak-brown",
+      "name": "Oak Brown",
+      "hex": "#5A3A20",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "obsidian-skin",
+      "name": "Obsidian Skin",
+      "hex": "#5C4030",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "occultist-cloak",
+      "name": "Occultist Cloak",
+      "hex": "#2D2F3B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ocean-depths",
+      "name": "Ocean Depths",
+      "hex": "#00556A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ochre-clay",
+      "name": "Ochre Clay",
+      "hex": "#B3A40A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "oil-stains",
+      "name": "Oil Stains",
+      "hex": "#202020",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "olive-drab",
+      "name": "Olive Drab",
+      "hex": "#7A8A60",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "omega-blue",
+      "name": "Omega Blue",
+      "hex": "#0B4276",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "onyx-skin",
+      "name": "Onyx Skin",
+      "hex": "#6C5048",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "oozing-purple",
+      "name": "Oozing Purple",
+      "hex": "#5A2A5A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "oozing-vomit",
+      "name": "Oozing Vomit",
+      "hex": "#A0A038",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "opal-skin",
+      "name": "Opal Skin",
+      "hex": "#F4DCD0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "orange-magma",
+      "name": "Orange Magma",
+      "hex": "#FFA450",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "orange-tone",
+      "name": "Orange Tone",
+      "hex": "#8C4020",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "orc-skin",
+      "name": "Orc Skin",
+      "hex": "#5A7A3A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "pale-sand",
+      "name": "Pale Sand",
+      "hex": "#E3D5AF",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pallid-bone",
+      "name": "Pallid Bone",
+      "hex": "#D8C89A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "paratrooper-tan",
+      "name": "Paratrooper Tan",
+      "hex": "#7A6248",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pastel-indigo",
+      "name": "Pastel Indigo",
+      "hex": "#9FC0E4",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "pastel-lavender",
+      "name": "Pastel Lavender",
+      "hex": "#D9C3DE",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "pastel-salmon",
+      "name": "Pastel Salmon",
+      "hex": "#FAC89A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "pastel-seafoam",
+      "name": "Pastel Seafoam",
+      "hex": "#B8DFD1",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "pastel-yellow",
+      "name": "Pastel Yellow",
+      "hex": "#FFEA7B",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "patagon-pine",
+      "name": "Patagon Pine",
+      "hex": "#6A7D68",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "peachy-flesh",
+      "name": "Peachy Flesh",
+      "hex": "#F0B69A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pearl-skin",
+      "name": "Pearl Skin",
+      "hex": "#F8E6DC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "periwinkle-purple",
+      "name": "Periwinkle Purple",
+      "hex": "#56539E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "pestilent-flesh",
+      "name": "Pestilent Flesh",
+      "hex": "#83833F",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "phalanx-blue",
+      "name": "Phalanx Blue",
+      "hex": "#0489AE",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "phantasmal-blue",
+      "name": "Phantasmal Blue",
+      "hex": "#00BDC5",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pharaoh-guard",
+      "name": "Pharaoh Guard",
+      "hex": "#008577",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "phoenix-flames",
+      "name": "Phoenix Flames",
+      "hex": "#F39440",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pink-potion",
+      "name": "Pink Potion",
+      "hex": "#F0B8CC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pixie-pink",
+      "name": "Pixie Pink",
+      "hex": "#F2C2D2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "plasma-coil-glow",
+      "name": "Plasma Coil Glow",
+      "hex": "#40C0F0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "plasmatic-bolt",
+      "name": "Plasmatic Bolt",
+      "hex": "#9AD9B8",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "plate-mail-metal",
+      "name": "Plate Mail Metal",
+      "hex": "#8A8D92",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "polished-silver",
+      "name": "Polished Silver",
+      "hex": "#C8CACC",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "poppy-red",
+      "name": "Poppy Red",
+      "hex": "#CF4338",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "potion-green",
+      "name": "Potion Green",
+      "hex": "#619B82",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "power-node-glow",
+      "name": "Power Node Glow",
+      "hex": "#8050F0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "prairie-ochre",
+      "name": "Prairie Ochre",
+      "hex": "#8D815D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "princess-pink",
+      "name": "Princess Pink",
+      "hex": "#EAA2B7",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "psychic-shock",
+      "name": "Psychic Shock",
+      "hex": "#47B1A0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "pure-red",
+      "name": "Pure Red",
+      "hex": "#D7141A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "purple-alchemy",
+      "name": "Purple Alchemy",
+      "hex": "#AE3A6C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "purple-swarm",
+      "name": "Purple Swarm",
+      "hex": "#623089",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "purple-tone",
+      "name": "Purple Tone",
+      "hex": "#3A1A4A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "quartz-skin",
+      "name": "Quartz Skin",
+      "hex": "#AC9090",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "radiation-glow",
+      "name": "Radiation Glow",
+      "hex": "#80F020",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raging-rose",
+      "name": "Raging Rose",
+      "hex": "#DC6A6A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raging-rouge",
+      "name": "Raging Rouge",
+      "hex": "#F08878",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raging-sea",
+      "name": "Raging Sea",
+      "hex": "#0099AA",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "rainforest",
+      "name": "Rainforest",
+      "hex": "#008641",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "raven-black",
+      "name": "Raven Black",
+      "hex": "#2D383B",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rawhide-brown",
+      "name": "Rawhide Brown",
+      "hex": "#634129",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rebel-red",
+      "name": "Rebel Red",
+      "hex": "#95143A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "red-copper",
+      "name": "Red Copper",
+      "hex": "#A05848",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "red-tone",
+      "name": "Red Tone",
+      "hex": "#5A1A1A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "regal-blue",
+      "name": "Regal Blue",
+      "hex": "#243A66",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "regiment-grey",
+      "name": "Regiment Grey",
+      "hex": "#4B5559",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "resplendent-red",
+      "name": "Resplendent Red",
+      "hex": "#8C1218",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "rigor-mortis",
+      "name": "Rigor Mortis",
+      "hex": "#ADB16F",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "rough-iron",
+      "name": "Rough Iron",
+      "hex": "#5A5A5C",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "royal-blue",
+      "name": "Royal Blue",
+      "hex": "#0062B0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "royal-purple",
+      "name": "Royal Purple",
+      "hex": "#3C0836",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "royal-robes",
+      "name": "Royal Robes",
+      "hex": "#3868AE",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ruby-skin",
+      "name": "Ruby Skin",
+      "hex": "#E4C0B0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ruddy-fur",
+      "name": "Ruddy Fur",
+      "hex": "#A1491D",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ruddy-umber",
+      "name": "Ruddy Umber",
+      "hex": "#AA7048",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "ruinous-spell",
+      "name": "Ruinous Spell",
+      "hex": "#005D51",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "runic-cobalt",
+      "name": "Runic Cobalt",
+      "hex": "#5079A3",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "runic-grey",
+      "name": "Runic Grey",
+      "hex": "#6A6A68",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "rust-tone",
+      "name": "Rust Tone",
+      "hex": "#7C4828",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sacred-scarlet",
+      "name": "Sacred Scarlet",
+      "hex": "#D44034",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "safety-orange",
+      "name": "Safety Orange",
+      "hex": "#F3DBB9",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sand-golem",
+      "name": "Sand Golem",
+      "hex": "#CE9700",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "sapphire-gem",
+      "name": "Sapphire Gem",
+      "hex": "#004E9A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "satchel-brown",
+      "name": "Satchel Brown",
+      "hex": "#5C3729",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "satin-varnish",
+      "name": "Satin Varnish",
+      "hex": "#E0E0E0",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "savage-green",
+      "name": "Savage Green",
+      "hex": "#005D2A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "scarab-green",
+      "name": "Scarab Green",
+      "hex": "#004B43",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "sepia-tone",
+      "name": "Sepia Tone",
+      "hex": "#6A4A2A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "shamrock-green",
+      "name": "Shamrock Green",
+      "hex": "#5AAE23",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "shark-white",
+      "name": "Shark White",
+      "hex": "#9FABA7",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "shieldwall-blue",
+      "name": "Shieldwall Blue",
+      "hex": "#07A1C8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "shining-silver",
+      "name": "Shining Silver",
+      "hex": "#C0C2C4",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "skeleton-bone",
+      "name": "Skeleton Bone",
+      "hex": "#D7C89A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "slaughter-red",
+      "name": "Slaughter Red",
+      "hex": "#A82A2A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "soft-tone",
+      "name": "Soft Tone",
+      "hex": "#8A6A4A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "space-dust",
+      "name": "Space Dust",
+      "hex": "#FAEA90",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "speedpaint-medium",
+      "name": "Speedpaint Medium",
+      "hex": "#DCDCDC",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "spellbound-fuchsia",
+      "name": "Spellbound Fuchsia",
+      "hex": "#A04880",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "stone-golem",
+      "name": "Stone Golem",
+      "hex": "#8A8A85",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "storm-wolf",
+      "name": "Storm Wolf",
+      "hex": "#A4BCE1",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "stratos-blue",
+      "name": "Stratos Blue",
+      "hex": "#365679",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "strong-skin-shade",
+      "name": "Strong Skin Shade",
+      "hex": "#604840",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "strong-tone",
+      "name": "Strong Tone",
+      "hex": "#3A2A1A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "tainted-gold",
+      "name": "Tainted Gold",
+      "hex": "#8A6A2A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "talisman-purple",
+      "name": "Talisman Purple",
+      "hex": "#E694AC",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "talisman-teal",
+      "name": "Talisman Teal",
+      "hex": "#009F8C",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "talos-bronze",
+      "name": "Talos Bronze",
+      "hex": "#DD7A55",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "tanned-flesh",
+      "name": "Tanned Flesh",
+      "hex": "#B77252",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "temple-gate-teal",
+      "name": "Temple Gate Teal",
+      "hex": "#006B60",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "terrestrial-titan",
+      "name": "Terrestrial Titan",
+      "hex": "#3C3048",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "thunder-storm",
+      "name": "Thunder Storm",
+      "hex": "#001C2D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "thunderbird-blue",
+      "name": "Thunderbird Blue",
+      "hex": "#61BC9D",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "thunderous-blue",
+      "name": "Thunderous Blue",
+      "hex": "#3A556E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "tidal-blue",
+      "name": "Tidal Blue",
+      "hex": "#006C94",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "tidal-wave",
+      "name": "Tidal Wave",
+      "hex": "#007ABE",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "tigers-eye-skin",
+      "name": "Tiger's Eye Skin",
+      "hex": "#CCAAA0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "tomb-king-tan",
+      "name": "Tomb King Tan",
+      "hex": "#CCBA92",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "topaz-skin",
+      "name": "Topaz Skin",
+      "hex": "#D4B8A0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "tourmaline-skin",
+      "name": "Tourmaline Skin",
+      "hex": "#E8D0C0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "toxic-mist",
+      "name": "Toxic Mist",
+      "hex": "#8FD9A8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "traitor-red",
+      "name": "Traitor Red",
+      "hex": "#3F2824",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "tree-ancient",
+      "name": "Tree Ancient",
+      "hex": "#5A3A22",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "triumphant-navy",
+      "name": "Triumphant Navy",
+      "hex": "#182C55",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "troll-claws",
+      "name": "Troll Claws",
+      "hex": "#B89A6A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "true-blood",
+      "name": "True Blood",
+      "hex": "#901014",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "true-brass",
+      "name": "True Brass",
+      "hex": "#A08050",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "true-copper",
+      "name": "True Copper",
+      "hex": "#60442E",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "tundra-taupe",
+      "name": "Tundra Taupe",
+      "hex": "#8A7A6A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "turquoise-siren",
+      "name": "Turquoise Siren",
+      "hex": "#00A19A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "twilight-sky",
+      "name": "Twilight Sky",
+      "hex": "#005071",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "tyrian-navy",
+      "name": "Tyrian Navy",
+      "hex": "#233F4D",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "ultramarine-blue",
+      "name": "Ultramarine Blue",
+      "hex": "#1F3A93",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "undergrowth-green",
+      "name": "Undergrowth Green",
+      "hex": "#508D28",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "unforgiven-green",
+      "name": "Unforgiven Green",
+      "hex": "#272D2A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "uniform-grey",
+      "name": "Uniform Grey",
+      "hex": "#6E6F6A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "urban-buff",
+      "name": "Urban Buff",
+      "hex": "#9E8C75",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "verdigris",
+      "name": "Verdigris",
+      "hex": "#5BA48A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "violent-vermillion",
+      "name": "Violent Vermillion",
+      "hex": "#E86050",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "violet-coven",
+      "name": "Violet Coven",
+      "hex": "#7C6498",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "violet-volt",
+      "name": "Violet Volt",
+      "hex": "#CBB2D2",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "viper-brown",
+      "name": "Viper Brown",
+      "hex": "#BA6E56",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "vivid-volt",
+      "name": "Vivid Volt",
+      "hex": "#A3D24A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "warlock-magenta",
+      "name": "Warlock Magenta",
+      "hex": "#B85A88",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "warlock-purple",
+      "name": "Warlock Purple",
+      "hex": "#AF3C6D",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "warped-yellow",
+      "name": "Warped Yellow",
+      "hex": "#F8E040",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "warrior-skin",
+      "name": "Warrior Skin",
+      "hex": "#A57251",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "wasteland-clay",
+      "name": "Wasteland Clay",
+      "hex": "#A89058",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "weapon-bronze",
+      "name": "Weapon Bronze",
+      "hex": "#8A6A3A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "weird-elixir",
+      "name": "Weird Elixir",
+      "hex": "#E098B0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "werewolf-fur",
+      "name": "Werewolf Fur",
+      "hex": "#6A5A4A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wicked-pink",
+      "name": "Wicked Pink",
+      "hex": "#CC5878",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wild-green",
+      "name": "Wild Green",
+      "hex": "#40B471",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wildling-flesh",
+      "name": "Wildling Flesh",
+      "hex": "#FFA688",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wilted-rose",
+      "name": "Wilted Rose",
+      "hex": "#A08894",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "witchbane-plum",
+      "name": "Witchbane Plum",
+      "hex": "#7E194E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wizards-orb",
+      "name": "Wizards Orb",
+      "hex": "#007A6A",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wolf-grey",
+      "name": "Wolf Grey",
+      "hex": "#8F9195",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "woodland-camo",
+      "name": "Woodland Camo",
+      "hex": "#4A5839",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "worn-stone",
+      "name": "Worn Stone",
+      "hex": "#C3BFB0",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wyrmling-red",
+      "name": "Wyrmling Red",
+      "hex": "#D73F50",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "wyvern-fury",
+      "name": "Wyvern Fury",
+      "hex": "#8A1E1E",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "yellow-dune",
+      "name": "Yellow Dune",
+      "hex": "#D3A447",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "yeti-white",
+      "name": "Yeti White",
+      "hex": "#C0C4C8",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "zealot-yellow",
+      "name": "Zealot Yellow",
+      "hex": "#F3C83A",
+      "codeType": "catalogue",
+      "specialEffect": true
+    },
+    {
+      "code": "zephyr-pink",
+      "name": "Zephyr Pink",
+      "hex": "#6B3945",
+      "codeType": "catalogue"
+    },
+    {
+      "code": "zombie-flesh",
+      "name": "Zombie Flesh",
+      "hex": "#9FAE7A",
+      "codeType": "catalogue"
+    }
+  ]
+}

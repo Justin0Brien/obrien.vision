@@ -1,0 +1,173 @@
+{
+  "id": "schmincke-primacryl",
+  "brand": "Schmincke",
+  "name": "Primacryl",
+  "medium": "acrylic",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "101",
+      "name": "Titanium White",
+      "hex": "#FEFEFB"
+    },
+    {
+      "code": "205",
+      "name": "Lemon Yellow",
+      "hex": "#F8E000"
+    },
+    {
+      "code": "207",
+      "name": "Cadmium Yellow Light",
+      "hex": "#FFE300"
+    },
+    {
+      "code": "211",
+      "name": "Cadmium Yellow Medium",
+      "hex": "#FFCE00"
+    },
+    {
+      "code": "213",
+      "name": "Cadmium Yellow Deep",
+      "hex": "#FF9F00"
+    },
+    {
+      "code": "215",
+      "name": "Brilliant Orange",
+      "hex": "#F24900"
+    },
+    {
+      "code": "317",
+      "name": "Cadmium Red Light",
+      "hex": "#E52A0E"
+    },
+    {
+      "code": "320",
+      "name": "Cadmium Red Medium",
+      "hex": "#C5001B"
+    },
+    {
+      "code": "321",
+      "name": "Carmine",
+      "hex": "#B60010"
+    },
+    {
+      "code": "322",
+      "name": "Cadmium Red Deep",
+      "hex": "#AD0323"
+    },
+    {
+      "code": "325",
+      "name": "Quinacridone Red",
+      "hex": "#920022"
+    },
+    {
+      "code": "326",
+      "name": "Quinacridone Magenta",
+      "hex": "#9D194E"
+    },
+    {
+      "code": "327",
+      "name": "Magenta",
+      "hex": "#C55799"
+    },
+    {
+      "code": "328",
+      "name": "Quinacridone Violet",
+      "hex": "#6E002A"
+    },
+    {
+      "code": "433",
+      "name": "Ultramarine Blue",
+      "hex": "#322F4E"
+    },
+    {
+      "code": "434",
+      "name": "Cobalt Blue Deep",
+      "hex": "#2D457C"
+    },
+    {
+      "code": "435",
+      "name": "Cobalt Blue Light",
+      "hex": "#245EBE"
+    },
+    {
+      "code": "438",
+      "name": "Phthalo Blue rs",
+      "hex": "#1D2C57"
+    },
+    {
+      "code": "439",
+      "name": "Phthalo Blue Cyan",
+      "hex": "#00356B"
+    },
+    {
+      "code": "440",
+      "name": "Prussian Blue",
+      "hex": "#2F3C46"
+    },
+    {
+      "code": "454",
+      "name": "Cerulean blue",
+      "hex": "#007AA3"
+    },
+    {
+      "code": "561",
+      "name": "Turmaline Green",
+      "hex": "#00503D"
+    },
+    {
+      "code": "562",
+      "name": "Chromium Oxide Green Brilliant",
+      "hex": "#004E43"
+    },
+    {
+      "code": "563",
+      "name": "Phthalo Green bs",
+      "hex": "#193433"
+    },
+    {
+      "code": "564",
+      "name": "Phthalo Green ys",
+      "hex": "#004C2F"
+    },
+    {
+      "code": "567",
+      "name": "Permanent Green Light",
+      "hex": "#36A549"
+    },
+    {
+      "code": "675",
+      "name": "Light Ochre",
+      "hex": "#AB6F17"
+    },
+    {
+      "code": "677",
+      "name": "Raw umber",
+      "hex": "#6A4C2A"
+    },
+    {
+      "code": "678",
+      "name": "Sienna",
+      "hex": "#865327"
+    },
+    {
+      "code": "679",
+      "name": "Burnt Sienna",
+      "hex": "#752D19"
+    },
+    {
+      "code": "684",
+      "name": "Natural Burnt Umber",
+      "hex": "#463129"
+    },
+    {
+      "code": "792",
+      "name": "Ivory Black",
+      "hex": "#232323"
+    }
+  ]
+}

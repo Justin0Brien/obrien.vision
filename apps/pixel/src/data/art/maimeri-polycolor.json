@@ -1,0 +1,168 @@
+{
+  "id": "maimeri-polycolor",
+  "brand": "Maimeri",
+  "name": "Polycolor",
+  "medium": "acrylic",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "18",
+      "name": "Titanium White",
+      "hex": "#FDFEF9"
+    },
+    {
+      "code": "52",
+      "name": "Brilliant Orange",
+      "hex": "#D84D2C"
+    },
+    {
+      "code": "74",
+      "name": "Brilliant Yellow Light",
+      "hex": "#FFF587"
+    },
+    {
+      "code": "100",
+      "name": "Lemon Yellow",
+      "hex": "#EFD900"
+    },
+    {
+      "code": "116",
+      "name": "Primary Yellow",
+      "hex": "#FFD900"
+    },
+    {
+      "code": "131",
+      "name": "Yellow Ochre",
+      "hex": "#CB9448"
+    },
+    {
+      "code": "161",
+      "name": "Raw Sienna",
+      "hex": "#B37243"
+    },
+    {
+      "code": "166",
+      "name": "Carmine",
+      "hex": "#9A3435"
+    },
+    {
+      "code": "191",
+      "name": "Red Ochre",
+      "hex": "#8B4537"
+    },
+    {
+      "code": "220",
+      "name": "Briliant Red",
+      "hex": "#CA3E2C"
+    },
+    {
+      "code": "256",
+      "name": "Primary Red - Magenta",
+      "hex": "#822F47"
+    },
+    {
+      "code": "278",
+      "name": "Burnt Sienna",
+      "hex": "#794C40"
+    },
+    {
+      "code": "280",
+      "name": "Vermilion Hue",
+      "hex": "#C33530"
+    },
+    {
+      "code": "304",
+      "name": "Brilliant Green Light",
+      "hex": "#00A15A"
+    },
+    {
+      "code": "305",
+      "name": "Brilliant Green Deep",
+      "hex": "#006F45"
+    },
+    {
+      "code": "321",
+      "name": "Phthalo Green",
+      "hex": "#1C4947"
+    },
+    {
+      "code": "323",
+      "name": "Yellowish Green",
+      "hex": "#78D25B"
+    },
+    {
+      "code": "356",
+      "name": "Emerald Green",
+      "hex": "#008476"
+    },
+    {
+      "code": "358",
+      "name": "Sap Green",
+      "hex": "#373E39"
+    },
+    {
+      "code": "366",
+      "name": "Sky Blue Celeste",
+      "hex": "#007BB9"
+    },
+    {
+      "code": "378",
+      "name": "Phthalo Blue",
+      "hex": "#1C65A4"
+    },
+    {
+      "code": "390",
+      "name": "Ultramarine",
+      "hex": "#282C8A"
+    },
+    {
+      "code": "400",
+      "name": "Primary Blue - Cyan",
+      "hex": "#006B92"
+    },
+    {
+      "code": "404",
+      "name": "King ́s Blue",
+      "hex": "#22B1D3"
+    },
+    {
+      "code": "408",
+      "name": "Turqouise Blue",
+      "hex": "#00767A"
+    },
+    {
+      "code": "438",
+      "name": "Lilac",
+      "hex": "#AC96C7"
+    },
+    {
+      "code": "443",
+      "name": "Violet",
+      "hex": "#3E3643"
+    },
+    {
+      "code": "447",
+      "name": "Brilliant Violet",
+      "hex": "#775EAB"
+    },
+    {
+      "code": "492",
+      "name": "Burnt Umber",
+      "hex": "#523E39"
+    },
+    {
+      "code": "493",
+      "name": "Raw Umber",
+      "hex": "#58483D"
+    },
+    {
+      "code": "530",
+      "name": "Black",
+      "hex": "#232323"
+    }
+  ]
+}

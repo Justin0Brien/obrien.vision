@@ -1,0 +1,181 @@
+{
+  "id": "derwent-graphitint",
+  "brand": "Derwent",
+  "name": "Graphitint",
+  "medium": "water-soluble",
+  "provenance": {
+    "url": "https://media.accobrandspartner.com/a/561993",
+    "method": "Manufacturer chart; median sRGB of printed swatches (digital approximation)",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "01",
+      "name": "Port",
+      "hex": "#C15860",
+      "productCode": "0700777",
+      "lightfastness": "Blue Wool 7"
+    },
+    {
+      "code": "02",
+      "name": "Juniper",
+      "hex": "#A46B8D",
+      "productCode": "0700778",
+      "lightfastness": "Blue Wool 8"
+    },
+    {
+      "code": "03",
+      "name": "Aubergine",
+      "hex": "#593E76",
+      "productCode": "0700779",
+      "lightfastness": "Blue Wool 5"
+    },
+    {
+      "code": "04",
+      "name": "Dark Indigo",
+      "hex": "#233553",
+      "productCode": "0700780",
+      "lightfastness": "Blue Wool 8"
+    },
+    {
+      "code": "05",
+      "name": "Shadow",
+      "hex": "#144C5A",
+      "productCode": "0700781",
+      "lightfastness": "Blue Wool 6"
+    },
+    {
+      "code": "06",
+      "name": "Steel Blue",
+      "hex": "#265A62",
+      "productCode": "0700782",
+      "lightfastness": "Blue Wool 7"
+    },
+    {
+      "code": "07",
+      "name": "Ocean Blue",
+      "hex": "#114C7B",
+      "productCode": "0700783",
+      "lightfastness": "Blue Wool 8"
+    },
+    {
+      "code": "08",
+      "name": "Slate Green",
+      "hex": "#155F52",
+      "productCode": "0700784",
+      "lightfastness": "Blue Wool 8"
+    },
+    {
+      "code": "09",
+      "name": "Green Grey",
+      "hex": "#3C4E2D",
+      "productCode": "0700785",
+      "lightfastness": "Blue Wool 7"
+    },
+    {
+      "code": "10",
+      "name": "Meadow",
+      "hex": "#62752D",
+      "productCode": "0700786",
+      "lightfastness": "Blue Wool 6"
+    },
+    {
+      "code": "11",
+      "name": "Ivy",
+      "hex": "#5E712F",
+      "productCode": "0700787",
+      "lightfastness": "Blue Wool 8"
+    },
+    {
+      "code": "12",
+      "name": "Sage",
+      "hex": "#7D5D26",
+      "productCode": "0700788",
+      "lightfastness": "Blue Wool 6"
+    },
+    {
+      "code": "13",
+      "name": "Chestnut",
+      "hex": "#5E2623",
+      "productCode": "0700789",
+      "lightfastness": "Blue Wool 8"
+    },
+    {
+      "code": "14",
+      "name": "Russet",
+      "hex": "#663724",
+      "productCode": "0700790",
+      "lightfastness": "Blue Wool 6"
+    },
+    {
+      "code": "15",
+      "name": "Cool Brown",
+      "hex": "#50502C",
+      "productCode": "0700791",
+      "lightfastness": "Blue Wool 5"
+    },
+    {
+      "code": "16",
+      "name": "Cocoa",
+      "hex": "#622D24",
+      "productCode": "0700792",
+      "lightfastness": "Blue Wool 7"
+    },
+    {
+      "code": "17",
+      "name": "Autumn Brown",
+      "hex": "#47221F",
+      "productCode": "0700793",
+      "lightfastness": "Blue Wool 8"
+    },
+    {
+      "code": "18",
+      "name": "Storm",
+      "hex": "#2F251E",
+      "productCode": "0700794",
+      "lightfastness": "Blue Wool 7"
+    },
+    {
+      "code": "19",
+      "name": "Warm Grey",
+      "hex": "#303432",
+      "productCode": "0700795",
+      "lightfastness": "Blue Wool 6"
+    },
+    {
+      "code": "20",
+      "name": "Midnight Black",
+      "hex": "#1D271D",
+      "productCode": "0700796",
+      "lightfastness": "Blue Wool 8"
+    },
+    {
+      "code": "21",
+      "name": "Mountain Grey",
+      "hex": "#474B40",
+      "productCode": "0700797",
+      "lightfastness": "Blue Wool 7"
+    },
+    {
+      "code": "22",
+      "name": "Cloud Grey",
+      "hex": "#62726B",
+      "productCode": "0700798",
+      "lightfastness": "Blue Wool 8"
+    },
+    {
+      "code": "23",
+      "name": "Cool Grey",
+      "hex": "#23474A",
+      "productCode": "0700799",
+      "lightfastness": "Blue Wool 6"
+    },
+    {
+      "code": "24",
+      "name": "White",
+      "hex": "#FEFEFE",
+      "productCode": "0700800",
+      "lightfastness": "Blue Wool 7"
+    }
+  ]
+}

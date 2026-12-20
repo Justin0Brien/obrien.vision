@@ -1,0 +1,123 @@
+{
+  "id": "liquitex-heavy-body",
+  "brand": "Liquitex",
+  "name": "Heavy Body",
+  "medium": "acrylic",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "118",
+      "name": "Quinacridone Blue Violet",
+      "hex": "#2E121E"
+    },
+    {
+      "code": "127",
+      "name": "Burnt Sienna",
+      "hex": "#734039"
+    },
+    {
+      "code": "150",
+      "name": "Cadmium Orange",
+      "hex": "#FF7900"
+    },
+    {
+      "code": "152",
+      "name": "Cadmium Red Light",
+      "hex": "#E2341C"
+    },
+    {
+      "code": "163",
+      "name": "Cadmium Yellow Deep Hue",
+      "hex": "#FFAB00"
+    },
+    {
+      "code": "164",
+      "name": "Cerulean Blue",
+      "hex": "#0060A1"
+    },
+    {
+      "code": "172",
+      "name": "Cobalt Teal",
+      "hex": "#00A9B1"
+    },
+    {
+      "code": "244",
+      "name": "Ivory Black",
+      "hex": "#2C2B2F"
+    },
+    {
+      "code": "292",
+      "name": "Naphthol",
+      "hex": "#AB0020"
+    },
+    {
+      "code": "300",
+      "name": "Deep Magenta",
+      "hex": "#60113B"
+    },
+    {
+      "code": "312",
+      "name": "Light Green Permanent",
+      "hex": "#008E31"
+    },
+    {
+      "code": "316",
+      "name": "Phthalocyanine Blue GS",
+      "hex": "#211940"
+    },
+    {
+      "code": "319",
+      "name": "Phthalocyanine Green YS",
+      "hex": "#002D2A"
+    },
+    {
+      "code": "330",
+      "name": "Raw Sienna",
+      "hex": "#965C39"
+    },
+    {
+      "code": "381",
+      "name": "Cobalt Blue Hue",
+      "hex": "#313A97"
+    },
+    {
+      "code": "432",
+      "name": "Titanium White",
+      "hex": "#FFF9FF"
+    },
+    {
+      "code": "500",
+      "name": "Medium Magenta",
+      "hex": "#BE4398"
+    },
+    {
+      "code": "599",
+      "name": "Neutral Gray Val.5",
+      "hex": "#79777D"
+    },
+    {
+      "code": "650",
+      "name": "Light Emerald Green",
+      "hex": "#44A94A"
+    },
+    {
+      "code": "740",
+      "name": "Vivid Lime Green",
+      "hex": "#83BD3A"
+    },
+    {
+      "code": "770",
+      "name": "Light Blue Permanent",
+      "hex": "#3DBADD"
+    },
+    {
+      "code": "830",
+      "name": "Cadmium Yellow Med. Hue",
+      "hex": "#FFBE00"
+    }
+  ]
+}

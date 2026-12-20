@@ -1,0 +1,11 @@
+Schmincke Horadamaquar — Open Colour Systems Collection 2.0 (2016)
+Copyright freieFarbe e.V. / freeColour; source: https://freiefarbe.de/thema-farbe/software/
+Creative Commons Attribution-NoDerivatives 4.0 International
+https://creativecommons.org/licenses/by-nd/4.0/
+
+The original GIMP palette is distributed unchanged beside this notice as
+Schmincke Horadamaquar.gpl. Pixel preserves its RGB values and German reference
+labels in a technical JSON representation for lookup. It does not claim current
+manufacturer coverage or official measured values for a particular tube of paint.
+
+No endorsement by freieFarbe e.V. or Schmincke is implied.

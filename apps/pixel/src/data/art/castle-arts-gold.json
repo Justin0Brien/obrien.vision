@@ -1,0 +1,613 @@
+{
+  "id": "castle-arts-gold",
+  "brand": "Castle Arts",
+  "name": "Gold",
+  "medium": "pencil",
+  "provenance": {
+    "url": "https://javierorigin.com/paletas-lapices-colores/carta/castle-arts-gold/",
+    "method": "Javier Origin community digital references; approximate, not measured pigment",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "001",
+      "name": "Lemon Yellow Light",
+      "hex": "#FCF69E"
+    },
+    {
+      "code": "002",
+      "name": "Primrose Yellow",
+      "hex": "#FFF2A7"
+    },
+    {
+      "code": "003",
+      "name": "Golden Yellow",
+      "hex": "#FFE37D"
+    },
+    {
+      "code": "004",
+      "name": "Cadmiun Yellow Light",
+      "hex": "#FBE426"
+    },
+    {
+      "code": "005",
+      "name": "Lemon Yellow",
+      "hex": "#FCEE4A"
+    },
+    {
+      "code": "007",
+      "name": "Cadmiun Yellow",
+      "hex": "#FFC549"
+    },
+    {
+      "code": "008",
+      "name": "Naples Yellow",
+      "hex": "#FFCD7C"
+    },
+    {
+      "code": "009",
+      "name": "Brillant Yellow",
+      "hex": "#FFCF3E"
+    },
+    {
+      "code": "010",
+      "name": "Yellow Ochre Light",
+      "hex": "#F29943"
+    },
+    {
+      "code": "011",
+      "name": "Terracota Light",
+      "hex": "#ED7F4B"
+    },
+    {
+      "code": "012",
+      "name": "Cinnamon",
+      "hex": "#CA583C"
+    },
+    {
+      "code": "013",
+      "name": "Terracota",
+      "hex": "#F35A42"
+    },
+    {
+      "code": "015",
+      "name": "Red Ochre",
+      "hex": "#F23E32"
+    },
+    {
+      "code": "018",
+      "name": "Peach",
+      "hex": "#F66260"
+    },
+    {
+      "code": "019",
+      "name": "Coral",
+      "hex": "#F89188"
+    },
+    {
+      "code": "020",
+      "name": "Tangerine",
+      "hex": "#FDA072"
+    },
+    {
+      "code": "021",
+      "name": "Venetian Red",
+      "hex": "#F5544D"
+    },
+    {
+      "code": "022",
+      "name": "Scarlet Red",
+      "hex": "#F23A3A"
+    },
+    {
+      "code": "023",
+      "name": "Vermillion",
+      "hex": "#F13231"
+    },
+    {
+      "code": "025",
+      "name": "Spice Red",
+      "hex": "#931F2D"
+    },
+    {
+      "code": "026",
+      "name": "Chinese Orange",
+      "hex": "#C43024"
+    },
+    {
+      "code": "027",
+      "name": "Cherry",
+      "hex": "#B71E3D"
+    },
+    {
+      "code": "028",
+      "name": "Aubergine",
+      "hex": "#8E3060"
+    },
+    {
+      "code": "029",
+      "name": "Purple",
+      "hex": "#D32481"
+    },
+    {
+      "code": "030",
+      "name": "Purple Light",
+      "hex": "#E554A0"
+    },
+    {
+      "code": "032",
+      "name": "Cherry Pink",
+      "hex": "#F33857"
+    },
+    {
+      "code": "036",
+      "name": "Lavender",
+      "hex": "#7B58A6"
+    },
+    {
+      "code": "037",
+      "name": "Heather Purple",
+      "hex": "#644DA0"
+    },
+    {
+      "code": "038",
+      "name": "Purple Lake Deep",
+      "hex": "#592E8E"
+    },
+    {
+      "code": "039",
+      "name": "Mulberry",
+      "hex": "#372974"
+    },
+    {
+      "code": "043",
+      "name": "Ultramarine",
+      "hex": "#2A3A99"
+    },
+    {
+      "code": "044",
+      "name": "Ultramarine Light",
+      "hex": "#30419B"
+    },
+    {
+      "code": "045",
+      "name": "Indigo Light",
+      "hex": "#202C63"
+    },
+    {
+      "code": "048",
+      "name": "Cobalt Turquoise",
+      "hex": "#75CAEF"
+    },
+    {
+      "code": "050",
+      "name": "Pthalo Green",
+      "hex": "#309074"
+    },
+    {
+      "code": "052",
+      "name": "Viridian",
+      "hex": "#1A5141"
+    },
+    {
+      "code": "053",
+      "name": "Chrome Green",
+      "hex": "#436241"
+    },
+    {
+      "code": "054",
+      "name": "Hooker's Green",
+      "hex": "#2C5623"
+    },
+    {
+      "code": "055",
+      "name": "Prussian Green",
+      "hex": "#548A3A"
+    },
+    {
+      "code": "056",
+      "name": "Juniper Green",
+      "hex": "#55953D"
+    },
+    {
+      "code": "059",
+      "name": "Castle Green Light",
+      "hex": "#6AC144"
+    },
+    {
+      "code": "061",
+      "name": "Leaf Green Light",
+      "hex": "#D9E34E"
+    },
+    {
+      "code": "062",
+      "name": "Cadmiun Green",
+      "hex": "#568739"
+    },
+    {
+      "code": "063",
+      "name": "Oxide of Chrome",
+      "hex": "#384D1D"
+    },
+    {
+      "code": "064",
+      "name": "Terre Verde",
+      "hex": "#696F64"
+    },
+    {
+      "code": "065",
+      "name": "Cool Gray",
+      "hex": "#4B433F"
+    },
+    {
+      "code": "066",
+      "name": "Cool Gray Deep",
+      "hex": "#484347"
+    },
+    {
+      "code": "067",
+      "name": "Davy's Gray",
+      "hex": "#8E7D73"
+    },
+    {
+      "code": "068",
+      "name": "Burnt Umber",
+      "hex": "#51352C"
+    },
+    {
+      "code": "069",
+      "name": "Van Dyck Brown",
+      "hex": "#613A33"
+    },
+    {
+      "code": "070",
+      "name": "Sepia",
+      "hex": "#863D3C"
+    },
+    {
+      "code": "071",
+      "name": "Ivory Black",
+      "hex": "#282A2C"
+    },
+    {
+      "code": "072",
+      "name": "Titanium White",
+      "hex": "#FFFFFF"
+    },
+    {
+      "code": "073",
+      "name": "Naples Yellow Light",
+      "hex": "#FFF2D7"
+    },
+    {
+      "code": "074",
+      "name": "Cadmiun Orange Light",
+      "hex": "#FFB077"
+    },
+    {
+      "code": "076",
+      "name": "Green Gold",
+      "hex": "#CDA92A"
+    },
+    {
+      "code": "077",
+      "name": "Yellow Ochre",
+      "hex": "#CF8835"
+    },
+    {
+      "code": "078",
+      "name": "Marigold",
+      "hex": "#FAA144"
+    },
+    {
+      "code": "079",
+      "name": "Cadmiun Orange Deep",
+      "hex": "#F24B26"
+    },
+    {
+      "code": "080",
+      "name": "Grenadine",
+      "hex": "#F76793"
+    },
+    {
+      "code": "082",
+      "name": "Azalea Pink",
+      "hex": "#F58FB6"
+    },
+    {
+      "code": "085",
+      "name": "Bengal Rose Deep",
+      "hex": "#F3509C"
+    },
+    {
+      "code": "086",
+      "name": "Magenta",
+      "hex": "#E32747"
+    },
+    {
+      "code": "087",
+      "name": "Alizarin Crimson",
+      "hex": "#F33853"
+    },
+    {
+      "code": "088",
+      "name": "Cobalt Purple",
+      "hex": "#AB479D"
+    },
+    {
+      "code": "089",
+      "name": "Purple Deep",
+      "hex": "#BC1F72"
+    },
+    {
+      "code": "090",
+      "name": "Mauve Deep",
+      "hex": "#5A3895"
+    },
+    {
+      "code": "091",
+      "name": "Purple Lake",
+      "hex": "#5A4CA2"
+    },
+    {
+      "code": "092",
+      "name": "Cornflower Blue",
+      "hex": "#5D59A8"
+    },
+    {
+      "code": "093",
+      "name": "Mauve",
+      "hex": "#B3A6D1"
+    },
+    {
+      "code": "095",
+      "name": "Cobalt Blue Deep",
+      "hex": "#4A56A9"
+    },
+    {
+      "code": "098",
+      "name": "Primary Blue",
+      "hex": "#5682C5"
+    },
+    {
+      "code": "099",
+      "name": "Cerulean Blue Middle",
+      "hex": "#60A6DC"
+    },
+    {
+      "code": "100",
+      "name": "Cerulean Blue",
+      "hex": "#5594D1"
+    },
+    {
+      "code": "101",
+      "name": "Cobalt Turquoise Green",
+      "hex": "#5FBCCA"
+    },
+    {
+      "code": "102",
+      "name": "Pthalo Turquoise",
+      "hex": "#3FAD7F"
+    },
+    {
+      "code": "104",
+      "name": "Terre Verde Deep",
+      "hex": "#243D40"
+    },
+    {
+      "code": "105",
+      "name": "Teal Green",
+      "hex": "#1E7D8F"
+    },
+    {
+      "code": "107",
+      "name": "Mint Green",
+      "hex": "#71C687"
+    },
+    {
+      "code": "108",
+      "name": "Mint Green Light",
+      "hex": "#6EC26F"
+    },
+    {
+      "code": "110",
+      "name": "Permanent Green",
+      "hex": "#44B644"
+    },
+    {
+      "code": "112",
+      "name": "Cadmiun Green Pale",
+      "hex": "#A2C238"
+    },
+    {
+      "code": "113",
+      "name": "Sap Green",
+      "hex": "#688535"
+    },
+    {
+      "code": "115",
+      "name": "Brown Ochre",
+      "hex": "#933D2F"
+    },
+    {
+      "code": "117",
+      "name": "Walmut Brown",
+      "hex": "#784136"
+    },
+    {
+      "code": "118",
+      "name": "Charcoal Gray",
+      "hex": "#737A7A"
+    },
+    {
+      "code": "119",
+      "name": "Payne's Gray",
+      "hex": "#706F6B"
+    },
+    {
+      "code": "120",
+      "name": "Warm Gray Light",
+      "hex": "#E2DAE1"
+    },
+    {
+      "code": "121",
+      "name": "Walmut Brown Light",
+      "hex": "#5D2C28"
+    },
+    {
+      "code": "127",
+      "name": "Violet Deep",
+      "hex": "#7A51A3"
+    },
+    {
+      "code": "130",
+      "name": "Olive Green",
+      "hex": "#5A6D30"
+    },
+    {
+      "code": "156",
+      "name": "Mars Black",
+      "hex": "#2B2F33"
+    },
+    {
+      "code": "158",
+      "name": "Sepia Light",
+      "hex": "#D794A6"
+    },
+    {
+      "code": "159",
+      "name": "Permanent Brown",
+      "hex": "#5A332A"
+    },
+    {
+      "code": "160",
+      "name": "Permanent Brown Deep",
+      "hex": "#412924"
+    },
+    {
+      "code": "161",
+      "name": "Warm Gray",
+      "hex": "#9D836E"
+    },
+    {
+      "code": "162",
+      "name": "Graphite Light",
+      "hex": "#97938E"
+    },
+    {
+      "code": "163",
+      "name": "Dove Gray",
+      "hex": "#CBC3BD"
+    },
+    {
+      "code": "164",
+      "name": "Graphite",
+      "hex": "#948FAC"
+    },
+    {
+      "code": "169",
+      "name": "Leaf Green Deep",
+      "hex": "#98C939"
+    },
+    {
+      "code": "175",
+      "name": "Coral Deep",
+      "hex": "#F66966"
+    },
+    {
+      "code": "182",
+      "name": "Tuscan Yellow",
+      "hex": "#FAF174"
+    },
+    {
+      "code": "183",
+      "name": "Tuscan Yellow Light",
+      "hex": "#F9F9C0"
+    },
+    {
+      "code": "184",
+      "name": "Apricot Light",
+      "hex": "#FFC5B9"
+    },
+    {
+      "code": "185",
+      "name": "Jade Green Light",
+      "hex": "#72CBC8"
+    },
+    {
+      "code": "186",
+      "name": "Pink Bloom",
+      "hex": "#FFC4C6"
+    },
+    {
+      "code": "188",
+      "name": "Light Peach",
+      "hex": "#FEBA8F"
+    },
+    {
+      "code": "189",
+      "name": "French Rose",
+      "hex": "#FDC1C8"
+    },
+    {
+      "code": "190",
+      "name": "Venetian Blue",
+      "hex": "#839AC2"
+    },
+    {
+      "code": "191",
+      "name": "Venetian Blue Deep",
+      "hex": "#6B7898"
+    },
+    {
+      "code": "192",
+      "name": "Blue Gray",
+      "hex": "#82838A"
+    },
+    {
+      "code": "193",
+      "name": "Oyster",
+      "hex": "#C6B0BA"
+    },
+    {
+      "code": "194",
+      "name": "Old Rose",
+      "hex": "#C09E9C"
+    },
+    {
+      "code": "195",
+      "name": "Argent Gray",
+      "hex": "#CFCBC8"
+    },
+    {
+      "code": "196",
+      "name": "Almond",
+      "hex": "#E8DABF"
+    },
+    {
+      "code": "197",
+      "name": "Redwood",
+      "hex": "#AC5440"
+    },
+    {
+      "code": "198",
+      "name": "Henna Brown",
+      "hex": "#8B403C"
+    },
+    {
+      "code": "199",
+      "name": "Mahogany",
+      "hex": "#AE5049"
+    },
+    {
+      "code": "200",
+      "name": "Slate Gray",
+      "hex": "#433F3C"
+    },
+    {
+      "code": "201",
+      "name": "Earth",
+      "hex": "#6F612F"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "ferrario-oil",
+  "brand": "Ferrario",
+  "name": "1919 Oil",
+  "medium": "oil",
+  "provenance": {
+    "url": "https://sensuallogic.com/artistcolordata",
+    "method": "SensualLogic published mass-tone sRGB measurements; historical reference, formulations may change",
+    "accessed": "2026-12-20"
+  },
+  "colours": [
+    {
+      "code": "3",
+      "name": "Titanium White",
+      "hex": "#F7F6F4"
+    },
+    {
+      "code": "5",
+      "name": "Cadmium Yellow Lemon",
+      "hex": "#FBD300"
+    },
+    {
+      "code": "9",
+      "name": "Cadmium Yellow Light",
+      "hex": "#FFC400"
+    },
+    {
+      "code": "12",
+      "name": "Ferrario1919 Yellow Deep",
+      "hex": "#FF9700"
+    },
+    {
+      "code": "15",
+      "name": "Ferrario1919 Orange",
+      "hex": "#FF7300"
+    },
+    {
+      "code": "17",
+      "name": "Cadmium Red light",
+      "hex": "#E83E00"
+    },
+    {
+      "code": "21",
+      "name": "Ferrario1919 Red",
+      "hex": "#C00000"
+    },
+    {
+      "code": "23",
+      "name": "Magenta",
+      "hex": "#81081E"
+    },
+    {
+      "code": "26",
+      "name": "Alizarine Madder",
+      "hex": "#590011"
+    },
+    {
+      "code": "29",
+      "name": "Magenta Lake",
+      "hex": "#73001E"
+    },
+    {
+      "code": "31",
+      "name": "Manganese Violet",
+      "hex": "#45164B"
+    },
+    {
+      "code": "33",
+      "name": "Ultramarine Blue",
+      "hex": "#0B0822"
+    },
+    {
+      "code": "34",
+      "name": "Ultramarine Sky Blue",
+      "hex": "#0D092D"
+    },
+    {
+      "code": "36",
+      "name": "Ferrario1919 Blue - Red hue",
+      "hex": "#0D1030"
+    },
+    {
+      "code": "38",
+      "name": "Cobalt Blue light",
+      "hex": "#0096A5"
+    },
+    {
+      "code": "40",
+      "name": "Ferrario1919 Blue - Green hue",
+      "hex": "#13153B"
+    },
+    {
+      "code": "41",
+      "name": "Prussian Blue",
+      "hex": "#0B1024"
+    },
+    {
+      "code": "44",
+      "name": "Cerulean Blue",
+      "hex": "#006292"
+    },
+    {
+      "code": "48",
+      "name": "Cobalt Turquoise",
+      "hex": "#0096A5"
+    },
+    {
+      "code": "49",
+      "name": "Cobalt Green Light",
+      "hex": "#006462"
+    },
+    {
+      "code": "51",
+      "name": "Ferrario1919 Green - Blue hue",
+      "hex": "#002223"
+    },
+    {
+      "code": "52",
+      "name": "Emerald Green",
+      "hex": "#00453A"
+    },
+    {
+      "code": "53",
+      "name": "Ferrario1919 Green - Yellow hue",
+      "hex": "#002F21"
+    },
+    {
+      "code": "55",
+      "name": "Permanent Green",
+      "hex": "#00703A"
+    },
+    {
+      "code": "57",
+      "name": "Cadmium Green Light",
+      "hex": "#76C600"
+    },
+    {
+      "code": "67",
+      "name": "Lemon Ochre",
+      "hex": "#B97E1A"
+    },
+    {
+      "code": "71",
+      "name": "Transparent Mars Yellow",
+      "hex": "#885A29"
+    },
+    {
+      "code": "83",
+      "name": "Burnt Umber",
+      "hex": "#2A1B12"
+    },
+    {
+      "code": "84",
+      "name": "Transparent Brown",
+      "hex": "#33160D"
+    },
+    {
+      "code": "88",
+      "name": "Ivory Black",
+      "hex": "#161516"
+    }
+  ]
+}
